@@ -41,6 +41,7 @@ The Board cut the new money to **$100,000** and moved it to **February 2027** (w
 - Photonics: COHR, CIEN (results read in Nov).
 - Cooling: Trane (TT), nVent.
 - Storage: STX (watch, not a buy).
+- **SanDisk (SNDK) ranks #1 by formula (added 29 Nov)** — after the 8-for-1 split rebase (27 Nov close $85.36) the board shows fair value $244.96 (+187%), quality 10, priority #1, and price below its $175 line. Treat with caution: analyst targets lag a ~70% fall from the June high, and memory margins are at a cycle peak (FCF margin 60%). Watch-only, no budget. Decide: stays watch, or a small budget when the February money opens; needs fresh post-crash targets and the next results first.
 - Humanoids: CGNX re-underwrite; AGLT examine-only.
 - Oil: record "zero oil" as a written decision.
 - Tier 5 names.

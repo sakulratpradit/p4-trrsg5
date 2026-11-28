@@ -3,23 +3,30 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Nov 28, 2026 17:58 Bangkok - ROIC REPLACES ROE IN QUALITY SCORE (Salee 28 Nov): check 27c = ROIC >=20% = 2, >=10% = '
- '1, else 0; ROE only where ROIC missing (SPCX, LHX, CIEN); 17 of 63 names change, CRDO now #1; no orders, budgets, '
- 'lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 09:26 Bangkok - FCF MARGIN ADDED (Salee 28 Nov): Overview '
- 'matrix row 25b (FCF / revenue); Quality check 27d graded (>=15% = 2, >0 = 1, else 0); 17 of 63 names -1 point, none '
- 'gain; no orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 02:4x UTC (00:30 UTC price-refresh '
- 'job) - FRI 27 NOV HALF-DAY CLOSES (1:00 PM ET): 61 of 63 booked; AMAT unresolved (no dated 27 Nov close found - '
- 'price stays at the 25 Nov close), SNDK untouched (8-for-1 split price-basis rebase still with the interactive '
- 'session). stockanalysis.com stale site-wide again (frozen at Nov 25), so closes came from per-ticker DATED '
- "post-close sources, chain-validated against the 25 Nov board: StockTitan overview closes ('closed at $X on November "
- "27, 2026': AMD, ASML, MU, ANET, APH, DDOG, HOOD, PANW, FTNT, NET, BWXT, GEV, ETN, VRT, PWR, BE, VST, AAPL, SE, CAT, "
- 'CIEN, MPWR, FSLR, CGNX, AVAV, RKLB, COHR, META, AVGO), financialcontent official-close / last-trade pages (NVDA 1:15 '
- 'PM official, GE 4:00 PM official via wedbush, V 429.56 official via wral, GLW 105.08 official via chroniclejournal, '
- 'ALAB 206.84, CRDO 115.57), Schwab wallst 12:58-1:00pm ET prints (MSFT, GOOGL, TSM, ANET, LHX, RKLB, NFLX, '
- 'ISRG-via-wral, BE, LITE, CRWD, SNPS, TSEM, ARM, MRVL, KLAC-via-chroniclejournal, LRCX-via-chroniclejournal), '
- "TheStreet 'At close Nov 27 1:00 PM ET' (NVDA, ARM, TSEM), Fox Business 1:00 PM prints (KTOS 30.39, CDNS 303.91, STRL "
- "272.25, QQQ), fool.com 'Last close 2026-11-27' (STX 509.66, FN 307.59), AAII post-close (TER 222.96), Nov-27 "
- 'market-wrap cross-checks (currentlogic dispersion brief, BigGo, finexus: '
+ASOF = ('Nov 28, 2026 23:09 Bangkok - POEMS RECONCILIATION (positions screen 29 Nov 00:06 SGT, Fri 27 Nov closes): 36 stock '
+ 'lines + SGOV tie to the cent on quantity, cost (817,916.59) and market value (773,192.79; stocks 718,406.55). AMAT '
+ 'booked 322.04 (was stuck at the 25 Nov close 311.18). SGOV mark 100.71. SNDK (watch-only) REBASED for the 8-for-1 '
+ 'split (split-adjusted trading from 20 Nov 2026): price 633.96 pre-split basis -> 79.245 -> 27 Nov close 85.36 (2 '
+ 'sources, price job); hi52 294.30 (2,354.39/8), jan2 and 2026 start 30.54 (244.35/8), pe 5.44, fpe 3.18, mcapB '
+ '101.11; eps 15.70, fair value 244.96, lo52 5.01, ath 294.30 were already post-split. SNDK price-line record '
+ 'corrected to the post-split basis (line stays $175). --allow SNDK (corporate action, not a market move). || PREVIOUS '
+ 'ENTRY: Nov 28, 2026 17:58 Bangkok - ROIC REPLACES ROE IN QUALITY SCORE (Salee 28 Nov): check 27c = ROIC >=20% = 2, '
+ '>=10% = 1, else 0; ROE only where ROIC missing (SPCX, LHX, CIEN); 17 of 63 names change, CRDO now #1; no orders, '
+ 'budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 09:26 Bangkok - FCF MARGIN ADDED (Salee 28 Nov): '
+ 'Overview matrix row 25b (FCF / revenue); Quality check 27d graded (>=15% = 2, >0 = 1, else 0); 17 of 63 names -1 '
+ 'point, none gain; no orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 02:4x UTC (00:30 UTC '
+ 'price-refresh job) - FRI 27 NOV HALF-DAY CLOSES (1:00 PM ET): 61 of 63 booked; AMAT unresolved (no dated 27 Nov '
+ 'close found - price stays at the 25 Nov close), SNDK untouched (8-for-1 split price-basis rebase still with the '
+ 'interactive session). stockanalysis.com stale site-wide again (frozen at Nov 25), so closes came from per-ticker '
+ "DATED post-close sources, chain-validated against the 25 Nov board: StockTitan overview closes ('closed at $X on "
+ "November 27, 2026': AMD, ASML, MU, ANET, APH, DDOG, HOOD, PANW, FTNT, NET, BWXT, GEV, ETN, VRT, PWR, BE, VST, AAPL, "
+ 'SE, CAT, CIEN, MPWR, FSLR, CGNX, AVAV, RKLB, COHR, META, AVGO), financialcontent official-close / last-trade pages '
+ '(NVDA 1:15 PM official, GE 4:00 PM official via wedbush, V 429.56 official via wral, GLW 105.08 official via '
+ 'chroniclejournal, ALAB 206.84, CRDO 115.57), Schwab wallst 12:58-1:00pm ET prints (MSFT, GOOGL, TSM, ANET, LHX, '
+ 'RKLB, NFLX, ISRG-via-wral, BE, LITE, CRWD, SNPS, TSEM, ARM, MRVL, KLAC-via-chroniclejournal, '
+ "LRCX-via-chroniclejournal), TheStreet 'At close Nov 27 1:00 PM ET' (NVDA, ARM, TSEM), Fox Business 1:00 PM prints "
+ "(KTOS 30.39, CDNS 303.91, STRL 272.25, QQQ), fool.com 'Last close 2026-11-27' (STX 509.66, FN 307.59), AAII "
+ 'post-close (TER 222.96), Nov-27 market-wrap cross-checks (currentlogic dispersion brief, BigGo, finexus: '
  'NVDA/AMZN/META/MU/AVGO/AMD/PLTR/APP/CEG/VST/AAPL/SPCX ties). 13 movers over the 6% gate, each confirmed by a second '
  'independent source (--allow): ARM +6.22, MRVL +7.34, MU +7.60, STX +7.90, ANET +6.55, LITE +7.98, COHR +14.07 '
  '(optical rebound, GuruFocus +14.1 confirms), ALAB +8.67, CRDO +8.21, FN +6.18, RKLB +8.21, BE +6.63, TSEM +6.69. '
@@ -553,7 +560,7 @@ STOCKS = [{'an': 58,
   'epsG': 45.9,
   'ex': 'NASDAQ',
   'fcfB': 6.2,
-  'fpe': 16.22,
+  'fpe': 16.79,
   'fqd': '2026-10-25',
   'fvAvg': 584.17,
   'fvMax': 900.0,
@@ -564,21 +571,21 @@ STOCKS = [{'an': 58,
   'hi52': 739.67,
   'jan2': 267.08,
   'lo52': 154.47,
-  'mcapB': 247.05,
+  'mcapB': 255.67,
   'name': 'Applied Materials',
-  'pe': 24.66,
-  'peg': 0.56,
+  'pe': 25.52,
+  'peg': 0.58,
   'pm': 29.29,
-  'price': 311.18,
-  'ps': 7.17,
-  'pxd': '2026-11-25',
+  'price': 322.04,
+  'ps': 7.42,
+  'pxd': '2026-11-27',
   'r40': 39.4,
   'revB': 34.45,
   'revG': 21.4,
   'roe': 43.37,
   'roi': 42.19,
   't': 'AMAT',
-  'yr': {'2026': {'c': 311.18, 'cd': '2026-11-25', 'o': 267.08}}},
+  'yr': {'2026': {'c': 322.04, 'cd': '2026-11-27', 'o': 267.08}}},
  {'an': 29,
   'ath': 307.37,
   'budget': 14000,
@@ -689,7 +696,7 @@ STOCKS = [{'an': 58,
   'epsG': None,
   'ex': 'NASDAQ',
   'fcfB': 17.37,
-  'fpe': 2.95,
+  'fpe': 3.18,
   'fqd': '2026-10-02',
   'fvAvg': 244.96,
   'fvMax': 375.0,
@@ -697,24 +704,24 @@ STOCKS = [{'an': 58,
   'fvd': '2026-11-28',
   'g': 3,
   'gm': 79.96,
-  'hi52': 633.96,
-  'jan2': 244.35,
+  'hi52': 294.3,
+  'jan2': 30.54,
   'lo52': 5.01,
-  'mcapB': 93.87,
+  'mcapB': 101.11,
   'name': 'SanDisk',
-  'pe': 40.38,
+  'pe': 5.44,
   'peg': None,
   'pm': 67.04,
-  'price': 633.96,
-  'ps': 3.24,
-  'pxd': '2026-11-20',
+  'price': 85.36,
+  'ps': 3.49,
+  'pxd': '2026-11-27',
   'r40': 332.3,
   'revB': 28.97,
   'revG': 272.4,
   'roe': 107.1,
   'roi': 102.23,
   't': 'SNDK',
-  'yr': {'2026': {'c': 633.96, 'cd': '2026-11-20', 'o': 244.35}}},
+  'yr': {'2026': {'c': 85.36, 'cd': '2026-11-27', 'o': 30.54}}},
  {'an': 26,
   'ath': 1145.0,
   'budget': None,
@@ -4768,9 +4775,9 @@ CASH = {'amount': 1267.41,
                         'tax': 0.0}],
             'est': True,
             'gross': 69767.75,
-            'mark': 100.64,
-            'markDate': '2026-11-23',
-            'markSrc': 'POEMS positions screen 24 Nov 10:49 SGT (Mon 23 Nov close)',
+            'mark': 100.71,
+            'markDate': '2026-11-27',
+            'markSrc': 'POEMS positions screen 29 Nov 00:06 SGT (Fri 27 Nov half-day close)',
             'name': 'iShares 0-3 Month Treasury Bond ETF',
             'note': '9 Nov: SOLD 150 at 100.495 (POEMS 5118917, Done 23:35 Bangkok): gross 15,074.25 less fees 32.58 = '
                     '15,041.67 (POEMS, credited 10 Nov). Cost released 15,111.76 (POEMS average 100.74504) -> about '
@@ -4847,44 +4854,49 @@ TOTALS = {'dividendsNote': '23 Nov 2026: a further +7.54 unidentified credit in 
  'investedEverUSD': 868120.35,
  'realizedTHB': 210779,
  'realizedUSD': 6263.88,
- 'reconNote': '24 Nov 2026 POEMS reconciliation (positions 10:49 SGT, Mon 23 Nov closes): 36 stock lines + SGOV match '
-              'quantity and cost to the cent - total cost 817,916.59 (813,286.62 + AVGO 4,629.97) and MV 790,965.08 '
-              'tie (stocks 736,216.93 vs cost 763,111.29, -26,894.36). The overnight job had 27 of 36 holdings at the '
-              '23 Nov close, all matching POEMS; the other 9 (AVAV, AMAT, CDNS, CGNX, LRCX, PLTR, PANW, TER, V) booked '
-              'from POEMS. Cash 1,267.41 ties exactly; AVGO commission estimate confirmed. || 23 Nov 2026 POEMS '
-              'reconciliation (positions 13:28 SGT, Fri 20 Nov closes): 36 stock lines + SGOV match quantity and cost '
-              'to the cent - total cost 813,286.62 and MV 719,025.51 both tie (stocks 664,277.35 against cost '
-              '758,481.32; SGOV 544 sh x 100.64 = 54,748.16). All 36 holdings now at the 20 Nov close from POEMS (20 '
-              'that were still at 19 Nov, plus small corrections to GOOGL, ASML, LITE, ANET, GEV, VRT, which had been '
-              'booked 21-22 Nov from reported % moves). Cash 5,897.38 (+7.54 unidentified). || 18 Nov 2026 POEMS '
-              'reconciliation (positions 14:39 SGT, Tue 17 Nov closes): 36 stock lines + SGOV match quantity and cost '
-              'to the cent - total cost 813,286.62, MV 794,601.53 both tie; TSM 196.5 sh cost 73,830.12 confirms the '
-              '17 Nov commission estimate exactly. All 36 prices already matched the overnight job. Cash: live USD '
-              '5,889.84 after the TSM debit; +9.78 above the board (credit to itemise). | 17 Nov 2026 POEMS '
-              'reconciliation (positions 09:41 SGT, Mon 16 Nov closes): 36 stock lines + SGOV match quantity and cost '
-              'to the cent - total cost 803,934.21, MV 791,624.22 both tie. CASH: USD 15,232.47, no EUR line - the EUR '
-              "10,293.18 was converted to USD 11,289.55 (effective 1.0968); the Frankfurt swap's final realised gain "
-              'is +368.51. Watch: 27 closes verified on dated history rows (13 Nov rows match the board). | 15 Nov '
-              '2026 POEMS reconciliation (positions 21:07 SGT Sun, Fri 13 Nov closes): 36 stock lines + SGOV match '
-              'quantity and cost to the cent - total cost 803,934.21, MV 824,227.04 both tie. CAT 22 sh cost 14,699.18 '
-              'confirms the 12 Nov commission estimate exactly. CASH: live USD 3,942.92 (= 24,913.98 - AMD 10,083.74 - '
-              'V 2,115.56 - VST 3,405.57 - CAT 5,366.19, exact) PLUS EUR 10,293.18 - the Frankfurt sale proceeds were '
-              'credited in euros, not USD. Valued at EUR/USD 1.1023 (13 Nov) = USD 11,346.17; board cash 15,289.09. '
-              'Realised on the Frankfurt lot re-booked at the sale-date rate 1.1165: +571.30 (was +655.85). FX move '
-              'since the sale: -146.16 (in cash, not stock P/L). | 12 Nov 2026 POEMS reconciliation (positions 06:27 '
-              'SGT, after the 11 Nov close): 36 stock lines + SGOV match quantity and cost to the cent - total cost '
-              '798,568.02, MV 834,438.72 both tie. The Frankfurt line is gone; AMD 74 sh cost 23,872.96, V 23 sh '
-              '8,884.61, VST 132 sh 18,282.55 confirm the 10 Nov commission estimates exactly. Cash: transaction '
-              'details to 10 Nov = 35,835.02 (SGOV sale credited 15,041.67, 0.32 below estimate); live cash 24,913.98 '
-              'after the Frankfurt purchase was debited 10,921.04 (EUR/USD 1.12395; 18.65 above the 10 Nov estimate). '
-              'Still to settle 12 Nov (11 Nov was a US bank holiday): Frankfurt sale ~+11,576.89, AMD -10,083.74, V '
-              '-2,115.56, VST -3,405.57 -> board cash 20,886.00. CAT order 5321990 (9 sh at 584.57) EXPIRED - CAT '
-              'closed 601.61. Watch: all 27 closes verified (Seeking Alpha 4:00 PM stamps and/or a validated 24/7 Wall '
-              'St strip). | 10 Nov 2026 POEMS reconciliation (positions screen 07:38 SGT, after the 9 Nov close): 36 '
-              'USD stock lines match quantity and cost to the cent; NEW FRA line AMD 22 sh EUR 9,716.63 (USD 10,902.39 '
-              'at POEMS rate 1.12203) merged into AMD on the board; SGOV 544 sh cost 54,805.30 after the 150 sh sale '
-              'at 100.495. Total cost 793,865.54 ties. MV: POEMS 814,961.08 marks the FRA line at a stale EUR 441.95 '
-              '(= $495.88); the board marks all 77 AMD at the Nasdaq close 508.58, so board MV is 279.34 higher - '
+ 'reconNote': '29 Nov 2026 POEMS reconciliation (positions 00:06 SGT, Fri 27 Nov half-day closes): 36 stock lines + '
+              'SGOV match quantity and cost to the cent - total cost 817,916.59 and MV 773,192.79 tie (stocks '
+              '718,406.55 vs cost 763,111.29, -44,704.74; SGOV 54,786.24 at 100.71). 35 of 36 holding prices already '
+              'matched POEMS; AMAT corrected 311.18 (25 Nov) -> 322.04. No trades since the 23 Nov AVGO buy. Cash not '
+              'on this screen - board stays 1,267.41. || PREVIOUS: 24 Nov 2026 POEMS reconciliation (positions 10:49 '
+              'SGT, Mon 23 Nov closes): 36 stock lines + SGOV match quantity and cost to the cent - total cost '
+              '817,916.59 (813,286.62 + AVGO 4,629.97) and MV 790,965.08 tie (stocks 736,216.93 vs cost 763,111.29, '
+              '-26,894.36). The overnight job had 27 of 36 holdings at the 23 Nov close, all matching POEMS; the other '
+              '9 (AVAV, AMAT, CDNS, CGNX, LRCX, PLTR, PANW, TER, V) booked from POEMS. Cash 1,267.41 ties exactly; '
+              'AVGO commission estimate confirmed. || 23 Nov 2026 POEMS reconciliation (positions 13:28 SGT, Fri 20 '
+              'Nov closes): 36 stock lines + SGOV match quantity and cost to the cent - total cost 813,286.62 and MV '
+              '719,025.51 both tie (stocks 664,277.35 against cost 758,481.32; SGOV 544 sh x 100.64 = 54,748.16). All '
+              '36 holdings now at the 20 Nov close from POEMS (20 that were still at 19 Nov, plus small corrections to '
+              'GOOGL, ASML, LITE, ANET, GEV, VRT, which had been booked 21-22 Nov from reported % moves). Cash '
+              '5,897.38 (+7.54 unidentified). || 18 Nov 2026 POEMS reconciliation (positions 14:39 SGT, Tue 17 Nov '
+              'closes): 36 stock lines + SGOV match quantity and cost to the cent - total cost 813,286.62, MV '
+              '794,601.53 both tie; TSM 196.5 sh cost 73,830.12 confirms the 17 Nov commission estimate exactly. All '
+              '36 prices already matched the overnight job. Cash: live USD 5,889.84 after the TSM debit; +9.78 above '
+              'the board (credit to itemise). | 17 Nov 2026 POEMS reconciliation (positions 09:41 SGT, Mon 16 Nov '
+              'closes): 36 stock lines + SGOV match quantity and cost to the cent - total cost 803,934.21, MV '
+              '791,624.22 both tie. CASH: USD 15,232.47, no EUR line - the EUR 10,293.18 was converted to USD '
+              "11,289.55 (effective 1.0968); the Frankfurt swap's final realised gain is +368.51. Watch: 27 closes "
+              'verified on dated history rows (13 Nov rows match the board). | 15 Nov 2026 POEMS reconciliation '
+              '(positions 21:07 SGT Sun, Fri 13 Nov closes): 36 stock lines + SGOV match quantity and cost to the cent '
+              '- total cost 803,934.21, MV 824,227.04 both tie. CAT 22 sh cost 14,699.18 confirms the 12 Nov '
+              'commission estimate exactly. CASH: live USD 3,942.92 (= 24,913.98 - AMD 10,083.74 - V 2,115.56 - VST '
+              '3,405.57 - CAT 5,366.19, exact) PLUS EUR 10,293.18 - the Frankfurt sale proceeds were credited in '
+              'euros, not USD. Valued at EUR/USD 1.1023 (13 Nov) = USD 11,346.17; board cash 15,289.09. Realised on '
+              'the Frankfurt lot re-booked at the sale-date rate 1.1165: +571.30 (was +655.85). FX move since the '
+              'sale: -146.16 (in cash, not stock P/L). | 12 Nov 2026 POEMS reconciliation (positions 06:27 SGT, after '
+              'the 11 Nov close): 36 stock lines + SGOV match quantity and cost to the cent - total cost 798,568.02, '
+              'MV 834,438.72 both tie. The Frankfurt line is gone; AMD 74 sh cost 23,872.96, V 23 sh 8,884.61, VST 132 '
+              'sh 18,282.55 confirm the 10 Nov commission estimates exactly. Cash: transaction details to 10 Nov = '
+              '35,835.02 (SGOV sale credited 15,041.67, 0.32 below estimate); live cash 24,913.98 after the Frankfurt '
+              'purchase was debited 10,921.04 (EUR/USD 1.12395; 18.65 above the 10 Nov estimate). Still to settle 12 '
+              'Nov (11 Nov was a US bank holiday): Frankfurt sale ~+11,576.89, AMD -10,083.74, V -2,115.56, VST '
+              '-3,405.57 -> board cash 20,886.00. CAT order 5321990 (9 sh at 584.57) EXPIRED - CAT closed 601.61. '
+              'Watch: all 27 closes verified (Seeking Alpha 4:00 PM stamps and/or a validated 24/7 Wall St strip). | '
+              '10 Nov 2026 POEMS reconciliation (positions screen 07:38 SGT, after the 9 Nov close): 36 USD stock '
+              'lines match quantity and cost to the cent; NEW FRA line AMD 22 sh EUR 9,716.63 (USD 10,902.39 at POEMS '
+              'rate 1.12203) merged into AMD on the board; SGOV 544 sh cost 54,805.30 after the 150 sh sale at '
+              '100.495. Total cost 793,865.54 ties. MV: POEMS 814,961.08 marks the FRA line at a stale EUR 441.95 (= '
+              '$495.88); the board marks all 77 AMD at the Nasdaq close 508.58, so board MV is 279.34 higher - '
               'explained. TSM order rejected (reason to confirm). Watch: 24 closes verified; STRL, SE, TSEM left at 6 '
               'Nov (unverified). | 7 Nov 2026 POEMS reconciliation (positions screen 07:30 SGT, after the 6 Nov '
               'close): all 36 stock lines and SGOV match quantity and cost to the cent (798,074.91); MV 787,577.23 '
@@ -5708,7 +5720,7 @@ THBFX = {'AAPL': 32.4331,
 
 M3 = {'AAPL': {'de': 0.78, 'ev': 29.84, 'pfcf': 36.86},
  'ALAB': {'de': 0.03, 'ev': 152.09, 'pfcf': 114.78},
- 'AMAT': {'de': 0.25, 'ev': 24.43, 'pfcf': 39.86},
+ 'AMAT': {'de': 0.25, 'ev': 24.43, 'pfcf': 41.25},
  'AMD': {'de': 0.06, 'ev': 87.31, 'pfcf': 101.78},
  'AMZN': {'de': 0.46, 'ev': 16.6, 'pfcf': None},
  'ANET': {'de': None, 'ev': 43.98, 'pfcf': 39.92},
@@ -5758,7 +5770,7 @@ M3 = {'AAPL': {'de': 0.78, 'ev': 29.84, 'pfcf': 36.86},
  'PWR': {'de': 0.68, 'ev': 28.98, 'pfcf': 28.23},
  'RKLB': {'de': 0.0, 'ev': None, 'pfcf': None},
  'SE': {'de': 0.25, 'ev': 15.18, 'pfcf': 10.59},
- 'SNDK': {'de': 0.01, 'ev': 13.86, 'pfcf': 6.68},
+ 'SNDK': {'de': 0.01, 'ev': 13.86, 'pfcf': 7.2},
  'SNPS': {'de': 0.35, 'ev': 43.2, 'pfcf': 31.99},
  'SPCX': {'de': 0.22, 'ev': 166.36, 'pfcf': None},
  'STRL': {'de': 0.24, 'ev': 15.04, 'pfcf': 26.47},
@@ -10638,12 +10650,12 @@ HISTORY = [{'cash': 19542.79,
  {'d': '2026-11-27',
   'sha': 'live',
   'n': 36,
-  'mv': 717787.53,
+  'mv': 718406.55,
   'cost': 763111.29,
-  'unreal': -45323.76,
-  'unrealPct': -5.94,
+  'unreal': -44704.74,
+  'unrealPct': -5.86,
   'real': 6263.88,
-  'net': -39059.88,
+  'net': -38440.86,
   'cash': 1267.41}]
 
 BENCH = {'flows': {'2025-07': 19750.54,
@@ -11063,7 +11075,7 @@ PLINES = {'set': '2026-11-23',
            'KLAC': {'line': 100, 'a': 162.67, 'b': 100.74, 'eps': 5.46, 'fv': 232.38, 'by': 'b', 'pxset': 141.48},
            'TER': {'line': 170, 'a': 311.83, 'b': 171.95, 'eps': 9.32, 'fv': 445.47, 'by': 'b', 'pxset': 227.43},
            'MU': {'line': 1090, 'a': 1093.4, 'b': 3264.54, 'eps': 176.94, 'fv': 1562.0, 'by': 'a', 'pxset': 594.51},
-           'SNDK': {'line': 175, 'a': 179.14, 'b': 3964.9, 'eps': 214.9, 'fv': 255.92, 'by': 'a', 'pxset': 633.96},
+           'SNDK': {'line': 175, 'a': 179.14, 'b': 495.57, 'eps': 26.86, 'fv': 255.92, 'by': 'a', 'pxset': 79.25},
            'STX': {'line': 640, 'a': 764.4, 'b': 644.64, 'eps': 34.94, 'fv': 1092.0, 'by': 'b', 'pxset': 457.01},
            'ANET': {'line': 85, 'a': 170.51, 'b': 85.79, 'eps': 4.65, 'fv': 243.59, 'by': 'b', 'pxset': 167.6},
            'APH': {'line': 54, 'a': 72.08, 'b': 54.98, 'eps': 2.98, 'fv': 102.97, 'by': 'b', 'pxset': 75.61},
