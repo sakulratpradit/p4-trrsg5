@@ -3,30 +3,35 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Nov 28, 2026 23:09 Bangkok - POEMS RECONCILIATION (positions screen 29 Nov 00:06 SGT, Fri 27 Nov closes): 36 stock '
- 'lines + SGOV tie to the cent on quantity, cost (817,916.59) and market value (773,192.79; stocks 718,406.55). AMAT '
- 'booked 322.04 (was stuck at the 25 Nov close 311.18). SGOV mark 100.71. SNDK (watch-only) REBASED for the 8-for-1 '
- 'split (split-adjusted trading from 20 Nov 2026): price 633.96 pre-split basis -> 79.245 -> 27 Nov close 85.36 (2 '
- 'sources, price job); hi52 294.30 (2,354.39/8), jan2 and 2026 start 30.54 (244.35/8), pe 5.44, fpe 3.18, mcapB '
- '101.11; eps 15.70, fair value 244.96, lo52 5.01, ath 294.30 were already post-split. SNDK price-line record '
- 'corrected to the post-split basis (line stays $175). --allow SNDK (corporate action, not a market move). || PREVIOUS '
- 'ENTRY: Nov 28, 2026 17:58 Bangkok - ROIC REPLACES ROE IN QUALITY SCORE (Salee 28 Nov): check 27c = ROIC >=20% = 2, '
- '>=10% = 1, else 0; ROE only where ROIC missing (SPCX, LHX, CIEN); 17 of 63 names change, CRDO now #1; no orders, '
- 'budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 09:26 Bangkok - FCF MARGIN ADDED (Salee 28 Nov): '
- 'Overview matrix row 25b (FCF / revenue); Quality check 27d graded (>=15% = 2, >0 = 1, else 0); 17 of 63 names -1 '
- 'point, none gain; no orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 02:4x UTC (00:30 UTC '
- 'price-refresh job) - FRI 27 NOV HALF-DAY CLOSES (1:00 PM ET): 61 of 63 booked; AMAT unresolved (no dated 27 Nov '
- 'close found - price stays at the 25 Nov close), SNDK untouched (8-for-1 split price-basis rebase still with the '
- 'interactive session). stockanalysis.com stale site-wide again (frozen at Nov 25), so closes came from per-ticker '
- "DATED post-close sources, chain-validated against the 25 Nov board: StockTitan overview closes ('closed at $X on "
- "November 27, 2026': AMD, ASML, MU, ANET, APH, DDOG, HOOD, PANW, FTNT, NET, BWXT, GEV, ETN, VRT, PWR, BE, VST, AAPL, "
- 'SE, CAT, CIEN, MPWR, FSLR, CGNX, AVAV, RKLB, COHR, META, AVGO), financialcontent official-close / last-trade pages '
- '(NVDA 1:15 PM official, GE 4:00 PM official via wedbush, V 429.56 official via wral, GLW 105.08 official via '
- 'chroniclejournal, ALAB 206.84, CRDO 115.57), Schwab wallst 12:58-1:00pm ET prints (MSFT, GOOGL, TSM, ANET, LHX, '
- 'RKLB, NFLX, ISRG-via-wral, BE, LITE, CRWD, SNPS, TSEM, ARM, MRVL, KLAC-via-chroniclejournal, '
- "LRCX-via-chroniclejournal), TheStreet 'At close Nov 27 1:00 PM ET' (NVDA, ARM, TSEM), Fox Business 1:00 PM prints "
- "(KTOS 30.39, CDNS 303.91, STRL 272.25, QQQ), fool.com 'Last close 2026-11-27' (STX 509.66, FN 307.59), AAII "
- 'post-close (TER 222.96), Nov-27 market-wrap cross-checks (currentlogic dispersion brief, BigGo, finexus: '
+ASOF = ('Nov 30, 2026 06:32 Bangkok - WEEKLY PRICE LINES + FX: one method for all 63 stocks; 10-year 4.94% (2026-11-27) -> '
+ 'bond-beating P/E 18.38x; USD/THB 33.94 -> 33.921 (2026-11-27). Standing rows reset: APP $330 -> $315, NVDA $195 -> '
+ '$165, PLTR $35 -> $34. Closes at or below their line: NVDA, AVGO, TSM, AMAT, MU, SNDK, STX, CRDO, FN, FSLR, ORCL, '
+ 'VST, SE, STRL. 10Y: YCharts 10-year indicator (4.94% Nov 27) + Trading Economics US10Y (4.94% Nov 27); USD/THB: '
+ 'Trading Economics (33.9210 on Nov 27, 2026) || PREVIOUS ENTRY: Nov 28, 2026 23:09 Bangkok - POEMS RECONCILIATION '
+ '(positions screen 29 Nov 00:06 SGT, Fri 27 Nov closes): 36 stock lines + SGOV tie to the cent on quantity, cost '
+ '(817,916.59) and market value (773,192.79; stocks 718,406.55). AMAT booked 322.04 (was stuck at the 25 Nov close '
+ '311.18). SGOV mark 100.71. SNDK (watch-only) REBASED for the 8-for-1 split (split-adjusted trading from 20 Nov '
+ '2026): price 633.96 pre-split basis -> 79.245 -> 27 Nov close 85.36 (2 sources, price job); hi52 294.30 '
+ '(2,354.39/8), jan2 and 2026 start 30.54 (244.35/8), pe 5.44, fpe 3.18, mcapB 101.11; eps 15.70, fair value 244.96, '
+ 'lo52 5.01, ath 294.30 were already post-split. SNDK price-line record corrected to the post-split basis (line stays '
+ '$175). --allow SNDK (corporate action, not a market move). || PREVIOUS ENTRY: Nov 28, 2026 17:58 Bangkok - ROIC '
+ 'REPLACES ROE IN QUALITY SCORE (Salee 28 Nov): check 27c = ROIC >=20% = 2, >=10% = 1, else 0; ROE only where ROIC '
+ 'missing (SPCX, LHX, CIEN); 17 of 63 names change, CRDO now #1; no orders, budgets, lines or gates changed. || '
+ 'PREVIOUS ENTRY: Nov 28, 2026 09:26 Bangkok - FCF MARGIN ADDED (Salee 28 Nov): Overview matrix row 25b (FCF / '
+ 'revenue); Quality check 27d graded (>=15% = 2, >0 = 1, else 0); 17 of 63 names -1 point, none gain; no orders, '
+ 'budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 02:4x UTC (00:30 UTC price-refresh job) - FRI 27 '
+ 'NOV HALF-DAY CLOSES (1:00 PM ET): 61 of 63 booked; AMAT unresolved (no dated 27 Nov close found - price stays at the '
+ '25 Nov close), SNDK untouched (8-for-1 split price-basis rebase still with the interactive session). '
+ 'stockanalysis.com stale site-wide again (frozen at Nov 25), so closes came from per-ticker DATED post-close sources, '
+ "chain-validated against the 25 Nov board: StockTitan overview closes ('closed at $X on November 27, 2026': AMD, "
+ 'ASML, MU, ANET, APH, DDOG, HOOD, PANW, FTNT, NET, BWXT, GEV, ETN, VRT, PWR, BE, VST, AAPL, SE, CAT, CIEN, MPWR, '
+ 'FSLR, CGNX, AVAV, RKLB, COHR, META, AVGO), financialcontent official-close / last-trade pages (NVDA 1:15 PM '
+ 'official, GE 4:00 PM official via wedbush, V 429.56 official via wral, GLW 105.08 official via chroniclejournal, '
+ 'ALAB 206.84, CRDO 115.57), Schwab wallst 12:58-1:00pm ET prints (MSFT, GOOGL, TSM, ANET, LHX, RKLB, NFLX, '
+ 'ISRG-via-wral, BE, LITE, CRWD, SNPS, TSEM, ARM, MRVL, KLAC-via-chroniclejournal, LRCX-via-chroniclejournal), '
+ "TheStreet 'At close Nov 27 1:00 PM ET' (NVDA, ARM, TSEM), Fox Business 1:00 PM prints (KTOS 30.39, CDNS 303.91, STRL "
+ "272.25, QQQ), fool.com 'Last close 2026-11-27' (STX 509.66, FN 307.59), AAII post-close (TER 222.96), Nov-27 "
+ 'market-wrap cross-checks (currentlogic dispersion brief, BigGo, finexus: '
  'NVDA/AMZN/META/MU/AVGO/AMD/PLTR/APP/CEG/VST/AAPL/SPCX ties). 13 movers over the 6% gate, each confirmed by a second '
  'independent source (--allow): ARM +6.22, MRVL +7.34, MU +7.60, STX +7.90, ANET +6.55, LITE +7.98, COHR +14.07 '
  '(optical rebound, GuruFocus +14.1 confirms), ALAB +8.67, CRDO +8.21, FN +6.18, RKLB +8.21, BE +6.63, TSEM +6.69. '
@@ -4848,7 +4853,7 @@ TOTALS = {'dividendsNote': '23 Nov 2026: a further +7.54 unidentified credit in 
                   'tax, Mar-Sep 2026 (50 payments, POEMS statements). Not included in realized P/L. Earlier months not '
                   'yet itemised.',
  'dividendsUSD': 1451.36,
- 'fx': 33.94,
+ 'fx': 33.921,
  'inceptionDate': 'Jul 15, 2025',
  'investedEverTHB': 27816622,
  'investedEverUSD': 868120.35,
@@ -5786,13 +5791,14 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
  'items': [{'a': 'TRIGGER',
             'amt': 9000,
             'c': 'standing',
-            'cond': 'LINE RESET 2026-11-23: $320 -> $330 (10-year 4.92% on 2026-11-20; P/E 18.45x). || PASSED ALL FOUR '
-                    '4 Nov: PASS = ALL FOUR. (1) Q3 revenue at or above $2.08bn - the consensus, which is the top of '
-                    "the company's own $2.055-2.085bn range (46-48% growth). Q2 MISSED by $20m; meeting the range is "
-                    'not enough, it must clear it. (2) Adjusted EBITDA margin at or above 80% (guided about 83%) - '
-                    'compute costs must not be eating the margin. (3) NO SECOND GUIDE-DOWN: the Q4 revenue guidance '
-                    'midpoint must be at or above consensus. A second soft guide means the ad-model edge is eroding, '
-                    'not pausing. (4) No new government inquiry or legal action (the SEC closed its inquiry with no '
+            'cond': 'LINE RESET 2026-11-30: $330 -> $315 (10-year 4.94% on 2026-11-27; P/E 18.38x). || LINE RESET '
+                    '2026-11-23: $320 -> $330 (10-year 4.92% on 2026-11-20; P/E 18.45x). || PASSED ALL FOUR 4 Nov: '
+                    'PASS = ALL FOUR. (1) Q3 revenue at or above $2.08bn - the consensus, which is the top of the '
+                    "company's own $2.055-2.085bn range (46-48% growth). Q2 MISSED by $20m; meeting the range is not "
+                    'enough, it must clear it. (2) Adjusted EBITDA margin at or above 80% (guided about 83%) - compute '
+                    'costs must not be eating the margin. (3) NO SECOND GUIDE-DOWN: the Q4 revenue guidance midpoint '
+                    'must be at or above consensus. A second soft guide means the ad-model edge is eroding, not '
+                    'pausing. (4) No new government inquiry or legal action (the SEC closed its inquiry with no '
                     'action; the Jan 2026 short-seller allegations are disputed). FAIL ANY = no order, stays WATCH, '
                     'revisit 10 Dec. ⚠️ WHY NOT THE "50% GROWTH" BAR PROPOSED IN CHAT 23 OCT: AppLovin itself guides '
                     '46-48%, so a 50% bar would fail by design - corrected before writing. ⚠️ BEFORE 4 NOV: refresh '
@@ -5809,7 +5815,7 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'dl': 'Standing',
             'k': 'earnings',
             't': 'APP',
-            'w': 'Any close at or below $330 (one method, set 2026-11-23)'},
+            'w': 'Any close at or below $315 (one method, set 2026-11-30)'},
            {'a': 'DECIDE',
             'amt': 6489.31,
             'c': 'planned',
@@ -8596,85 +8602,87 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
            {'a': 'HOLD',
             'amt': 5619.72,
             'c': 'standing',
-            'cond': 'LINE RESET 2026-11-23: $180, -> $195 (10-year 4.92% on 2026-11-20; P/E 18.45x). || ALERT 21 Nov - '
-                    'CONDITION 1 MET (formal government action names Nvidia): California AG Rob Bonta announced a '
-                    'subpoena to Nvidia on 19 Nov (whether chips or confidential information reached China and whether '
-                    'investors were misled; corporate securities law). Also Reuters 20 Nov: SEC enforcement staff are '
-                    'examining potential accounting issues (two unnamed sources; formal or informal not stated; issues '
-                    'not named). NVDA closed 125.53 on 20 Nov (-14.01%). DECIDED 21 Nov (Salee): "Agree with plans on '
-                    'NVDA not trim yet." Keep holding 452 sh, no trim; buying stays suspended. SELL HALF (226 sh) on '
-                    'the next session if any of: Nvidia confirms a formal SEC investigation into revenue or a '
-                    'restatement; the 10-Q for the quarter ended 25 Oct is not filed by 4 Dec; the auditor raises a '
-                    'concern. Claude reports any trigger the same day and Salee gives the word before any sale. || '
-                    'DECIDED 18 Nov 2026 (Salee): "Agree HOLD on NVDA as your view till further advice by you." HOLD '
-                    'all 452 sh - no buy, no trim. Buying stays SUSPENDED (the $180 line and rung 3) until Claude '
-                    'advises otherwise; next scheduled look is the 10 Dec review, after the 1-2 Dec House interviews. '
-                    'Claude reports the same day and advises if: a formal government action names NVIDIA; the board '
-                    'investigation finds a compromise; the general counsel leaves; guidance is cut or gross margin is '
-                    "guided below 70%. No sale happens without Salee's word. || ⚠️ 12 Nov: CEO RESIGNED (trigger 2 "
-                    'fired); Kress interim CEO; results Tue 17 Nov US. Line stays SUSPENDED; decision after the '
-                    'results (Salee). || DECIDED 12 Nov 2026 (Salee): "For NVDA decide on 19 Nov whether Buy/Sell." No '
-                    'sale and no buy before then - HOLD all 452 sh. The pre-set trim rule Claude proposed on 12 Nov '
-                    '(sell ~70 sh if the CEO goes or a formal action is disclosed) is NOT adopted. If a trigger fires '
-                    'before 19 Nov, Claude reports it the same day and Salee decides. On Thu 19 Nov, after the 18 Nov '
-                    'results: BUY (resume the $180 line / rung 3), HOLD, or SELL (trim toward 8% of stocks). || ⚠️ '
-                    "ESCALATED AGAIN 12 Nov: (1) WSJ (via Motley Fool/Yahoo, Fortune): NVIDIA's board met Wed 11 Nov "
-                    'to discuss REMOVING the CEO; no outcome reported by 16:15 Bangkok 12 Nov; no successor named. '
-                    'NVDA about -7 to -9% pre-market (~$158-161) after closing 173.73. (2) The Information (via '
-                    'Fortune): Megaspeed moved at least $7.5bn of NVIDIA chips; DOJ, FBI and Congress reported to be '
-                    'looking at the matter; the House passed the Remote Access Security Act (Senate next); FT: NVIDIA '
-                    'now requires cloud clients to sell at least 51% to non-Chinese customers. No formal action naming '
-                    'NVIDIA yet, and trigger 2 (CEO leaves) has NOT fired - but it may within hours. UPDATED ODDS '
-                    '(Claude): A cleared 15% $200-215 | B drags on 35% $155-180 | C CEO leaves 38% $130-150 | D worst '
-                    'case 12% $100-110 -> weighted ~$156, about the pre-market price. PRE-SET RULE (proposed 12 Nov - '
-                    'NOT ADOPTED): if the CEO is removed or resigns, or any formal government action naming NVIDIA is '
-                    'disclosed -> SELL about 70 sh at the next US session (Day LIMIT near the live bid, after the '
-                    'first 30 minutes) to bring NVDA to ~8% of stocks; keep ~382 sh. If the board keeps him -> hold '
-                    'all 452 and decide on 19 Nov as planned. No sale on the pre-market gap alone. || APPROVED 11 Nov '
-                    '2026 (Salee): suspension and the four triggers confirmed. 10 Nov close 168.89 (below the '
-                    'suspended $180 line - no buy). || ⚠️ ESCALATED 10 Nov (Bloomberg, via Business Today): the story '
-                    "now touches NVIDIA's OWN conduct. (1) In late summer 2025 NVIDIA's general counsel called the "
-                    'Commerce under-secretary who runs export controls about the Megaspeed case; afterwards BIS '
-                    'investigators were told to route NVIDIA requests through his office - described as highly unusual '
-                    "- and the probe later stalled. (2) Bloomberg's trade-record analysis says NVIDIA's inventory "
-                    'count given to the US government undercounted chips sold to Megaspeed by about 50,000 units '
-                    '(billions of dollars); NVIDIA says it later inspected more warehouses but gave no number. NVIDIA '
-                    "says its counsel did not know of the CEO's relationship. No charge, penalty or licence action "
-                    'against NVIDIA. NEW 4th TRIGGER: any FORMAL government action naming NVIDIA (subpoena, charge, '
-                    'settlement, licence suspension disclosed in a filing) or the departure of the CEO or general '
-                    'counsel -> review a trim the same day. REVIEW BROUGHT FORWARD: decide hold vs trim on Thu 19 Nov '
-                    'after the 18 Nov results, not 10 Dec. || 9 Nov: NVDA CLOSED 178.67 (-4.3%), BELOW the suspended '
-                    '$180 line - no buy (suspension in force). || ⚠️ NVDA BUYS SUSPENDED 9 Nov 2026 (Claude; confirmed '
-                    'by Salee 11 Nov): on 8 Nov Jensen Huang admitted, in a letter to staff, a personal relationship '
-                    "with a person US intelligence reportedly links to a foreign intelligence effort; NVIDIA's board "
-                    'formed a committee of independent directors with outside counsel to investigate. The board says '
-                    'it has "no reason to believe" national security or NVIDIA secrets were compromised and has '
-                    'confidence in Huang, who remains CEO. Key-person and export-control/regulatory risk is now open. '
-                    'No new NVDA money until (a) the 18 Nov results and call AND (b) the board gives a first update. '
-                    'HOLD the 452 shares - no sale. Sell/review triggers: the investigation finds a compromise; Huang '
-                    'leaves without a named successor; or export licences or penalties hit NVIDIA. || -21.9%. The '
-                    "'something broke and I want to own it anyway' price. || FUNDING (8 Nov): no new money until Feb "
-                    '2027 ($100,000). Until then a buy is paid only from cash plus SGOV above the $50,000 '
-                    'crash-reserve floor (~$4,700 after the 9-11 Nov buys, ~$1,700 after NVDA 18 Nov). If this fires '
-                    'before February and does not fit, it WAITS for the February money - no SGOV sale below the floor.',
+            'cond': 'LINE RESET 2026-11-30: $195 -> $165 (10-year 4.94% on 2026-11-27; P/E 18.38x). || LINE RESET '
+                    '2026-11-23: $180, -> $195 (10-year 4.92% on 2026-11-20; P/E 18.45x). || ALERT 21 Nov - CONDITION '
+                    '1 MET (formal government action names Nvidia): California AG Rob Bonta announced a subpoena to '
+                    'Nvidia on 19 Nov (whether chips or confidential information reached China and whether investors '
+                    'were misled; corporate securities law). Also Reuters 20 Nov: SEC enforcement staff are examining '
+                    'potential accounting issues (two unnamed sources; formal or informal not stated; issues not '
+                    'named). NVDA closed 125.53 on 20 Nov (-14.01%). DECIDED 21 Nov (Salee): "Agree with plans on NVDA '
+                    'not trim yet." Keep holding 452 sh, no trim; buying stays suspended. SELL HALF (226 sh) on the '
+                    'next session if any of: Nvidia confirms a formal SEC investigation into revenue or a restatement; '
+                    'the 10-Q for the quarter ended 25 Oct is not filed by 4 Dec; the auditor raises a concern. Claude '
+                    'reports any trigger the same day and Salee gives the word before any sale. || DECIDED 18 Nov 2026 '
+                    '(Salee): "Agree HOLD on NVDA as your view till further advice by you." HOLD all 452 sh - no buy, '
+                    'no trim. Buying stays SUSPENDED (the $180 line and rung 3) until Claude advises otherwise; next '
+                    'scheduled look is the 10 Dec review, after the 1-2 Dec House interviews. Claude reports the same '
+                    'day and advises if: a formal government action names NVIDIA; the board investigation finds a '
+                    'compromise; the general counsel leaves; guidance is cut or gross margin is guided below 70%. No '
+                    "sale happens without Salee's word. || ⚠️ 12 Nov: CEO RESIGNED (trigger 2 fired); Kress interim "
+                    'CEO; results Tue 17 Nov US. Line stays SUSPENDED; decision after the results (Salee). || DECIDED '
+                    '12 Nov 2026 (Salee): "For NVDA decide on 19 Nov whether Buy/Sell." No sale and no buy before then '
+                    '- HOLD all 452 sh. The pre-set trim rule Claude proposed on 12 Nov (sell ~70 sh if the CEO goes '
+                    'or a formal action is disclosed) is NOT adopted. If a trigger fires before 19 Nov, Claude reports '
+                    'it the same day and Salee decides. On Thu 19 Nov, after the 18 Nov results: BUY (resume the $180 '
+                    'line / rung 3), HOLD, or SELL (trim toward 8% of stocks). || ⚠️ ESCALATED AGAIN 12 Nov: (1) WSJ '
+                    "(via Motley Fool/Yahoo, Fortune): NVIDIA's board met Wed 11 Nov to discuss REMOVING the CEO; no "
+                    'outcome reported by 16:15 Bangkok 12 Nov; no successor named. NVDA about -7 to -9% pre-market '
+                    '(~$158-161) after closing 173.73. (2) The Information (via Fortune): Megaspeed moved at least '
+                    '$7.5bn of NVIDIA chips; DOJ, FBI and Congress reported to be looking at the matter; the House '
+                    'passed the Remote Access Security Act (Senate next); FT: NVIDIA now requires cloud clients to '
+                    'sell at least 51% to non-Chinese customers. No formal action naming NVIDIA yet, and trigger 2 '
+                    '(CEO leaves) has NOT fired - but it may within hours. UPDATED ODDS (Claude): A cleared 15% '
+                    '$200-215 | B drags on 35% $155-180 | C CEO leaves 38% $130-150 | D worst case 12% $100-110 -> '
+                    'weighted ~$156, about the pre-market price. PRE-SET RULE (proposed 12 Nov - NOT ADOPTED): if the '
+                    'CEO is removed or resigns, or any formal government action naming NVIDIA is disclosed -> SELL '
+                    'about 70 sh at the next US session (Day LIMIT near the live bid, after the first 30 minutes) to '
+                    'bring NVDA to ~8% of stocks; keep ~382 sh. If the board keeps him -> hold all 452 and decide on '
+                    '19 Nov as planned. No sale on the pre-market gap alone. || APPROVED 11 Nov 2026 (Salee): '
+                    'suspension and the four triggers confirmed. 10 Nov close 168.89 (below the suspended $180 line - '
+                    "no buy). || ⚠️ ESCALATED 10 Nov (Bloomberg, via Business Today): the story now touches NVIDIA's "
+                    "OWN conduct. (1) In late summer 2025 NVIDIA's general counsel called the Commerce under-secretary "
+                    'who runs export controls about the Megaspeed case; afterwards BIS investigators were told to '
+                    'route NVIDIA requests through his office - described as highly unusual - and the probe later '
+                    "stalled. (2) Bloomberg's trade-record analysis says NVIDIA's inventory count given to the US "
+                    'government undercounted chips sold to Megaspeed by about 50,000 units (billions of dollars); '
+                    'NVIDIA says it later inspected more warehouses but gave no number. NVIDIA says its counsel did '
+                    "not know of the CEO's relationship. No charge, penalty or licence action against NVIDIA. NEW 4th "
+                    'TRIGGER: any FORMAL government action naming NVIDIA (subpoena, charge, settlement, licence '
+                    'suspension disclosed in a filing) or the departure of the CEO or general counsel -> review a trim '
+                    'the same day. REVIEW BROUGHT FORWARD: decide hold vs trim on Thu 19 Nov after the 18 Nov results, '
+                    'not 10 Dec. || 9 Nov: NVDA CLOSED 178.67 (-4.3%), BELOW the suspended $180 line - no buy '
+                    '(suspension in force). || ⚠️ NVDA BUYS SUSPENDED 9 Nov 2026 (Claude; confirmed by Salee 11 Nov): '
+                    'on 8 Nov Jensen Huang admitted, in a letter to staff, a personal relationship with a person US '
+                    "intelligence reportedly links to a foreign intelligence effort; NVIDIA's board formed a committee "
+                    'of independent directors with outside counsel to investigate. The board says it has "no reason to '
+                    'believe" national security or NVIDIA secrets were compromised and has confidence in Huang, who '
+                    'remains CEO. Key-person and export-control/regulatory risk is now open. No new NVDA money until '
+                    '(a) the 18 Nov results and call AND (b) the board gives a first update. HOLD the 452 shares - no '
+                    'sale. Sell/review triggers: the investigation finds a compromise; Huang leaves without a named '
+                    "successor; or export licences or penalties hit NVIDIA. || -21.9%. The 'something broke and I want "
+                    "to own it anyway' price. || FUNDING (8 Nov): no new money until Feb 2027 ($100,000). Until then a "
+                    'buy is paid only from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 after the '
+                    '9-11 Nov buys, ~$1,700 after NVDA 18 Nov). If this fires before February and does not fit, it '
+                    'WAITS for the February money - no SGOV sale below the floor.',
             'd': '',
             'dl': 'Standing',
             'k': 'limit',
             't': 'NVDA',
-            'w': 'SUSPENDED - no buying until Salee lifts it. Line under the one method: any close at or below $195'},
+            'w': 'SUSPENDED - no buying until Salee lifts it. Line under the one method: any close at or below $165'},
            {'a': 'TRIGGER',
             'amt': 10466.91,
             'c': 'standing',
-            'cond': 'LINE RESET 2026-11-23: $150 -> $35 (10-year 4.92% on 2026-11-20; P/E 18.45x). || Forward P/E 85.7 '
-                    'and priced near the analyst average; wait for a better price. Condition set in the 21 Sep budget '
-                    'reset. || FUNDING (8 Nov): no new money until Feb 2027 ($100,000). Until then a buy is paid only '
-                    'from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 after the 9-11 Nov buys, '
-                    '~$1,700 after NVDA 18 Nov). If this fires before February and does not fit, it WAITS for the '
-                    'February money - no SGOV sale below the floor.',
+            'cond': 'LINE RESET 2026-11-30: $35 -> $34 (10-year 4.94% on 2026-11-27; P/E 18.38x). || LINE RESET '
+                    '2026-11-23: $150 -> $35 (10-year 4.92% on 2026-11-20; P/E 18.45x). || Forward P/E 85.7 and priced '
+                    'near the analyst average; wait for a better price. Condition set in the 21 Sep budget reset. || '
+                    'FUNDING (8 Nov): no new money until Feb 2027 ($100,000). Until then a buy is paid only from cash '
+                    'plus SGOV above the $50,000 crash-reserve floor (~$4,700 after the 9-11 Nov buys, ~$1,700 after '
+                    'NVDA 18 Nov). If this fires before February and does not fit, it WAITS for the February money - '
+                    'no SGOV sale below the floor.',
             'd': '',
             'k': 'trigger',
             't': 'PLTR',
-            'w': 'Any close at or below $35 (one method, set 2026-11-23)'},
+            'w': 'Any close at or below $34 (one method, set 2026-11-30)'},
            {'a': 'TRIGGER',
             'amt': 0,
             'c': 'done',
@@ -11045,87 +11053,93 @@ BUYPLAN = {'hours': 'POEMS follows the US session 21:30 to 04:00 Bangkok. Place 
            'Commission 0.214%, minimum $8.56 - share counts already allow for it.',
            'Send the POEMS confirmation the same day; Claude books the fill.']}
 
-PLINES = {'set': '2026-11-23',
- 'ust10': 4.92,
- 'ust10d': '2026-11-20',
- 'bpe': 18.45,
- 'fx': 33.94,
- 'fxd': '2026-11-20',
- 'src': 'Weekly run 23 Nov. 10-year 4.92% (20 Nov): US Treasury daily par yield curve CSV and YCharts 10 Year Treasury '
-        "Rate. USD/THB 33.94: Trading Economics ('fell to 33.9420 on November 20, 2026').",
+PLINES = {'set': '2026-11-30',
+ 'ust10': 4.94,
+ 'ust10d': '2026-11-27',
+ 'bpe': 18.38,
+ 'fx': 33.921,
+ 'fxd': '2026-11-27',
+ 'src': '10Y: YCharts 10-year indicator (4.94% Nov 27) + Trading Economics US10Y (4.94% Nov 27); USD/THB: Trading '
+        'Economics (33.9210 on Nov 27, 2026)',
  'method': 'Line = lower of (a) fair value x 0.70 and (b) forward EPS x 100/(10-year + 0.5); rounded down ($1 under '
            '$100, $5 to $999, $10 above). Adopted by Salee 22 Nov 2026; reset every Monday with the latest 10-year '
            'close and USD/THB. A hit buys only where a standing line row has money; otherwise it is information.',
- 'lines': {'GOOGL': {'line': 245, 'a': 300.38, 'b': 246.68, 'eps': 13.37, 'fv': 429.12, 'by': 'b', 'pxset': 265.3},
-           'MSFT': {'line': 360, 'a': 421.21, 'b': 364.94, 'eps': 19.78, 'fv': 601.73, 'by': 'b', 'pxset': 484.52},
-           'AMZN': {'line': 170, 'a': 232.2, 'b': 173.43, 'eps': 9.4, 'fv': 331.72, 'by': 'b', 'pxset': 246.82},
-           'META': {'line': 590, 'a': 591.34, 'b': 607.74, 'eps': 32.94, 'fv': 844.77, 'by': 'a', 'pxset': 596.22},
-           'NVDA': {'line': 195, 'a': 195.74, 'b': 222.51, 'eps': 12.06, 'fv': 279.63, 'by': 'a', 'pxset': 125.53},
-           'AVGO': {'line': 320, 'a': 370.37, 'b': 320.66, 'eps': 17.38, 'fv': 529.1, 'by': 'b', 'pxset': 304.41},
-           'AMD': {'line': 200, 'a': 446.33, 'b': 204.98, 'eps': 11.11, 'fv': 637.61, 'by': 'b', 'pxset': 424.39},
-           'ARM': {'line': 44, 'a': 203.5, 'b': 44.1, 'eps': 2.39, 'fv': 290.71, 'by': 'b', 'pxset': 152.2},
-           'MRVL': {'line': 100, 'a': 239.01, 'b': 104.24, 'eps': 5.65, 'fv': 341.44, 'by': 'b', 'pxset': 138.47},
-           'CDNS': {'line': 155, 'a': 284.37, 'b': 158.85, 'eps': 8.61, 'fv': 406.24, 'by': 'b', 'pxset': 304.88},
-           'SNPS': {'line': 325, 'a': 410.87, 'b': 326.01, 'eps': 17.67, 'fv': 586.95, 'by': 'b', 'pxset': 430.91},
-           'MPWR': {'line': 595, 'a': 1260.0, 'b': 596.12, 'eps': 32.31, 'fv': 1800.0, 'by': 'b', 'pxset': 1295.86},
-           'TSM': {'line': 390, 'a': 409.07, 'b': 393.54, 'eps': 21.33, 'fv': 584.39, 'by': 'b', 'pxset': 318.71},
-           'ASML': {'line': 1170, 'a': 1506.4, 'b': 1172.31, 'eps': 63.54, 'fv': 2152.0, 'by': 'b', 'pxset': 1266.28},
-           'LRCX': {'line': 185, 'a': 254.82, 'b': 189.48, 'eps': 10.27, 'fv': 364.03, 'by': 'b', 'pxset': 203.68},
-           'AMAT': {'line': 350, 'a': 408.92, 'b': 354.06, 'eps': 19.19, 'fv': 584.17, 'by': 'b', 'pxset': 338.93},
-           'KLAC': {'line': 100, 'a': 162.67, 'b': 100.74, 'eps': 5.46, 'fv': 232.38, 'by': 'b', 'pxset': 141.48},
-           'TER': {'line': 170, 'a': 311.83, 'b': 171.95, 'eps': 9.32, 'fv': 445.47, 'by': 'b', 'pxset': 227.43},
-           'MU': {'line': 1090, 'a': 1093.4, 'b': 3264.54, 'eps': 176.94, 'fv': 1562.0, 'by': 'a', 'pxset': 594.51},
-           'SNDK': {'line': 175, 'a': 179.14, 'b': 495.57, 'eps': 26.86, 'fv': 255.92, 'by': 'a', 'pxset': 79.25},
-           'STX': {'line': 640, 'a': 764.4, 'b': 644.64, 'eps': 34.94, 'fv': 1092.0, 'by': 'b', 'pxset': 457.01},
-           'ANET': {'line': 85, 'a': 170.51, 'b': 85.79, 'eps': 4.65, 'fv': 243.59, 'by': 'b', 'pxset': 167.6},
-           'APH': {'line': 54, 'a': 72.08, 'b': 54.98, 'eps': 2.98, 'fv': 102.97, 'by': 'b', 'pxset': 75.61},
-           'GLW': {'line': 69, 'a': 131.19, 'b': 69.37, 'eps': 3.76, 'fv': 187.41, 'by': 'b', 'pxset': 105.97},
-           'LITE': {'line': 400, 'a': 815.5, 'b': 402.03, 'eps': 21.79, 'fv': 1165.0, 'by': 'b', 'pxset': 460.55},
-           'COHR': {'line': 170, 'a': 276.35, 'b': 173.25, 'eps': 9.39, 'fv': 394.79, 'by': 'b', 'pxset': 187.21},
-           'ALAB': {'line': 100, 'a': 271.85, 'b': 103.69, 'eps': 5.62, 'fv': 388.36, 'by': 'b', 'pxset': 180.35},
-           'CRDO': {'line': 130, 'a': 198.84, 'b': 134.69, 'eps': 7.3, 'fv': 284.05, 'by': 'b', 'pxset': 117.76},
-           'FN': {'line': 335, 'a': 481.45, 'b': 337.08, 'eps': 18.27, 'fv': 687.78, 'by': 'b', 'pxset': 311.71},
-           'FSLR': {'line': 190, 'a': 191.57, 'b': 387.82, 'eps': 21.02, 'fv': 273.67, 'by': 'a', 'pxset': 151.95},
-           'CGNX': {'line': 33, 'a': 55.56, 'b': 33.03, 'eps': 1.79, 'fv': 79.37, 'by': 'b', 'pxset': 47.66},
-           'SPCX': {'line': 52, 'a': 180.94, 'b': 52.03, 'eps': 2.82, 'fv': 258.49, 'by': 'b', 'pxset': 138.43},
+ 'lines': {'GOOGL': {'line': 245, 'a': 277.99, 'b': 245.74, 'eps': 13.37, 'fv': 397.13, 'by': 'b', 'pxset': 274.96},
+           'MSFT': {'line': 360, 'a': 445.28, 'b': 363.74, 'eps': 19.79, 'fv': 636.12, 'by': 'b', 'pxset': 492.85},
+           'AMZN': {'line': 170, 'a': 228.44, 'b': 172.77, 'eps': 9.4, 'fv': 326.34, 'by': 'b', 'pxset': 254.12},
+           'META': {'line': 585, 'a': 589.78, 'b': 605.25, 'eps': 32.93, 'fv': 842.54, 'by': 'a', 'pxset': 628.96},
+           'NVDA': {'line': 165, 'a': 169.7, 'b': 221.48, 'eps': 12.05, 'fv': 242.43, 'by': 'a', 'pxset': 150.49},
+           'AVGO': {'line': 315, 'a': 368.53, 'b': 319.26, 'eps': 17.37, 'fv': 526.47, 'by': 'b', 'pxset': 312.34},
+           'AMD': {'line': 200, 'a': 454.92, 'b': 204.2, 'eps': 11.11, 'fv': 649.89, 'by': 'b', 'pxset': 424.54},
+           'ARM': {'line': 43, 'a': 191.38, 'b': 43.93, 'eps': 2.39, 'fv': 273.4, 'by': 'b', 'pxset': 171.55},
+           'MRVL': {'line': 100, 'a': 204.81, 'b': 103.85, 'eps': 5.65, 'fv': 292.58, 'by': 'b', 'pxset': 140.54},
+           'CDNS': {'line': 155, 'a': 285.8, 'b': 158.07, 'eps': 8.6, 'fv': 408.29, 'by': 'b', 'pxset': 303.91},
+           'SNPS': {'line': 320, 'a': 410.87, 'b': 324.77, 'eps': 17.67, 'fv': 586.95, 'by': 'b', 'pxset': 420.07},
+           'MPWR': {'line': 590, 'a': 1260.0, 'b': 593.67, 'eps': 32.3, 'fv': 1800.0, 'by': 'b', 'pxset': 1265.02},
+           'TSM': {'line': 390, 'a': 410.68, 'b': 391.86, 'eps': 21.32, 'fv': 586.69, 'by': 'b', 'pxset': 353.34},
+           'ASML': {'line': 1160, 'a': 1473.5, 'b': 1167.68, 'eps': 63.53, 'fv': 2105.0, 'by': 'b', 'pxset': 1325.82},
+           'LRCX': {'line': 185, 'a': 253.47, 'b': 188.76, 'eps': 10.27, 'fv': 362.1, 'by': 'b', 'pxset': 192.69},
+           'AMAT': {'line': 350, 'a': 408.92, 'b': 352.53, 'eps': 19.18, 'fv': 584.17, 'by': 'b', 'pxset': 322.04},
+           'KLAC': {'line': 100, 'a': 153.73, 'b': 100.35, 'eps': 5.46, 'fv': 219.62, 'by': 'b', 'pxset': 140.86},
+           'TER': {'line': 170, 'a': 297.27, 'b': 171.3, 'eps': 9.32, 'fv': 424.67, 'by': 'b', 'pxset': 222.96},
+           'MU': {'line': 1070, 'a': 1071.0, 'b': 3248.85, 'eps': 176.76, 'fv': 1530.0, 'by': 'a', 'pxset': 646.95},
+           'SNDK': {'line': 170, 'a': 171.47, 'b': 493.32, 'eps': 26.84, 'fv': 244.96, 'by': 'a', 'pxset': 85.36},
+           'STX': {'line': 640, 'a': 731.5, 'b': 642.01, 'eps': 34.93, 'fv': 1045.0, 'by': 'b', 'pxset': 509.66},
+           'ANET': {'line': 85, 'a': 170.51, 'b': 85.47, 'eps': 4.65, 'fv': 243.59, 'by': 'b', 'pxset': 174.73},
+           'APH': {'line': 54, 'a': 74.88, 'b': 54.77, 'eps': 2.98, 'fv': 106.97, 'by': 'b', 'pxset': 75.14},
+           'GLW': {'line': 69, 'a': 122.46, 'b': 69.11, 'eps': 3.76, 'fv': 174.94, 'by': 'b', 'pxset': 105.08},
+           'LITE': {'line': 400, 'a': 715.4, 'b': 400.32, 'eps': 21.78, 'fv': 1022.0, 'by': 'b', 'pxset': 514.63},
+           'COHR': {'line': 170, 'a': 260.34, 'b': 172.77, 'eps': 9.4, 'fv': 371.92, 'by': 'b', 'pxset': 223.79},
+           'ALAB': {'line': 100, 'a': 240.9, 'b': 103.3, 'eps': 5.62, 'fv': 344.15, 'by': 'b', 'pxset': 206.84},
+           'CRDO': {'line': 130, 'a': 198.84, 'b': 133.99, 'eps': 7.29, 'fv': 284.05, 'by': 'b', 'pxset': 115.57},
+           'FN': {'line': 335, 'a': 481.45, 'b': 335.8, 'eps': 18.27, 'fv': 687.78, 'by': 'b', 'pxset': 307.59},
+           'FSLR': {'line': 190, 'a': 191.57, 'b': 386.16, 'eps': 21.01, 'fv': 273.67, 'by': 'a', 'pxset': 149.77},
+           'CGNX': {'line': 32, 'a': 55.56, 'b': 32.9, 'eps': 1.79, 'fv': 79.37, 'by': 'b', 'pxset': 48.41},
+           'SPCX': {'line': 51, 'a': 179.98, 'b': 51.83, 'eps': 2.82, 'fv': 257.11, 'by': 'b', 'pxset': 133.59},
            'RKLB': {'line': None,
-                    'a': 71.5,
+                    'a': 65.17,
                     'b': None,
                     'eps': None,
-                    'fv': 102.15,
+                    'fv': 93.1,
                     'by': None,
                     'why': 'no forward earnings - no line'},
-           'PLTR': {'line': 35, 'a': 144.66, 'b': 35.05, 'eps': 1.9, 'fv': 206.66, 'by': 'b', 'pxset': 153.68},
-           'LHX': {'line': 225, 'a': 226.57, 'b': 232.29, 'eps': 12.59, 'fv': 323.67, 'by': 'a', 'pxset': 256.54},
-           'KTOS': {'line': 17, 'a': 68.83, 'b': 17.53, 'eps': 0.95, 'fv': 98.33, 'by': 'b', 'pxset': 29.65},
-           'AVAV': {'line': 61, 'a': 149.15, 'b': 61.81, 'eps': 3.35, 'fv': 213.07, 'by': 'b', 'pxset': 95.91},
-           'DDOG': {'line': 48, 'a': 205.1, 'b': 48.89, 'eps': 2.65, 'fv': 293.0, 'by': 'b', 'pxset': 166.46},
-           'ISRG': {'line': 220, 'a': 334.81, 'b': 222.32, 'eps': 12.05, 'fv': 478.3, 'by': 'b', 'pxset': 407.24},
-           'ORCL': {'line': 155, 'a': 165.58, 'b': 157.19, 'eps': 8.52, 'fv': 236.54, 'by': 'b', 'pxset': 110.57},
-           'V': {'line': 265, 'a': 298.77, 'b': 268.82, 'eps': 14.57, 'fv': 426.82, 'by': 'b', 'pxset': 402.25},
-           'HOOD': {'line': 45, 'a': 94.43, 'b': 45.94, 'eps': 2.49, 'fv': 134.9, 'by': 'b', 'pxset': 62.2},
-           'PANW': {'line': 77, 'a': 280.0, 'b': 77.12, 'eps': 4.18, 'fv': 400.0, 'by': 'b', 'pxset': 361.73},
-           'CRWD': {'line': 26, 'a': 173.07, 'b': 26.01, 'eps': 1.41, 'fv': 247.25, 'by': 'b', 'pxset': 243.46},
-           'FTNT': {'line': 64, 'a': 118.52, 'b': 64.76, 'eps': 3.51, 'fv': 169.31, 'by': 'b', 'pxset': 131.46},
-           'NET': {'line': 27, 'a': 240.39, 'b': 27.31, 'eps': 1.48, 'fv': 343.42, 'by': 'b', 'pxset': 303.68},
-           'BWXT': {'line': 91, 'a': 146.61, 'b': 91.88, 'eps': 4.98, 'fv': 209.44, 'by': 'b', 'pxset': 117.06},
-           'GEV': {'line': 385, 'a': 856.8, 'b': 387.63, 'eps': 21.01, 'fv': 1224.0, 'by': 'b', 'pxset': 699.56},
-           'ETN': {'line': 275, 'a': 339.83, 'b': 279.7, 'eps': 15.16, 'fv': 485.47, 'by': 'b', 'pxset': 330.57},
-           'VRT': {'line': 145, 'a': 233.1, 'b': 146.31, 'eps': 7.93, 'fv': 333.0, 'by': 'b', 'pxset': 166.31},
-           'PWR': {'line': 340, 'a': 532.27, 'b': 343.17, 'eps': 18.6, 'fv': 760.39, 'by': 'b', 'pxset': 587.43},
-           'BE': {'line': 89, 'a': 199.34, 'b': 89.48, 'eps': 4.85, 'fv': 284.77, 'by': 'b', 'pxset': 142.39},
-           'CEG': {'line': 230, 'a': 236.65, 'b': 233.39, 'eps': 12.65, 'fv': 338.07, 'by': 'b', 'pxset': 252.03},
-           'VST': {'line': 145, 'a': 146.2, 'b': 174.54, 'eps': 9.46, 'fv': 208.86, 'by': 'a', 'pxset': 124.15},
-           'AAPL': {'line': 165, 'a': 233.3, 'b': 169.19, 'eps': 9.17, 'fv': 333.28, 'by': 'b', 'pxset': 342.56},
-           'NFLX': {'line': 59, 'a': 59.38, 'b': 66.24, 'eps': 3.59, 'fv': 84.83, 'by': 'a', 'pxset': 58.46},
-           'APP': {'line': 330, 'a': 330.18, 'b': 331.18, 'eps': 17.95, 'fv': 471.69, 'by': 'a', 'pxset': 379.02},
-           'SE': {'line': 72, 'a': 105.03, 'b': 72.32, 'eps': 3.92, 'fv': 150.04, 'by': 'b', 'pxset': 65.94},
-           'CAT': {'line': 530, 'a': 662.03, 'b': 534.5, 'eps': 28.97, 'fv': 945.76, 'by': 'b', 'pxset': 510.45},
-           'GE': {'line': 160, 'a': 265.23, 'b': 164.02, 'eps': 8.89, 'fv': 378.9, 'by': 'b', 'pxset': 318.88},
-           'STRL': {'line': 410, 'a': 585.7, 'b': 414.57, 'eps': 22.47, 'fv': 836.71, 'by': 'b', 'pxset': 273.25},
-           'TSEM': {'line': 95, 'a': 219.05, 'b': 95.2, 'eps': 5.16, 'fv': 312.93, 'by': 'b', 'pxset': 127.77},
-           'CIEN': {'line': 190, 'a': 359.09, 'b': 192.06, 'eps': 10.41, 'fv': 512.99, 'by': 'b', 'pxset': 262.63}},
+           'PLTR': {'line': 34, 'a': 156.03, 'b': 34.92, 'eps': 1.9, 'fv': 222.9, 'by': 'b', 'pxset': 172.17},
+           'LHX': {'line': 230, 'a': 235.43, 'b': 231.59, 'eps': 12.6, 'fv': 336.33, 'by': 'b', 'pxset': 266.09},
+           'KTOS': {'line': 17, 'a': 68.83, 'b': 17.46, 'eps': 0.95, 'fv': 98.33, 'by': 'b', 'pxset': 30.39},
+           'AVAV': {'line': 61, 'a': 149.15, 'b': 61.57, 'eps': 3.35, 'fv': 213.07, 'by': 'b', 'pxset': 95.78},
+           'DDOG': {'line': 48, 'a': 205.6, 'b': 48.71, 'eps': 2.65, 'fv': 293.71, 'by': 'b', 'pxset': 165.75},
+           'ISRG': {'line': 220, 'a': 340.6, 'b': 221.48, 'eps': 12.05, 'fv': 486.57, 'by': 'b', 'pxset': 430.18},
+           'ORCL': {'line': 155, 'a': 165.04, 'b': 156.6, 'eps': 8.52, 'fv': 235.77, 'by': 'b', 'pxset': 107.13},
+           'V': {'line': 265, 'a': 314.34, 'b': 267.98, 'eps': 14.58, 'fv': 449.06, 'by': 'b', 'pxset': 429.56},
+           'HOOD': {'line': 45, 'a': 94.43, 'b': 45.77, 'eps': 2.49, 'fv': 134.9, 'by': 'b', 'pxset': 67.92},
+           'PANW': {'line': 76, 'a': 286.8, 'b': 76.83, 'eps': 4.18, 'fv': 409.72, 'by': 'b', 'pxset': 366.76},
+           'CRWD': {'line': 23, 'a': 175.9, 'b': 23.16, 'eps': 1.26, 'fv': 251.28, 'by': 'b', 'pxset': 216.73},
+           'FTNT': {'line': 64, 'a': 101.28, 'b': 64.51, 'eps': 3.51, 'fv': 144.68, 'by': 'b', 'pxset': 139.48},
+           'NET': {'line': 27, 'a': 240.39, 'b': 27.2, 'eps': 1.48, 'fv': 343.42, 'by': 'b', 'pxset': 296.79},
+           'BWXT': {'line': 91, 'a': 146.61, 'b': 91.53, 'eps': 4.98, 'fv': 209.44, 'by': 'b', 'pxset': 116.57},
+           'GEV': {'line': 385, 'a': 833.7, 'b': 386.16, 'eps': 21.01, 'fv': 1191.0, 'by': 'b', 'pxset': 735.31},
+           'ETN': {'line': 275, 'a': 325.97, 'b': 278.82, 'eps': 15.17, 'fv': 465.67, 'by': 'b', 'pxset': 325.92},
+           'VRT': {'line': 145, 'a': 233.1, 'b': 145.75, 'eps': 7.93, 'fv': 333.0, 'by': 'b', 'pxset': 178.71},
+           'PWR': {'line': 340, 'a': 539.29, 'b': 341.87, 'eps': 18.6, 'fv': 770.42, 'by': 'b', 'pxset': 580.6},
+           'BE': {'line': 89, 'a': 197.88, 'b': 89.14, 'eps': 4.85, 'fv': 282.69, 'by': 'b', 'pxset': 163.02},
+           'CEG': {'line': 230, 'a': 238.27, 'b': 232.51, 'eps': 12.65, 'fv': 340.38, 'by': 'b', 'pxset': 238.1},
+           'VST': {'line': 140, 'a': 140.51, 'b': 173.87, 'eps': 9.46, 'fv': 200.73, 'by': 'a', 'pxset': 122.65},
+           'AAPL': {'line': 165, 'a': 241.94, 'b': 168.54, 'eps': 9.17, 'fv': 345.63, 'by': 'b', 'pxset': 358.54},
+           'NFLX': {'line': 59, 'a': 59.18, 'b': 65.98, 'eps': 3.59, 'fv': 84.55, 'by': 'a', 'pxset': 60.93},
+           'APP': {'line': 315, 'a': 317.3, 'b': 329.92, 'eps': 17.95, 'fv': 453.28, 'by': 'a', 'pxset': 399.21},
+           'SE': {'line': 72, 'a': 105.03, 'b': 72.05, 'eps': 3.92, 'fv': 150.04, 'by': 'b', 'pxset': 69.11},
+           'CAT': {'line': 530, 'a': 565.08, 'b': 532.47, 'eps': 28.97, 'fv': 807.26, 'by': 'b', 'pxset': 561.74},
+           'GE': {'line': 160, 'a': 265.23, 'b': 163.4, 'eps': 8.89, 'fv': 378.9, 'by': 'b', 'pxset': 323.94},
+           'STRL': {'line': 410, 'a': 475.92, 'b': 413.18, 'eps': 22.48, 'fv': 679.88, 'by': 'b', 'pxset': 272.25},
+           'TSEM': {'line': 94, 'a': 219.05, 'b': 94.84, 'eps': 5.16, 'fv': 312.93, 'by': 'b', 'pxset': 129.89},
+           'CIEN': {'line': 190, 'a': 358.22, 'b': 191.15, 'eps': 10.4, 'fv': 511.74, 'by': 'b', 'pxset': 256.58}},
  'history': [{'set': '2026-11-23',
+              'ust10': 4.92,
+              'ust10d': '2026-11-20',
+              'bpe': 18.45,
+              'fx': 33.94,
+              'fxd': '2026-11-20'},
+             {'set': '2026-11-23',
               'ust10': 4.92,
               'ust10d': '2026-11-20',
               'bpe': 18.45,
