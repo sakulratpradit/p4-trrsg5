@@ -16,6 +16,7 @@ sys.path.insert(0, HERE)
 import portfolio_data as P
 from gen_stock_notes import FOLLOW_UPS, week_label
 import method_note
+import dc_note
 import re as _re
 
 
@@ -151,7 +152,7 @@ def build(out_path):
         })
     fups = [{'t': f[0], 'type': f[1], 'text': f[2], 'raised': f[3]} for f in FOLLOW_UPS]
     today = datetime.date.today().strftime('%b %d, %Y')
-    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'expat': expat_html()},
+    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html()},
                       ensure_ascii=False).replace('</', '<\\/')
 
     page = """<!doctype html>
@@ -241,6 +242,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
     <div class="chip" data-f="pline">Price line calculation</div>
     <div class="chip" data-f="fcf">FCF margin</div>
     <div class="chip" data-f="roic">ROIC method</div>
+    <div class="chip" data-f="dc">Data-centre exposure</div>
     <div class="chip" data-f="expat">Expats leaving Bangkok (P2)</div>
     <div class="chip" data-f="rules">All rules on one sheet</div>
     <div class="chip" data-f="gates">Rate gates</div>
@@ -307,6 +309,7 @@ function render(){
   if(filter==='pline'){ out.innerHTML = DATA.pline; return; }
   if(filter==='fcf'){ out.innerHTML = DATA.fcf; return; }
   if(filter==='roic'){ out.innerHTML = DATA.roic; return; }
+  if(filter==='dc'){ out.innerHTML = DATA.dc; return; }
   if(filter==='expat'){ out.innerHTML = DATA.expat; return; }
   if(filter==='perf'){ out.innerHTML = DATA.perf; return; }
   if(filter==='fup'){
