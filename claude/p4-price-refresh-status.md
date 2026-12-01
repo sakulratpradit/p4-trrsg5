@@ -1,19 +1,16 @@
 # P4 price refresh — status
 
-**Run:** 2026-11-28 03:35–03:55 UTC (03:30 UTC scheduled pass)
-**Trading date recorded:** 2026-11-27 (post-Thanksgiving half-day, 1:00 PM ET close) — recorded by the earlier 00:30 pass
-**Result:** NOT PUSHED (no price edits this pass) — board already current; status-doc-only commit pushed
-**Prices changed:** 0 (first check: 61 of 63 tickers already carry pxd = 2026-11-27, so the 00:30 pass succeeded — stopped per the job's first-check rule)
-**Commit of record for the 27 Nov closes:** `16948ce` (00:30 pass)
-
-## AMAT retry (the one task this pass owned)
-The 00:30 doc asked this pass to retry AMAT. Retried — **still unresolved; price stays at the 25 Nov close (311.18, pxd 2026-11-25).** What was found:
-- **Triangulation points to 322.04 (+10.86, +3.49% on prev 311.18)**: GuruFocus article title "After 3.5% Gain — GF Value $285.35 vs Price $322.04" (article 9228911, fetch fails with client_error, so its date stamp could not be read), Fox Business search-result title "(+10.86)", and the 00:30 pass's fool.com implied field (322.04) agree. A MarketBeat instant alert URL-dated 2026-11-27 ("Up 2.7%", midday) is consistent in direction.
-- **But no fetchable page carried a dated 27 Nov close.** Fox Business served a 10:02 AM EDT Nov-27 intraday capture (310.37) twice; Schwab wallst summary stamped "4:00pm ET 11/25/2026" (311.18); StockTitan overview still pre-market ("closed at $311.18 on November 25", snapshot 05:15 EST Nov 27); stockanalysis.com history still frozen at Nov 25 site-wide; Google Finance both cache forms absurdly stale (Oct 9 / Sep 25); GuruFocus and MarketBeat article fetches fail at the site.
-- Per the absolute rule (a number must come from a fetched, dated print — a search-result title is not one), AMAT was left unchanged. The Tue 1 Dec run books the Mon 30 Nov close and supersedes this; no back-fill duty applies (not a year-end boundary).
-
-## Still excluded
-- **SNDK — untouched (6th run flagging it).** 8-for-1 split rebase (closed 85.36 post-split on 27 Nov; board row still pre-split 633.96) remains with the interactive session.
-
-## Blockers
-None. No edits to index.html or portfolio_data.py this pass; nothing for the sanity gate to check.
+- **Run time (UTC):** 2026-12-01 00:32 → ~02:50 UTC (the 00:30 UTC Tue-Sat job)
+- **Trading date recorded:** 2026-11-30 (Monday, full session)
+- **Result:** PUSHED
+- **Commit:** dfac00a (01d13cc..dfac00a, main, no force; clean fast-forward push on first try)
+- **Prices changed:** 63 of 63 stocks + SPY 732.92 (+0.63%) and QQQ 658.15 (+1.10%), BENCH dates set to 2026-11-30; spyHigh unchanged at 779.09 (drawdown −5.9%, above the −15% crash-reserve trigger)
+- **Unresolved tickers:** none
+- **Sanity gate:** first run BLOCKED on 13 movers >6% (expected); each was already confirmed by a second independent source, re-run with per-ticker --allow → PASS. ALAB (+6.00%) passed the gate but was double-sourced anyway. Playwright render check: 922 rows, ZERO PAGE ERRORS.
+- **Movers >6% (all 2-sourced):** BE +18.03 (192.42; after-hours +8% more), NET +11.78 (331.75), STX +10.58 (563.59), PANW +10.14 (403.96), CRWD +8.54 (235.24), COHR +8.42, CIEN +7.73, GOOGL +7.35 (295.16), LITE +7.02, MU +6.73 (690.46), RKLB +6.66, TER +6.12, FN +6.01
+- **HISTORY row appended:** d=2026-11-30, n=36, mv=737,314.87, cost=763,111.29, unreal=−25,796.42 (−3.38%), real=6,263.88, net=−19,532.54, cash=1,267.41
+- **risk_series:** spy[2026-11-30]=732.92 appended. **ust10 SKIPPED for 2026-11-30** — no clean dated close: YCharts and MND table still ended at Nov 27 (4.94); TradingEconomics gave only "around 4.95%" for Monday; MND's undated live header read 4.978. Fill on a later run if a dated value appears.
+- **Sources / staleness:** stockanalysis.com stale site-wide AGAIN (quote + history frozen at Nov 27, third run in a row); Google Finance caches weeks old per ticker; StockTitan and Fox Business caches mixed (some Nov 27, some fresh). Workhorse this run: pro.thestreet.com "At close Nov 30, 4:00 PM ET" quote pages (~48 tickers), StockTitan dated closes (9 + SPY), fool.com post-close wrap quote bar (mega-caps), Fox Business 4:00 PM prints (GOOGL, QQQ), fool.com quote-page price stats as the to-the-cent second source (MU, TER, CRWD, BE, NET). Every booked price chain-validated against the Nov 27 board (prev close must tie).
+- **Disagreements noted (not errors):** PANW 247wallst 4:10pm card 404.33 vs TheStreet/fool close 403.96 → 403.96 booked; STX 247wallst 563.58 vs TheStreet 563.59 → 563.59 booked; NET intraday captures 324.82/329.63 superseded by two matching closes at 331.75. CRWD's true Nov 27 close was 217.20 (two sources) vs the board's 216.73 (a 12:58pm half-day print) — today's 235.24 supersedes it; the gate % was measured against 216.73.
+- **Blockers:** none fatal. Live-page fetch of https://sakulratpradit.github.io/p4-trrsg5/ was refused by the sandbox fetch allowlist (could not be surfaced via search), so the render check was done locally with check_dashboard.js on the exact pushed index.html instead.
+- **Heads-up for the main session:** MRVL closed 144.93 (+3.12%, two sources tie; a wrap article's "~+7%" was intraday) and **reports earnings Mon Dec 1 US time** — expect a gap on the next run.
