@@ -1,11 +1,15 @@
 # P4 price refresh — status
 
-- **Run time (UTC):** 2026-12-01 03:33 → 03:40 UTC (the 03:30 UTC Tue-Sat backup job)
-- **Trading date recorded:** 2026-11-30 (Monday) — already fully booked by the 00:30 UTC run
-- **Result:** NOT PUSHED (no price work needed) — first check passed: all 63 of 63 tickers carry pxd = 2026-11-30, the most recent completed US trading day, plus SPY 732.92 / QQQ 658.15 (BENCH dates 2026-11-30) and the 2026-11-30 HISTORY row. The 00:30 UTC run succeeded (price push dfac00a, its status doc 2438b70; monthly risk refresh 779be89 also on main). Per the job's first check, this run stopped after verification and did nothing except this status step.
-- **Commit:** this status-doc commit only; no data commit (HEAD before this run: 779be89)
-- **Prices changed:** 0
-- **Unresolved tickers:** none (none left by the earlier run either)
-- **Sanity gate:** not run — no new build produced
-- **Blockers:** none
-- **Carried over from the 00:30 run, still open:** ust10[2026-11-30] in risk_series was SKIPPED (no clean dated close as of that run) — fill on a later run if a dated value appears. MRVL reports earnings Mon Dec 1 US time — expect a gap on the next run.
+- **Run time (UTC):** 2026-12-02 00:33 → 00:55 UTC (the 00:30 UTC job)
+- **Trading date recorded:** 2026-12-01 (Tuesday)
+- **Result:** PUSHED — commit `bb68a53` (9c56ff2..bb68a53 on main, no force). Remote main re-fetched and verified: HEAD = bb68a53, index.html carries the TUE 1 DEC ASOF and all 63 tickers at pxd=2026-12-01. Built page rendered locally in headless Chromium: 921 table rows, ZERO PAGE ERRORS.
+- **Live-page check caveat:** https://sakulratpradit.github.io/p4-trrsg5/ could not be loaded from this sandbox (egress proxy 403 on github.io and on the Pages API), so "live page renders" was verified indirectly: remote main content + local render of the identical build.
+- **Prices changed:** 63 of 63, plus SPY 739.05 / QQQ 670.01 (both "At close Dec 1, 4:00 PM ET", prev closes tie the board to the cent). HISTORY row appended for 2026-12-01: mv 757,869.25, unreal -5,242.04 (-0.69%), net +1,021.84. spyHigh unchanged 779.09 (drawdown -5.1%, above the -15% crash-reserve trigger).
+- **Largest move:** BE +18.09% (192.42 → 227.22). 18 movers over the 6% gate in total, every one confirmed by a second independent source before --allow: AMD +8.40, MRVL +6.03, MPWR +8.35, GLW +8.81, COHR +9.57, ANET +7.46, FN +11.02, RKLB +7.22, PLTR +7.22, HOOD +6.52, DDOG +8.20, ETN +6.32, VRT +7.94, PWR +9.42, BE +18.09, STRL +10.83, TSEM +11.03, CIEN +7.13. Sanity gate PASS (exit 0).
+- **Unresolved tickers:** none — all 63 booked.
+- **Sources:** stockanalysis.com frozen at Nov 27 site-wide for the 3rd run; Google Finance, Fox Business, marketscreener, ycharts, StockTitan all stale per-ticker on various names. Closes came from pro.thestreet.com UPPERCASE quote pages ("At close Dec 1, 4:00 PM ET"; the lowercase-URL caches are stale by weeks — mrvl Oct 21, crwd Oct 23, panw Oct 26, cat Oct 13), StockTitan overviews ("closed at $X on December 1, 2026"), and fool.com quote-page stats panels (post-close, the "Previous Close" field = the just-finished session's close; validated against StockTitan/TheStreet to the cent on 8 names before being used as primary for CRWD 232.97, NET 332.50, GE 337.01, CIEN 296.11).
+- **Disagreements carried:** BE 247wallst 228.22 vs StockTitan 227.22 + fool wrap +18.09% (227.22 booked); FN 247wallst 363.93 vs TheStreet/fool 361.99 (361.99 booked); COHR 247wallst 265.96 vs TheStreet+StockTitan 265.86 (265.86 booked); CIEN ycharts 296.04 vs fool 296.11 (296.11 booked).
+- **Single-source notes (small moves, not gated):** CRWD 232.97 -0.96% (fool Dec-1 panel only; reports Dec 2 AMC) and NET 332.50 +0.23% (same basis).
+- **risk_series:** spy[2026-12-01]=739.05 appended. ust10 SKIPPED again — no clean dated Dec-1 close (YCharts still at Nov 30 = 4.93; MND table ends Nov 30 at 4.980 with an undated 5.052 live header; the two Nov-30 prints conflict 4.98 vs 4.93, so no backfill of the Nov-30 gap either). Dec-1 session traded above 5% per MND header — fill when a dated close appears.
+- **Earnings watch:** MRVL reported Dec 1 AMC (AH -3.8% from the booked 153.67 close — tomorrow's run books the reaction); CRWD reports Dec 2 AMC; CIEN Dec 11.
+- **Blockers:** none.
