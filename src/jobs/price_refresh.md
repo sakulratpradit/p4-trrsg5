@@ -203,6 +203,11 @@ After refreshing BENCH["spyLast"], set BENCH["spyHigh"] = max(BENCH["spyHigh"], 
 After SPY is refreshed, append one row to each series in src/risk_series.json (JSON, keys are 'YYYY-MM-DD'):
   - spy[<trading date>] = SPY official close (same value as BENCH['spyLast']).
   - ust10[<trading date>] = 10-year Treasury yield close in % (2 decimals). Source: https://www.mortgagenewsdaily.com/treasury/10yr (10-day table, "Close" column) or https://ycharts.com/indicators/10year_treasury_constant_maturity_rate; find either via WebSearch first (provenance rule).
+    NEVER LEAVE THE 10-YEAR BLIND (added 3 Dec 2026 after the series sat at 27 Nov for three sessions while the yield crossed 5.00% on 1 Dec):
+    if neither table shows the dated close, book it from two independent dated post-close sources that agree within 0.03
+    (a dated market wrap, the CBOE TNX close, a rates page with an "as of" date) and say so in ASOF; if only one source
+    exists, book it marked PROVISIONAL and correct it on the next run. If ANY source shows 4.95% or more, write
+    "GATE WATCH: 10-year near or above 5.00%" as the first line of the status doc, whether or not a close was booked.
 Never overwrite an existing date except to correct a value confirmed by a second source. If either value cannot be read, skip that series for the day - the monthly risk run copes with gaps.
 
 
