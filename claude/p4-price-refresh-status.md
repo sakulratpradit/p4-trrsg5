@@ -1,27 +1,15 @@
 # P4 price-refresh status
 
-- **Run time (UTC):** 2026-12-03 ~00:33–01:10 (00:30 UTC scheduled run)
-- **Trading date recorded:** 2026-12-02 (Tue)
-- **Result:** PUSHED
-- **Commit:** b240f4715ae0895bb32b12d3bb49ecf0c8a39a30 (`Daily price refresh 2026-12-02: 63 prices + SPY/QQQ`)
-- **Prices changed:** 63 of 63 stocks + SPY 738.86 (-0.03%) + QQQ 666.26 (-0.56%)
-- **Unresolved tickers:** none
-- **Sanity gate:** PASS (`--allow ALAB`, the only >6% mover, confirmed by TheStreet at-close + marketscreener Market Closed stamp, -8.30%)
-- **Largest move:** ALAB -8.30% (226.33 → 207.54); next STRL +4.87%, TSEM -4.74%, PWR +4.19%, AMAT -4.15%
-- **HISTORY row appended:** 2026-12-02, mv 750,724.37, cost 763,111.29, unreal -12,386.92 (-1.62%), cash 1,267.41
-- **52-week range:** V new hi52 433.11 (was 429.56)
-- **risk_series:** spy[2026-12-02]=738.86 appended; **ust10 SKIPPED** again — no clean dated Dec-2 close (ycharts latest Nov 30 at 4.93; mortgagenewsdaily live header 5.0551 undated; Dec 1 also missing, gap carried — monthly risk run copes)
-
-## Sources & disagreements
-- stockanalysis.com stale site-wide for the 4th consecutive run (quote pages frozen at Nov 27, 1:00 PM EST).
-- Primary: pro.thestreet.com UPPERCASE quote URLs, "At close Dec 2, 4:00 PM ET" (~50 names, each chain-validated: price minus day change equals the Dec-1 board close). Lowercase TheStreet caches are stale weeks back (nvda Oct 26, panw Oct 26, crwd Oct 23, net undated).
-- StockTitan dated Dec-2 closes: NVDA 151.72, GOOGL 291.63, AVGO 340.36, AMD 457.75, MRVL 153.92, FSLR 151.82, BE 225.79 (StockTitan is per-ticker fresh only where news flowed; most other names stale Dec 1 or older).
-- marketscreener "Market Closed 2026-12-02": CRWD 239.25 (+2.70%, prev 232.97 ties), CIEN 291.34 (-1.61%, prev 296.11 ties), QQQ 666.26 (5-day table ties the board 25 Nov–1 Dec), ALAB -8.30% second source. Note: marketscreener freshness is per-subdomain — www fresh, uk/in frozen weeks back for CRWD.
-- financialcontent "Official Closing Price 4:10 PM EST, Dec 2": NET 329.98 (-0.76%, prev 332.50 ties).
-- fool.com panels anchored to the Dec-1 last close: ANET 198.88 (+1.62%), PANW 404.54 (+1.75%). Several other fool panels were mixed-vintage (change computed off Nov 30) and were discarded (CRWD, NET, CIEN, BE, STRL, ARM, ALAB).
-- Disagreements carried: BE Fox Business 3:59 PM 225.63 vs StockTitan dated close 225.79 → **225.79 booked**; LRCX TheStreet change label -7.70 vs board-implied -8.03 → close **199.11 booked** (ycharts Dec 02 16:00 at 199.08 confirms placement); CRWD intraday captures 224.76 (9:50 AM Fox), 236.84 (3:24 PM financialcontent), 239.21 (3:59 PM indmoney) superseded by the marketscreener close 239.25.
-- Fox Business was intraday-stale for FSLR (3:10 PM) and CIEN (12:15 PM) — not used.
-- CRWD reported Q3 FY27 Dec 2 AMC (AH ~-1%, not booked). MRVL AH move not booked.
+- **Run time (UTC):** 2026-12-03 ~03:32–03:40 (03:30 UTC scheduled run, second fire of the day)
+- **Trading date recorded:** 2026-12-02 (Tue) — already current before this run
+- **Result:** NOT PUSHED (no data changes needed); this status-doc commit is the only push
+- **Commit:** see this commit (status doc only); data commit remains b240f4715ae0895bb32b12d3bb49ecf0c8a39a30 from the 00:30 UTC run
+- **Prices changed:** 0 — FIRST CHECK triggered: all 63 of 63 tickers already carry pxd = 2026-12-02, plus SPY 738.86 / QQQ 666.26, booked and pushed by the 00:30 UTC run. Stopped per the job's first-check rule and did nothing else.
+  - Note on the rule as written: the "80 or more tickers" threshold predates the current 63-ticker board and can never be met literally; applied by intent (earlier run succeeded), which 63/63 = 100% satisfies unambiguously. The threshold in price_refresh.md should be updated to the board size or a percentage.
+- **Unresolved tickers:** none (per the 00:30 run; nothing re-fetched this run)
+- **Sanity gate:** not run (no new build)
+- **risk_series / HISTORY / BENCH:** untouched this run; the 00:30 run appended HISTORY 2026-12-02 and spy[2026-12-02]=738.86; ust10 remains skipped for Dec 1–2 (no clean dated close), gap carried for the monthly risk run
 
 ## Blockers / limitations
-- Live-page render check could NOT be done from this sandbox: WebFetch provenance refused the direct GitHub Pages URL (not surfaced by search) and the shell proxy blocks github.io (curl exit 000) and the GitHub Pages API path. Remote main verified at b240f47 via git ls-remote instead; the Pages deploy itself is unverified this run.
+- None this run. Fresh clone of origin/main already contained the complete 2026-12-02 board (verified via extract_data.py: pxd distribution {'2026-12-02': 63}).
+- Live-page render check at https://sakulratpradit.github.io/p4-trrsg5/ still cannot be done from this sandbox (same provenance/proxy limits the 00:30 run reported); remote main state verified via the fresh clone instead.
