@@ -3,67 +3,70 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 05, 2026 06:10 Bangkok - WEEKLY PRICE LINES + FX: one method for all 63 stocks; 10-year 5.01% (2026-12-04) -> '
- 'bond-beating P/E 18.15x; USD/THB 33.921 -> 33.973 (2026-12-04). Standing rows reset: APP $315 -> $315, NVDA $165 -> '
- '$165, PLTR $34 -> $34. Closes at or below their line: NVDA, TSM, AMAT, MU, SNDK, STX, CRDO, FSLR, ORCL, VST, SE, '
- "STRL. 10Y: Longbridge/Wallstreetcn 'New York close Friday (Dec 4) 5.0097%' + Vista Partners closing scoreboard "
- "'closed at 5.02%' (agree within 0.02; YCharts not yet updated past Dec 3); USD/THB: Trading Economics Thailand "
- "currency 'rose to 33.9730 on December 4, 2026' (TE usdthb:cur page showed 33.8160 for Dec 4 - conflict noted) || "
- 'PREVIOUS ENTRY: Dec 04, 2026 18:39 Bangkok - MRVL Q3 FY2027 result recorded on its Schedule row (revenue $3,155m '
- '+52%, data centre +75%, Q4 guide $3.90bn; Lumentum close now targeted by end-2027); row marked done. No orders, '
- 'budgets, lines or gates changed. || PREVIOUS ENTRY: Dec 4, 2026 ~00:54 UTC (00:30 UTC price-refresh job) - THU 3 DEC '
- "CLOSES: all 63 of 63 booked + SPY 739.18 / QQQ 672.16 (both Schwab 'as of close 12/03/2026', prev ties 738.86 / "
- '666.26). stockanalysis.com stale site-wide for the 5th run (quote frozen Nov 27, history ends Dec 1), Google Finance '
- 'caches weeks old, financialcontent mostly Dec 2, so closes came from per-ticker DATED post-close sources, '
- "chain-validated against the 2 Dec board: pro.thestreet.com 'At close Dec 3, 4:00 PM ET' uppercase-URL pages (NVDA, "
- 'MSFT, GOOGL, AMZN, AVGO, AMD, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, '
- 'LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, '
- "GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE 'se' page, CAT, GE, STRL, TSEM), StockTitan 'closed at $X on "
- "December 3, 2026' (NVDA 150.57 tie, MRVL 161.45, AMD tie, SNDK 101.12 tie, FTNT 164.58 tie, BE 227.18, ARM 179.63 "
- "via /company page), schwab.wallst 4:00pm 12/03 (ANET 201.15), marketscreener 'Market Closed 2026-12-03' (CRWD "
- "271.62, fool quote page ties to the cent), fool.com quote pages 'Last close 2026-12-03' (PANW 462.04, NET 373.65, "
- 'CIEN 293.40, META via wrap bar), fool.com Dec-3 wrap 4:45pm (S&P 500 +0.07% 7,406, Nasdaq +0.34% 24,773, META 627.51 '
- 'booked - quote bar ties NVDA/AAPL/AMZN/MSFT/SPCX to the cent), GuruFocus Dec-3 notes (NET 373.65 tie, PANW ~14%), '
- 'ycharts 16:00 placement checks (MPWR 1458.57 vs booked 1458.09, QQQ 672.29 vs booked 672.16, META/NET noted). 7 '
- 'movers over the 6% gate, each confirmed by a second independent source (--allow): PANW +14.21 (NSA post-quantum '
- 'encryption warning - fool 462.04, GuruFocus 460.74 intraday, marketbeat +14.2%, new ATH), CRWD +13.53 (Q3 beat, '
- 'marketscreener close + fool tie 271.62), NET +13.23 (fool + GuruFocus tie 373.65, 52w high), SNDK +12.27 (TheStreet '
- '+ StockTitan tie), FTNT +11.32 (TheStreet + StockTitan tie), AMD +7.14 (TheStreet + StockTitan tie), MPWR +6.31 '
- '(TheStreet + ycharts placement). Cybersecurity surge on the NSA post-quantum shift call; mega-caps soft (META -2.90, '
- 'MSFT -1.98, AMZN -1.41, AAPL -1.17). SPY 739.18 +0.04% (spyHigh unchanged 779.09, drawdown -5.1%, above the -15% '
- 'crash-reserve trigger), QQQ 672.16 +0.89%. risk_series: spy[2026-12-03]=739.18; ust10[2026-12-03]=5.07 '
- "(Longbridge/Reuters NY close 5.0744 +1.21bp; fool wrap 'near 5.07%'; TradingEconomics 5.06 noted) - GATE WATCH: "
- '10-year at or above 5.00%, valuation gate stays ON; 2 Dec 5.08 PROVISIONAL left unchanged (sources conflict: '
- "Longbridge implies 5.06, TradingEconomics 'around 5.07' - for the interactive session). Disagreements carried: META "
- 'fool-header/ycharts 627.57 vs Fox 4:00pm + fool wrap bar + fool FAQ 627.51 (627.51 booked); PANW GuruFocus 460.74 vs '
- "fool close 462.04 (462.04 booked; prior-day print 404.58 at fool/schwab/StockTitan/Fox vs board 404.54 - board's "
- 'Dec-2 PANW was 0.04 low); NET ycharts 372.35 and 247wallst 4:11pm 373.72 vs fool + GuruFocus 373.65 (373.65 booked); '
- 'CIEN Fox implied 293.15 vs fool dated last close 293.40 (293.40 booked); BE Fox 3:59pm 227.32 vs StockTitan dated '
- 'close 227.18 (227.18 booked); SNDK 247wallst 4:11pm 100.57 and FTNT 164.72 and CRWD 271.85 vs two-source ties '
- '(booked 101.12 / 164.58 / 271.62). FSLR 153.22 single source (Fox 4:00 PM EDT stamp, chain ties, +0.92%). || '
- 'PREVIOUS ENTRY: Dec 03, 2026 18:17 Bangkok - 10-YEAR BACKFILLED, VALUATION GATE ON: the overnight job had skipped '
- 'the 10-year on 1 and 2 Dec (no clean dated close), leaving the series at 4.94% (27 Nov). Booked: 30 Nov 4.93 '
- '(Stockinsky month-end close; FRED as quoted by The Company Chronicle), 1 Dec 5.06 (Stockinsky close; several dated '
- 'reports; CBOE TNX 5.05), 2 Dec 5.08 PROVISIONAL (single source, TNX reading after the close). The 10-year closed at '
- 'or above 5.00% on 1 Dec, so the 11 Nov valuation gate is ON: no new money above 35x forward earnings without a price '
- 'line. Tripwire (above 5.25%) not hit. No orders, budgets or lines changed; lines reset Monday on the latest close. '
- '|| PREVIOUS ENTRY: Dec 3, 2026 ~01:0x UTC (00:30 UTC price-refresh job) - TUE 2 DEC CLOSES: all 63 of 63 booked + '
- 'SPY 738.86 / QQQ 666.26. stockanalysis.com stale site-wide for the 4th run (frozen at Nov 27), so closes came from '
- "per-ticker DATED post-close sources, chain-validated against the 1 Dec board: pro.thestreet.com 'At close Dec 2, "
- "4:00 PM ET' uppercase-URL pages (MSFT, AMZN, META, ARM, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, "
- 'SNDK, STX, APH, GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL '
- '4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE, CAT, GE, STRL, TSEM, SPY), '
- "StockTitan overview 'closed at $X on December 2, 2026' (NVDA 151.72, GOOGL 291.63, AVGO 340.36, AMD 457.75, MRVL "
- "153.92, FSLR 151.82, BE 225.79), marketscreener 'Market Closed 2026-12-02' (CRWD 239.25 +2.70 prev ties, CIEN 291.34 "
- '-1.61 prev 296.11 ties, QQQ 666.26 -0.56 with 5-day table tying the board 25 Nov-1 Dec, ALAB -8.30 tie), '
- "financialcontent 'Official Closing Price 4:10 PM EST Dec 2' (NET 329.98 -0.76, prev 332.50 ties), fool.com quote "
- 'panels anchored to the Dec-1 last close (ANET 198.88 +1.62, PANW 404.54 +1.75), ycharts 16:00 placement check (LRCX '
- '199.08 vs booked 199.11). 1 mover over the 6% gate, confirmed by a second independent source (--allow): ALAB -8.30 '
- '(TheStreet at-close + marketscreener Market Closed tie). Mild giveback session after the Dec-1 rally: SPY 738.86 '
- '-0.03% (prev 739.05 ties; spyHigh unchanged 779.09, drawdown -5.2%, above the -15% crash-reserve trigger), QQQ '
- '666.26 -0.56% (prev 670.01 ties). V new 52w high 433.11 (hi52 429.56 -> 433.11). risk_series: '
- 'spy[2026-12-02]=738.86; ust10 SKIPPED for 2026-12-02 - no clean dated close (ycharts latest Nov 30 4.93; '
- 'mortgagenewsdaily live header 5.0551 undated; Dec 1 also missing, gap carried). Disagreements carried: BE Fox '
+ASOF = ('Dec 05, 2026 06:05 Bangkok - ⚠️ NVDA TRIGGER 2 FIRED: 10-Q not filed by 4 Dec; NT 10-Q (Form 12b-25) filed ~4:45 pm '
+ 'ET with material weaknesses in internal control, no restatement, 10-Q intended within the extension (by 9 Dec). 4 '
+ "Dec row marked done with the result; new DECIDE row Mon 7 Dec (sell 226 of 452 - only on Salee's word). No "
+ 'positions, budgets or lines changed. || PREVIOUS ENTRY: Dec 05, 2026 06:10 Bangkok - WEEKLY PRICE LINES + FX: one '
+ 'method for all 63 stocks; 10-year 5.01% (2026-12-04) -> bond-beating P/E 18.15x; USD/THB 33.921 -> 33.973 '
+ '(2026-12-04). Standing rows reset: APP $315 -> $315, NVDA $165 -> $165, PLTR $34 -> $34. Closes at or below their '
+ "line: NVDA, TSM, AMAT, MU, SNDK, STX, CRDO, FSLR, ORCL, VST, SE, STRL. 10Y: Longbridge/Wallstreetcn 'New York close "
+ "Friday (Dec 4) 5.0097%' + Vista Partners closing scoreboard 'closed at 5.02%' (agree within 0.02; YCharts not yet "
+ "updated past Dec 3); USD/THB: Trading Economics Thailand currency 'rose to 33.9730 on December 4, 2026' (TE "
+ 'usdthb:cur page showed 33.8160 for Dec 4 - conflict noted) || PREVIOUS ENTRY: Dec 04, 2026 18:39 Bangkok - MRVL Q3 '
+ 'FY2027 result recorded on its Schedule row (revenue $3,155m +52%, data centre +75%, Q4 guide $3.90bn; Lumentum close '
+ 'now targeted by end-2027); row marked done. No orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Dec 4, '
+ '2026 ~00:54 UTC (00:30 UTC price-refresh job) - THU 3 DEC CLOSES: all 63 of 63 booked + SPY 739.18 / QQQ 672.16 '
+ "(both Schwab 'as of close 12/03/2026', prev ties 738.86 / 666.26). stockanalysis.com stale site-wide for the 5th run "
+ '(quote frozen Nov 27, history ends Dec 1), Google Finance caches weeks old, financialcontent mostly Dec 2, so closes '
+ "came from per-ticker DATED post-close sources, chain-validated against the 2 Dec board: pro.thestreet.com 'At close "
+ "Dec 3, 4:00 PM ET' uppercase-URL pages (NVDA, MSFT, GOOGL, AMZN, AVGO, AMD, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, "
+ 'KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, '
+ "DDOG, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE 'se' page, CAT, GE, "
+ "STRL, TSEM), StockTitan 'closed at $X on December 3, 2026' (NVDA 150.57 tie, MRVL 161.45, AMD tie, SNDK 101.12 tie, "
+ 'FTNT 164.58 tie, BE 227.18, ARM 179.63 via /company page), schwab.wallst 4:00pm 12/03 (ANET 201.15), marketscreener '
+ "'Market Closed 2026-12-03' (CRWD 271.62, fool quote page ties to the cent), fool.com quote pages 'Last close "
+ "2026-12-03' (PANW 462.04, NET 373.65, CIEN 293.40, META via wrap bar), fool.com Dec-3 wrap 4:45pm (S&P 500 +0.07% "
+ '7,406, Nasdaq +0.34% 24,773, META 627.51 booked - quote bar ties NVDA/AAPL/AMZN/MSFT/SPCX to the cent), GuruFocus '
+ 'Dec-3 notes (NET 373.65 tie, PANW ~14%), ycharts 16:00 placement checks (MPWR 1458.57 vs booked 1458.09, QQQ 672.29 '
+ 'vs booked 672.16, META/NET noted). 7 movers over the 6% gate, each confirmed by a second independent source '
+ '(--allow): PANW +14.21 (NSA post-quantum encryption warning - fool 462.04, GuruFocus 460.74 intraday, marketbeat '
+ '+14.2%, new ATH), CRWD +13.53 (Q3 beat, marketscreener close + fool tie 271.62), NET +13.23 (fool + GuruFocus tie '
+ '373.65, 52w high), SNDK +12.27 (TheStreet + StockTitan tie), FTNT +11.32 (TheStreet + StockTitan tie), AMD +7.14 '
+ '(TheStreet + StockTitan tie), MPWR +6.31 (TheStreet + ycharts placement). Cybersecurity surge on the NSA '
+ 'post-quantum shift call; mega-caps soft (META -2.90, MSFT -1.98, AMZN -1.41, AAPL -1.17). SPY 739.18 +0.04% (spyHigh '
+ 'unchanged 779.09, drawdown -5.1%, above the -15% crash-reserve trigger), QQQ 672.16 +0.89%. risk_series: '
+ "spy[2026-12-03]=739.18; ust10[2026-12-03]=5.07 (Longbridge/Reuters NY close 5.0744 +1.21bp; fool wrap 'near 5.07%'; "
+ 'TradingEconomics 5.06 noted) - GATE WATCH: 10-year at or above 5.00%, valuation gate stays ON; 2 Dec 5.08 '
+ "PROVISIONAL left unchanged (sources conflict: Longbridge implies 5.06, TradingEconomics 'around 5.07' - for the "
+ 'interactive session). Disagreements carried: META fool-header/ycharts 627.57 vs Fox 4:00pm + fool wrap bar + fool '
+ 'FAQ 627.51 (627.51 booked); PANW GuruFocus 460.74 vs fool close 462.04 (462.04 booked; prior-day print 404.58 at '
+ "fool/schwab/StockTitan/Fox vs board 404.54 - board's Dec-2 PANW was 0.04 low); NET ycharts 372.35 and 247wallst "
+ '4:11pm 373.72 vs fool + GuruFocus 373.65 (373.65 booked); CIEN Fox implied 293.15 vs fool dated last close 293.40 '
+ '(293.40 booked); BE Fox 3:59pm 227.32 vs StockTitan dated close 227.18 (227.18 booked); SNDK 247wallst 4:11pm 100.57 '
+ 'and FTNT 164.72 and CRWD 271.85 vs two-source ties (booked 101.12 / 164.58 / 271.62). FSLR 153.22 single source (Fox '
+ '4:00 PM EDT stamp, chain ties, +0.92%). || PREVIOUS ENTRY: Dec 03, 2026 18:17 Bangkok - 10-YEAR BACKFILLED, '
+ 'VALUATION GATE ON: the overnight job had skipped the 10-year on 1 and 2 Dec (no clean dated close), leaving the '
+ 'series at 4.94% (27 Nov). Booked: 30 Nov 4.93 (Stockinsky month-end close; FRED as quoted by The Company Chronicle), '
+ '1 Dec 5.06 (Stockinsky close; several dated reports; CBOE TNX 5.05), 2 Dec 5.08 PROVISIONAL (single source, TNX '
+ 'reading after the close). The 10-year closed at or above 5.00% on 1 Dec, so the 11 Nov valuation gate is ON: no new '
+ 'money above 35x forward earnings without a price line. Tripwire (above 5.25%) not hit. No orders, budgets or lines '
+ 'changed; lines reset Monday on the latest close. || PREVIOUS ENTRY: Dec 3, 2026 ~01:0x UTC (00:30 UTC price-refresh '
+ 'job) - TUE 2 DEC CLOSES: all 63 of 63 booked + SPY 738.86 / QQQ 666.26. stockanalysis.com stale site-wide for the '
+ '4th run (frozen at Nov 27), so closes came from per-ticker DATED post-close sources, chain-validated against the 1 '
+ "Dec board: pro.thestreet.com 'At close Dec 2, 4:00 PM ET' uppercase-URL pages (MSFT, AMZN, META, ARM, CDNS, SNPS, "
+ 'MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, '
+ 'RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, '
+ "APP, SE, CAT, GE, STRL, TSEM, SPY), StockTitan overview 'closed at $X on December 2, 2026' (NVDA 151.72, GOOGL "
+ "291.63, AVGO 340.36, AMD 457.75, MRVL 153.92, FSLR 151.82, BE 225.79), marketscreener 'Market Closed 2026-12-02' "
+ '(CRWD 239.25 +2.70 prev ties, CIEN 291.34 -1.61 prev 296.11 ties, QQQ 666.26 -0.56 with 5-day table tying the board '
+ "25 Nov-1 Dec, ALAB -8.30 tie), financialcontent 'Official Closing Price 4:10 PM EST Dec 2' (NET 329.98 -0.76, prev "
+ '332.50 ties), fool.com quote panels anchored to the Dec-1 last close (ANET 198.88 +1.62, PANW 404.54 +1.75), ycharts '
+ '16:00 placement check (LRCX 199.08 vs booked 199.11). 1 mover over the 6% gate, confirmed by a second independent '
+ 'source (--allow): ALAB -8.30 (TheStreet at-close + marketscreener Market Closed tie). Mild giveback session after '
+ 'the Dec-1 rally: SPY 738.86 -0.03% (prev 739.05 ties; spyHigh unchanged 779.09, drawdown -5.2%, above the -15% '
+ 'crash-reserve trigger), QQQ 666.26 -0.56% (prev 670.01 ties). V new 52w high 433.11 (hi52 429.56 -> 433.11). '
+ 'risk_series: spy[2026-12-02]=738.86; ust10 SKIPPED for 2026-12-02 - no clean dated close (ycharts latest Nov 30 '
+ '4.93; mortgagenewsdaily live header 5.0551 undated; Dec 1 also missing, gap carried). Disagreements carried: BE Fox '
  'Business 3:59pm 225.63 vs StockTitan dated close 225.79 (225.79 booked); LRCX TheStreet change label -7.70 vs '
  'board-implied -8.03 (close 199.11 booked, ycharts 199.08 confirms placement); CRWD intraday captures 224.76 9:50am / '
  '236.84 3:24pm / indmoney 239.21 3:59pm superseded by marketscreener close 239.25. CRWD reported Q3 FY27 Dec 2 AMC '
@@ -9350,13 +9353,24 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
                  '(above the 307.45 cap - exception, Salee). Position 103.5 sh, cost 34,755.15 of 50,000.'},
            {'a': 'WATCH',
             'amt': 0,
-            'c': 'planned',
+            'c': 'done',
             'd': '2026-12-04',
             'k': 'event',
             't': 'NVDA',
-            'w': 'NVDA 10-Q DEADLINE - quarterly report for the quarter ended 25 Oct 2026 is due by Fri 4 Dec (40 '
-                 'days). A late filing or a filing that discloses the SEC probe in detail is a sell-half trigger under '
-                 'the 21 Nov advice.',
+            'w': '⚠️ TRIGGER 2 FIRED (checked 5 Dec 06:10 Bangkok): the 10-Q was NOT filed by Fri 4 Dec. Nvidia filed '
+                 'a Form 12b-25 (NT 10-Q) at about 4:45 pm ET on 4 Dec, signed by CFO Kress: it "intends to file its '
+                 'Form 10-Q within the extension period" (five calendar days = Wed 9 Dec). The notice discloses '
+                 'MATERIAL WEAKNESSES in internal control: senior management "failed to set an appropriate tone at the '
+                 'top" and failed to report relationships required by the Code of Conduct; information did not reach '
+                 "the Disclosure Committee; hotline reports were not escalated. Management's control conclusions for "
+                 "FY2026 and the April and July quarters, and PwC's report on internal control in the FY2026 10-K, "
+                 'should no longer be relied upon. NO RESTATEMENT: the weaknesses "did not result in a misstatement" '
+                 'of previously issued financial statements. The board investigation (opened 8 Nov) is ongoing and '
+                 'also reviews export-control compliance and certain shipments in Taiwan. NVDA closed $138.81 on 4 Dec '
+                 '(-7.8%); about $135-137 after hours. APPROVED ACTION (21 Nov): sell half = 226 of 452 shares on the '
+                 "next US session, Mon 7 Dec - ONLY ON SALEE'S WORD. || NVDA 10-Q DEADLINE - quarterly report for the "
+                 'quarter ended 25 Oct 2026 is due by Fri 4 Dec (40 days). A late filing or a filing that discloses '
+                 'the SEC probe in detail is a sell-half trigger under the 21 Nov advice.',
             'cond': 'Added 21 Nov after the Reuters SEC report and the California AG subpoena. Check the filing on '
                     'sec.gov / news on 4-5 Dec. Sell-half triggers approved by Salee 21 Nov.'},
            {'a': 'WATCH',
@@ -9380,7 +9394,27 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'w': 'WEEKLY RESET - every Monday (Bangkok): price lines for all stocks reset with the latest 10-year '
                  'close, and USD/THB updated (scheduled task; Salee, 22 Nov).',
             'cond': 'Script: src/jobs/weekly_lines.py; playbook: src/jobs/weekly_lines.md. The daily price alert also '
-                    'lists every stock that closes at or below its line.'}],
+                    'lists every stock that closes at or below its line.'},
+           {'a': 'DECIDE',
+            'amt': 0,
+            'c': 'open',
+            'd': '2026-12-07',
+            'dl': '⚠️ NVDA sell-half trigger fired - Salee to decide',
+            'k': 'review',
+            't': 'NVDA',
+            'bkk': 'Mon 7 Dec, after 22:00 Bangkok',
+            'w': '⚠️ DECIDE: SELL 226 NVDA (half of 452) on Mon 7 Dec, or wait for the 10-Q due by Wed 9 Dec. Trigger '
+                 '2 of the 21 Nov decision fired (10-Q not filed by 4 Dec; NT 10-Q filed with material weaknesses in '
+                 'internal control, no restatement). If selling: Day LIMIT, after 22:00 Bangkok, never in the first 30 '
+                 'minutes, Market NASD, currency USD; Claude gives the limit on Monday evening from the 4 Dec close '
+                 '($138.81) and the pre-market price. At $138.81: gross $31,371, commission about $67, cost released '
+                 '$43,151, realised loss about -$11,850. Proceeds wait in cash/SGOV - no re-buy before the 10 Dec '
+                 'review.',
+            'cond': 'Under the rule as approved, an NT 10-Q extension still counts as "not filed by 4 Dec". Triggers 1 '
+                    '(formal SEC investigation confirmed / restatement) and 3 (auditor raises a concern) have NOT '
+                    "fired on the notice's own words, but PwC's internal-control report has been withdrawn from "
+                    'reliance. Claude is made by Anthropic; Nvidia is a reported investor in Anthropic. Nothing is '
+                    "sold without Salee's word."}],
  'note': "ONE LIST, TWO VIEWS (Salee approved 14 Nov 2026): the 'Next 30 Days' tab shows every dated item from today "
          'to today + 30 days and moves forward by itself each day; this tab shows everything later, plus the standing '
          'rules (price lines, gates, holds) that never expire. Past and done rows drop off by themselves; Claude '
