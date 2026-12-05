@@ -1,6 +1,10 @@
 # P4 price-refresh status
 
-GATE WATCH: 10-year near or above 5.00% — ust10[2026-12-04] stands at 5.01 (weekly session's booking, kept; this run's own reading 5.02 Globicus / 5.015 MND agrees within 0.02); the 11 Nov valuation gate stays ON.
+GATE WATCH: 10-year near or above 5.00% — ust10[2026-12-04] stands at 5.01 (weekly session's booking, kept; the 00:30 run's own reading 5.02 Globicus / 5.015 MND agrees within 0.02); the 11 Nov valuation gate stays ON.
+
+**03:30 UTC backup run (2026-12-05 ~03:33 UTC): NO-OP by design.** First check passed — all 63 of 63 tickers already carry pxd = 2026-12-04 (verified from a fresh clone + extract_data.py this session; remote main = d685e46 → c337fc5). The 00:30 run succeeded, so this run booked nothing, edited nothing, and pushed only this status note. Nothing below this line was changed; the full report of the run that actually booked Friday's closes follows.
+
+---
 
 - **Run time (UTC):** 2026-12-05 ~00:33–01:55 (00:30 UTC scheduled run)
 - **Trading date recorded:** 2026-12-04 (Fri)
