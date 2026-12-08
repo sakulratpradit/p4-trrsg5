@@ -47,8 +47,6 @@ THEN, in order:
 
 IF THE PUSH IS REJECTED, someone else pushed first. That is the system working. NEVER use git push --force, git push -f, or git reset --hard FETCH_HEAD to win — that is exactly how commits ec7015f and 5fdc1dd were destroyed. Instead: git fetch origin main; git reset --hard origin/main (discards YOUR build, keeps THEIRS); re-run extract_data.py; re-apply your fundamentals edits to that fresh base; repeat steps 5-8. Retry at most 3 times, then stop and report.
 
-ONE-OFF DATA CHECK (added 6 Dec 2026, remove once done): the Quality score gives 1 point for debt/equity below 1, and a MISSING de scores 0. ANET has de = None although Arista carries no borrowings, so it is losing a point it has earned. For every ticker whose M3 de is None (ANET, ISRG): read total debt and shareholders' equity from the latest balance sheet; if the company has no debt write de = 0.0; if equity is negative leave None and say so in the stock's note. Report each one.
-
 Report which tickers you updated, any figure that surprised you versus consensus, any one-off item inflating a headline number, and anything the sanity gate blocked. Every figure must come from a real source — if you cannot find a number, leave the old value and say so. Do not estimate.
 
 FINAL STEP - ALWAYS: write the project doc `claude/p4-earnings-refresh-status.md` (overwrite) with run time, PUSHED/NOT PUSHED/NOTHING TO DO, tickers updated, and any blocker verbatim.
