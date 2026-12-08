@@ -240,3 +240,56 @@ B. FIRST TRADING DAY OF THE YEAR (2027: Mon 4 Jan; 2028: Mon 3 Jan).
 SPLITS: if a ticker splits, its stored `o`/`c` for earlier dates must be divided by the split ratio in the
 same commit that adjusts `jan2`, `hi52`, `lo52` and `ath` - report it; do not do it silently.
 Known gap: CAT has no 2026 `o` (its 2 Jan 2026 open was not found on 20 Nov 2026); `jan2` stays None.
+
+
+## INDEX MONTH-ENDS AND THE YEAR TABLE (added 8 Dec 2026, Salee's request: "prepare for calendar year 2027")
+The Portfolio tab has "Performance by year" (calendar years, 1 Jan - 31 Dec): start value, net money in,
+end value, gain, return, and the same money put into the S&P 500 (SPY) and the Nasdaq-100 (QQQ).
+The page builds it by itself from HISTORY (your step 5b row), MONTHLY, and two month-end series:
+  BENCH['spy']['YYYY-MM'] and BENCH['qqq']['YYYY-MM']  = that month's LAST-trading-day close, dividends included.
+A year closes on the LAST HISTORY ROW dated in that year, and the index columns need BENCH['spy']['YYYY-12']
+and BENCH['qqq']['YYYY-12']. If either is missing, the closed year AND the new year show a dash in the
+index columns. Until 8 Dec 2026 nobody owned these series (they had stopped at Sep 2026). You own them now.
+
+C. LAST TRADING DAY OF EVERY MONTH (the run whose trading date is the month's last US session).
+   After writing spyLast / qqqLast, also write:
+     BENCH['spy']['<YYYY-MM>'] = round(spyLast * BENCH.get('spyAdj', 1.0), 2)
+     BENCH['qqq']['<YYYY-MM>'] = round(qqqLast * BENCH.get('qqqAdj', 1.0), 2)
+   One value per month, keys kept in date order. This is the ONE exception to "touch nothing else in BENCH".
+   Never overwrite an existing month except to correct it against a second source, and say so.
+   Missed it? Fill it on ANY later run from the /history/ table row for that last trading day
+   (https://stockanalysis.com/etf/spy/history/ and /etf/qqq/history/ - the Close column), times the factor.
+   sanity_check.py prints "INDEX MONTH-END MISSING" as a warning while a finished month is absent - treat that
+   warning as a to-do for the same run, not as noise.
+
+D. DIVIDEND FACTOR - four times a year, on the month-end run for MARCH, JUNE, SEPTEMBER and DECEMBER.
+   SPY and QQQ pay a dividend in those months (ex-dividend about the third Friday / the following Monday).
+   A plain price series would quietly drop that income and make the index look worse than it was.
+   BEFORE writing that month's month-end value:
+     1. Read the dividend per share that went ex-dividend in that month from
+        https://stockanalysis.com/etf/spy/dividend/ and https://stockanalysis.com/etf/qqq/dividend/
+        (find the pages via WebSearch first - provenance rule). Use only a dividend whose ex-date is in that month.
+     2. BENCH['spyAdj'] = round(BENCH.get('spyAdj', 1.0) * (1 + D_spy / spyLast), 6)   (same for qqqAdj with D_qqq / qqqLast)
+     3. Then write the month-end as in C with the NEW factor.
+   Never lower a factor. Never apply the same dividend twice (check the note first).
+   Append one line to BENCH['note']: "<date>: <ticker> dividend <D> ex <ex-date>, factor <old> -> <new>".
+   If the dividend cannot be read: write the month-end with the old factor, and put
+   "DIVIDEND FACTOR NOT UPDATED: <ticker> <month>" as the first line of the status doc. It is recoverable later:
+   multiply the factor AND every stored month-end from that month onward by (1 + D / that month-end's raw close).
+
+E. LAST TRADING DAY OF THE YEAR (2026: Thu 31 Dec; 2027: Fri 31 Dec; 2028: Fri 29 Dec) - in addition to duty A.
+   This run CLOSES THE YEAR on the dashboard. All four must be true before you finish:
+     1. HISTORY has a row for that date (step 5b) - it is the year's end value AND next year's start value.
+     2. BENCH['spy']['YYYY-12'] and BENCH['qqq']['YYYY-12'] are written (duty C), after the December
+        dividend factor (duty D).
+     3. Every held ticker's yr[<year>]['cd'] is that date (duty A); list any that is not.
+     4. Report in the status doc, under a line "YEAR CLOSE <year>": the HISTORY mv, the two index values,
+        the two factors, and anything missing.
+   If the run cannot do one of these, say which in the FIRST line of the status doc. Do not guess a value.
+
+F. FIRST TRADING DAY OF THE YEAR (2027: Mon 4 Jan; 2028: Mon 3 Jan) - in addition to duty B.
+   Nothing extra to write: the HISTORY row you append (step 5b) makes the new year's row go live by itself.
+   Check after the build that the page's "Performance by year" shows the old year without "so far" and the new
+   year "so far (to MM/DD)" with a Start value equal to the old year's End value; report if it does not.
+   Fills booked in the new year need a MONTHLY row for the new month ('ym': '2027-01', ...) as always -
+   the ledger gate in sanity_check.py already fails without it.

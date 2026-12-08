@@ -30,6 +30,8 @@ Rules
           (market cap and price must scale together for a given share count --
           this is the check that would have caught the SKHY mcap error)
     WARN  ASOF unchanged while prices moved
+    WARN  an index month-end (BENCH.spy / BENCH.qqq) is missing for a finished month,
+          or last year's final HISTORY row is not its last trading day
     INFO  brand-new tickers (never blocking)
 
 A move larger than the threshold is not assumed wrong. It is assumed
@@ -186,6 +188,40 @@ def main():
     inv = ledger["TOTALS"].get("investedEverUSD")
     if inv is None or abs(allb - inv) > 0.02:
         fails.append("LEDGER TOTALS.investedEverUSD %s != sum of MONTHLY buys %.2f" % (inv, allb))
+
+    # ---- INDEX MONTH-END CHECK (added 2026-12-08, calendar-year table) --------
+    # "Performance by year" needs BENCH.spy / BENCH.qqq month-end closes for every
+    # finished month (and YYYY-12 to close a year). Warning only: a missing month
+    # is recoverable from the history table and must not block a price refresh.
+    try:
+        bench = consts_from_html(newhtml, ("BENCH", "HISTORY"))
+        lastd = max((s.get("pxd") or "") for s in new["STOCKS"])
+        if lastd:
+            y, m = int(lastd[:4]), int(lastd[5:7])
+            for name in ("spy", "qqq"):
+                ser = bench["BENCH"].get(name) or {}
+                if not ser:
+                    continue
+                ky, km = (int(x) for x in max(ser).split("-"))
+                while True:
+                    km += 1
+                    if km > 12:
+                        ky, km = ky + 1, 1
+                    if (ky, km) >= (y, m):
+                        break
+                    warns.append("INDEX MONTH-END MISSING %s['%04d-%02d'] -- fill it from the history table "
+                                 "(jobs/price_refresh.md, duty C); the year table needs it" % (name, ky, km))
+            hy = {h["d"][:4] for h in bench["HISTORY"] if h.get("d")}
+            if str(y) in hy and str(y - 1) in hy:
+                prev = max(h["d"] for h in bench["HISTORY"] if h.get("d", "")[:4] == str(y - 1))
+                lastwd = _dt.date(y - 1, 12, 31)
+                while lastwd.weekday() >= 5:            # 31 Dec on a weekend -> the Friday before
+                    lastwd -= _dt.timedelta(days=1)
+                if prev != lastwd.isoformat():
+                    warns.append("YEAR CLOSE %d: last HISTORY row of the year is %s, not the last trading day -- "
+                                 "the year's end value is wrong until that row is added" % (y - 1, prev))
+    except (Exception, SystemExit) as e:        # never let this check break the gate
+        warns.append("index month-end check could not run: %r" % (e,))
 
     if moves and base["ASOF"] == new["ASOF"]:
         warns.append("ASOF unchanged (%r) while %d prices moved -- update ASOF"
