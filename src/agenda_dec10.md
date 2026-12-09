@@ -1,5 +1,10 @@
 # 10 December 2026 review — agenda
 
+## 0. Overnight, read on the morning of 10 Dec (added 10 Dec 06:10 Bangkok)
+- **⚠️ NVDA - decision needed first.** The 10-Q was filed on 9 Dec inside the extension. No restatement; revenue $115.8bn and EPS $2.70 unchanged. But the filing confirms that the SEC, the Justice and Commerce Departments and several states are investigating (Megaspeed and other customers, export controls, Mr Huang's conduct, internal controls, public disclosures). Under the 21 Nov rule this is trigger 1 in substance, not word for word ('formal' and 'revenue' are not stated). Approved action if taken as fired: sell 226 of 452 on Thu 10 Dec after 22:00 Bangkok, Day LIMIT, NASD, USD, on Salee's word only. Other facts: export fines 'reasonably possible and could be material' (Taiwan deliveries to one customer), nothing accrued; controls still not effective; Mr Huang back as CEO on $1 salary; guarantees about $118bn with no payments made; close $132.82, about $135 after hours.
+- **Fed:** +0.25 to 4.00-4.25%, 12-0; forecasts imply two more rises in 2027. The 10-year fell to about 4.92% (to be confirmed by the nightly job) - below the 5.00% valuation gate if confirmed.
+- **AVGO:** Q4 beat - revenue $35.44bn, AI $22.3bn against $21.7bn guided (the row's condition is met), EPS $3.91; Q1 guide $38.7bn / AI $26.0bn; dividend +11%, $20bn buyback. Close $316.37, $1.37 above the $315 line. Guarantee size still not disclosed for the October Anthropic lease financing.
+
 Saved to the Notes tab on 4 Nov 2026 at Salee's request. Items are added as they come up; the review itself decides each one. Nothing here is an order.
 
 ## A. After the midterms (added 4 Nov — Democrats won both chambers; divided government)
