@@ -1,14 +1,20 @@
 # P4 price refresh — status
 
-GATE WATCH: 10-year near or above 5.00% (Dec-8 close booked 5.01 by the 00:30 run; Longbridge NY close 5.0096% +1.61bp, vistapglobal close table 5.00%).
+GATE WATCH: 10-year near or above 5.00% (Dec-9 close BOOKED 4.94 — vistapglobal 4.937 −0.067 + investrade macro table 4.936 −0.071, agree within 0.001 — but one dated source, the investinglive Dec-9 wrap, printed 4.9613 −4.67bp, at or above the 4.95 reporting line; disagreement carried for the interactive session).
 
-- **Run time (UTC):** 2026-12-09 ~03:32–03:40 (03:30 second slot)
-- **Trading date recorded:** none this slot — board already complete at 2026-12-08 (Tue)
-- **Result:** NOT PUSHED (no price work needed); status doc only
-- **First check:** pulled main (already up to date at 87519be), re-extracted the mirror — all 63 of 63 tickers carry pxd = 2026-12-08, the most recent completed US trading day. The 00:30 slot succeeded in full, so per the job's first check this run stopped at the status step. (The "80 or more tickers" threshold in the job file cannot be met literally — the board holds 63 tickers; 63/63 = 100% treated as the success condition. Consider updating that number in price_refresh.md.)
-- **00:30 run it confirms (commit 3022d1f, status 87519be):** 63/63 closes + SPY 724.36 / QQQ 649.73 + 10Y 5.01, all dated 2026-12-08; HISTORY row appended (mv 715,629.60, unreal −6.22%, cash 1,267.41); gate PASS with --allow APP (+11.40) / FTNT (+9.60) / DDOG (+8.15), each confirmed on an independent second source; stockanalysis.com stale 9th consecutive run, closes taken from pro.thestreet.com "At close Dec 8, 4:00 PM ET" pages.
-- **Prices changed this slot:** 0
-- **Unresolved tickers:** none
-- **Sanity gate:** not run (no edits to the board)
-- **Not a month-end / year-end run:** duties C–F not applicable.
-- **Watch:** Fed decision Wed Dec 9. AVGO reports Dec 9, CIEN Dec 10. stockanalysis.com staleness streak worth monitoring — pro.thestreet.com has been the working primary since Dec 1.
+- **Run time (UTC):** 2026-12-10 ~00:33–01:05 (00:30 slot)
+- **Trading date recorded:** 2026-12-09 (Wed) — Fed hiked +0.25 to 4.00–4.25%, unanimous; S&P 500 7,258.07 +0.01%, Nasdaq +0.16%
+- **Result:** PUSHED — commit 3e201e9 (b27a5a9..3e201e9, first try, no rejection)
+- **Prices changed:** 63 of 63 booked and changed + SPY 724.75 (+0.05%) / QQQ 653.69 (+0.61%) + 10Y 4.94
+- **Largest move:** AVAV +33.84% (104.64 → 140.05; Q2 FY27 beat reported Dec-8 AMC)
+- **Sources:** stockanalysis.com stale for the 10th consecutive run (quote/history frozen Dec 4; WebFetch also serving stored copies of it). Primary: pro.thestreet.com "At close Dec 9, 4:00 PM ET" uppercase pages (52 tickers, every one chain-tied to the Dec-8 board to the cent; ORCL stamped 4:04 PM as usual). StockTitan dated "closed at $X on December 9, 2026" pages: GOOGL 282.54, ANET 195.00, DDOG 184.83, ARM 161.14, MRVL 153.88, FSLR 146.32, BE 193.59 (+ ALAB/AVAV/STRL ties). marketscreener "Market Closed 2026-12-09": CRWD 246.37 (prev 257.23 ties), NET 349.60 (in. mirror, prev 376.00 ties). Schwab 4:00pm 12/09: CIEN 264.25 (prev 263.74 ties; fool field agrees). fool.com Dec-9 panels as second source (field ties to the cent on ARM/MRVL/FSLR/BE/KTOS/MU/SNPS/FN/HOOD).
+- **Sanity gate:** PASS. 9 moves over 6%, each confirmed on an independent second source before --allow: MU +11.11 (fool field tie + vistapglobal "closed at $739.08, up 11.13%"), SNPS +8.94 (fool tie + StockTitan live close +8.94%), FN +8.04, KTOS +7.52, HOOD +7.16 (fool field ties), ALAB +6.06 / AVAV +33.84 / STRL +6.01 (StockTitan dated ties), NET −7.02 (fool + in.marketscreener tie). Nothing blocked; threshold untouched.
+- **Quote-vs-history disagreements / which taken:** history tables unusable (stockanalysis frozen), so the per-ticker rule ran on dated post-close pages instead. fool headline vs field disagreements of 1–24 cents on ARM (161.17/161.14), MRVL (153.92/153.88), FSLR (146.30/146.32), BE (193.55/193.59), KTOS (32.75/32.76), MU (738.97/739.08), FN (336.80/336.56), HOOD (74.38/74.35), CIEN (264.49/264.25) — in every case the value tying two sources to the cent was booked. Fox's Dec-8 CIEN print 263.73 vs board 263.74 (−0.01) noted, not actioned.
+- **Unresolved tickers:** none (63/63).
+- **HISTORY row appended:** 2026-12-09, n 36, mv 723,133.70, cost 763,111.29, unreal −39,977.59 (−5.24%), real +6,263.88, net −33,713.71, cash 1,267.41.
+- **BENCH:** spyLast 724.75 / qqqLast 653.69 (unusualwhales Dec-9 5:32 PM EST close article + StockTitan live-article QQQ regular-session close +0.61% tie; Nasdaq-100 +0.60% investinglive corroborates; SPY placement StockTitan 3:59pm +0.04%). spyHigh unchanged 779.09 (2026-10-06); drawdown −7.0%, above the −15% crash-reserve trigger. V new 52w high: hi52 437.47 → 439.72.
+- **risk_series:** spy[2026-12-09] = 724.75; ust10[2026-12-09] = 4.94 (two dated post-close sources agree within 0.001; investinglive's 4.9613 carried as a disagreement).
+- **Live page:** could NOT be loaded from this sandbox — sakulratpradit.github.io is refused by the session's network allowlist (HTTP 403 at the proxy), and an unattended WebFetch permission request expired. Substitute check done: remote main HEAD confirmed = 3e201e9 via ls-remote, and the exact pushed index.html rendered locally in Chromium with ZERO page errors (922 table rows, Dec-9 data present). Salee: open https://sakulratpradit.github.io/p4-trrsg5/ once to eyeball it, or allow github.io for this scheduled task's sessions.
+- **Not booked:** AVGO reported Q4 Dec-9 AMC (beat; after-hours +3.99% NOT booked — regular close 316.37 +1.39% is on the board). CIEN reports Dec 10 pre-open — tomorrow's run must expect a large CIEN move.
+- **Not a month-end / year-end run:** duties A–F not applicable.
+- **Watch:** CPI due Thu Dec 10; CIEN earnings Dec 10 pre-open. stockanalysis.com stale streak at 10 runs — pro.thestreet.com remains the working primary; WebFetch "stored copy" responses (hours-to-weeks old) now also affect StockTitan/fool/marketscreener pages intermittently, so per-ticker source rotation was needed this run.
