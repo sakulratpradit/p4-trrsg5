@@ -144,3 +144,7 @@ A move over the threshold is **not assumed wrong — it is assumed unverified.**
 Real 6%+ days happen. Confirm the number against a second independent source,
 then re-run with `--allow TICKER` to record that a human checked it. Never
 raise the threshold to make a failure go away.
+
+
+## IPO data (added 10 Dec 2026)
+`src/ipo_data.py` holds the IPO date, offer price and split factor for every board stock, with a flag for what was read from a source that day. Each stock in `portfolio_data.py` carries the same record as `s['ipo']` (Overview matrix rows I1-I4 and the stock card). When a stock is ADDED to the board, add its `ipo` record in both places; when one SPLITS, multiply `f` by the split ratio in both places.

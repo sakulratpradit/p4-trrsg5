@@ -36,8 +36,38 @@ def roll_years(stocks):
             yr[d[:4]] = e
         s["yr"] = {y: {k: yr[y].get(k) for k in ("c", "cd", "o")} for y in sorted(yr)}
 
+def roll_year_end(P):
+    """Year-end snapshot per stock for the 'Scorecard by year' (added 10 Dec 2026).
+
+    TOTALS['yearEnd'][YYYY] = {'auto': True, 'd': last price date, 'mv', 'cost', 'cash',
+                               'pos': {ticker: {'sh', 'cost', 'mv'}}} for the year the board's prices are dated in.
+    It follows POS and prices on every build, so it freezes by itself once prices move into the next year -
+    the same trick as roll_years. A hand-written entry (no 'auto', e.g. 2025 from POEMS) is never touched.
+    Idempotent: unchanged data gives byte-identical output."""
+    dates = [s.get("pxd") for s in P.STOCKS if isinstance(s.get("pxd"), str) and len(s.get("pxd")) == 10]
+    if not dates:
+        return
+    d = max(dates); y = d[:4]
+    ye = dict(P.TOTALS.get("yearEnd") or {})
+    cur = ye.get(y)
+    if cur is not None and not cur.get("auto"):
+        return
+    pos, mv, cost = {}, 0.0, 0.0
+    for s in P.STOCKS:
+        p = P.POS.get(s["t"]) or {}
+        if p.get("shares") is None or not isinstance(s.get("price"), (int, float)):
+            continue
+        m = round(p["shares"] * s["price"], 2); c = round(p.get("cost") or 0.0, 2)
+        pos[s["t"]] = {"sh": p["shares"], "cost": c, "mv": m}
+        mv += m; cost += c
+    parked = (P.CASH.get("parked") or {}).get("cost") or 0.0
+    ye[y] = {"auto": True, "d": d, "mv": round(mv, 2), "cost": round(cost, 2),
+             "cash": round((P.CASH.get("amount") or 0.0) + parked, 2), "pos": pos}
+    P.TOTALS["yearEnd"] = {k: ye[k] for k in sorted(ye)}
+
 def main():
     roll_years(P.STOCKS)
+    roll_year_end(P)
     template = sys.argv[1] if len(sys.argv) > 1 else "deploy/index.html"
     output = sys.argv[2] if len(sys.argv) > 2 else "us-portfolio-dashboard.html"
     html = open(template, encoding="utf-8").read()

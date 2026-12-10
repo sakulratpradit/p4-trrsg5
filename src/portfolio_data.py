@@ -3,260 +3,263 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 10, 2026 13:09 Bangkok - NVDA buy-back test APPROVED by Salee ("Yes do it"); twice-daily trigger check set up. '
- 'No price, holding or cash changed. || PREVIOUS ENTRY: Dec 10, 2026 12:59 Bangkok - NVDA: six sell-half triggers '
- 'APPROVED by Salee (replace trigger 1 of 21 Nov); buy-back test and two-step buy plan recorded on the late-Feb row, '
- 'to be confirmed. No price, holding or cash changed. || PREVIOUS ENTRY: Dec 10, 2026 12:32 Bangkok - NVDA DECISION '
- '(Salee, 10 Dec): HOLD all 452 after the 10-Q; no sale tonight; trigger 1 set aside. Sharper sell-half triggers '
- 'proposed, not yet approved. No price, holding or cash changed. || PREVIOUS ENTRY: Dec 10, 2026 ~00:5x UTC (00:30 UTC '
- 'price-refresh job) - WED 9 DEC CLOSES: all 63 of 63 booked + SPY 724.75 / QQQ 653.69 + 10Y 4.94. stockanalysis.com '
- "stale for the 10th run (quote frozen Dec 4); closes from pro.thestreet.com 'At close Dec 9, 4:00 PM ET' uppercase "
- 'pages (52 tickers, every one chain-tied to the 8 Dec board to the cent; ORCL stamped 4:04 PM as usual), StockTitan '
- "'closed at $X on December 9, 2026' overview/company pages (GOOGL 282.54, ANET 195.00, DDOG 184.83, ARM 161.14, MRVL "
- "153.88, FSLR 146.32, BE 193.59, ALAB 192.18 tie, AVAV 140.05 tie, STRL 298.91 tie), marketscreener 'Market Closed "
- "2026-12-09' (CRWD 246.37, prev 257.23 ties; NET 349.60 via in. mirror, prev 376.00 ties), schwab 4:00pm 12/09 (CIEN "
- '264.25, prev 263.74 ties, fool prev-close field 264.25 agrees), fool.com Dec-9 panels as second source '
- '(ARM/MRVL/FSLR/BE/KTOS/MU/SNPS/FN/HOOD field ties to the cent). Fed hiked +0.25 to 4.00-4.25% (unanimous); session '
- 'ended flat-to-up: S&P 500 7,258.07 +0.01%, Nasdaq +0.16% (vistapglobal Dec-9 21:41 UTC wrap; investrade Dec-9 review '
- 'ties). 9 moves over the 6% gate, each confirmed on an independent second source (--allow): MU +11.11 (fool field '
- "739.08 tie + vistapglobal 'closed at $739.08, up 11.13%'), SNPS +8.94 (fool field 457.33 tie + StockTitan live "
- 'article close +8.94%), FN +8.04 (fool field 336.56 tie), KTOS +7.52 (fool field 32.76 tie), HOOD +7.16 (fool field '
- '74.35 tie), ALAB +6.06 (StockTitan dated 192.18 tie), AVAV +33.84 (Q2 FY27 beat Dec-8 AMC; StockTitan dated 140.05 '
- 'tie + StockTitan live article +33.84%), STRL +6.01 (StockTitan dated 298.91 tie), NET -7.02 (fool panel 349.60 + '
- 'in.marketscreener Market Closed tie). V new 52w high 439.72 (hi52 437.47 -> 439.72). SPY 724.75 +0.05% '
- "(unusualwhales Dec-9 5:32 PM EST 'SPY closes at $724.75'; StockTitan live 3:59pm +0.04% placement; spyHigh unchanged "
- '779.09, drawdown -7.0%, above the -15% crash-reserve trigger), QQQ 653.69 +0.61% (unusualwhales close + StockTitan '
- 'live regular-session close +0.61% tie; Nasdaq-100 +0.60% investinglive corroborates). risk_series: '
- 'spy[2026-12-09]=724.75; ust10[2026-12-09]=4.94 (vistapglobal close 4.937 -0.067 + investrade macro table 4.936 '
- '-0.071, agree within 0.001; investinglive wrap printed 4.9613 -4.67bp - disagreement carried, that one source sits '
- 'above 4.95 so the GATE WATCH line stays in the status doc). Disagreements carried: fool headlines ARM 161.17 / MRVL '
- '153.92 / FSLR 146.30 / BE 193.55 / KTOS 32.75 / MU 738.97 / FN 336.80 / HOOD 74.38 vs the two-tie closes booked '
- "(field + dated source); Fox Dec-8 CIEN print 263.73 vs board's 263.74 (-0.01, not actioned). AVGO reported Q4 Dec 9 "
- 'AMC (beat; AH +3.99% NOT booked - regular close 316.37 +1.39% booked); CIEN reports Dec 10 pre-open; SNPS/AVAV Dec-8 '
- 'prints already on the board. || PREVIOUS ENTRY: Dec 10, 2026 06:07 Bangkok - NVDA 10-Q FILED 9 Dec within the '
- 'extension: no restatement, figures unchanged; Nvidia confirms the SEC, Justice, Commerce and several states are '
- 'investigating (trigger 1 of the 21 Nov rule met in substance - Salee to decide: sell half or hold). Fed +0.25 to '
- '4.00-4.25%. Broadcom Q4 beat (AI revenue $22.3bn vs $21.7bn guided). Schedule rows updated; no price, holding or '
- 'cash changed. || PREVIOUS ENTRY: Dec 09, 2026 ~00:5x UTC (00:30 UTC price-refresh job) - TUE 8 DEC CLOSES: all 63 of '
- '63 booked + SPY 724.36 / QQQ 649.73 + 10Y 5.01. stockanalysis.com stale for the 9th run (quote+history frozen Dec '
- "4); closes from pro.thestreet.com 'At close Dec 8, 4:00 PM ET' uppercase pages (all 63 + SPY/QQQ; every one "
- 'chain-tied to the 7 Dec board to the cent; GLW/ORCL/NET stamped 4:03 PM as usual). 3 moves over the 6% gate, each '
- 'confirmed on an independent second source (--allow): APP +11.40 (fool.com Dec-8 session panel +11.40%, prev-close '
- "field 433.38 ties to the cent, day range 386.50-436.30), FTNT +9.60 (StockTitan fresh overview '$184.56 close' ties "
- 'to the cent, 12/08 item listed), DDOG +8.15 (fool.com Dec-8 panel +8.14%, FAQ/prev-close field 188.88 ties to the '
- 'cent, last close 174.64 dated 2026-12-07 chains the board; fool header printed 188.86 - 188.88 booked from two '
- 'ties). SPY 724.36 +0.45% (prev 721.14 ties; spyHigh unchanged 779.09, drawdown -7.0%, above the -15% crash-reserve '
- 'trigger), QQQ 649.73 +0.86% (prev 644.16 ties); vistapglobal Dec-8 21:44 UTC wrap SPX +0.48% / Nasdaq +0.84% '
- 'corroborates. risk_series: spy[2026-12-08]=724.36; ust10[2026-12-08]=5.01 (Longbridge NY close 20:47 UTC 5.0096% '
- '+1.61bp; vistapglobal close table 5.00% - agree within 0.01). GATE WATCH: 10-year near or above 5.00%. Fed decision '
- 'due Wed Dec 9. SNPS reported Dec 8 AMC (regular close booked, AH not booked); AVGO reports Dec 9, CIEN Dec 10. || '
- 'PREVIOUS ENTRY: Dec 08, 2026 ~03:4x UTC (03:30 UTC second-slot price-refresh job) - CATCH-UP, MON 7 DEC: the 00:30 '
- 'slot had already booked 61/63 + SPY/QQQ/10Y, so this run touched ONLY the two unresolved tickers. CRWD 267.31 -> '
- "245.47 (-8.17%, over the 6% gate, --allow CRWD: StockTitan overview 'closed at $245.47 on December 7, 2026' + "
- "GuruFocus post-close 22:09 UTC 'fell 8.2% to $245.47', schwab 3:37pm 244.72 placement tie, prev close 267.31 "
- "chain-ties the board). NET 384.01 -> 362.30 (-5.65%: StockTitan overview 'closed at $362.30 on December 7, 2026' + "
- "GuruFocus post-close 22:19 UTC 'fell 5.7% to $362.30', marketbeat mid-day 362.1130 placement, prev close 384.01 "
- 'chain-ties the board). stockanalysis.com still frozen at Dec 4 (8th stale run). All 63 tickers now at the 7 Dec '
- 'close. Price-linked ratios rescaled (pe/ps/fpe/peg, M3 pfcf); HISTORY, BENCH, risk_series untouched (already '
- 'current; CRWD/NET watch-only). GATE WATCH: 10-year near or above 5.00% (7 Dec booked 5.00 by the earlier run). || '
- "PREVIOUS ENTRY: Dec 08, 2026 10:14 Bangkok - PREPARED FOR CALENDAR 2027 (Salee's request): Portfolio tab, "
- 'Performance by year now shows the 2027 row (1 Jan - 31 Dec) ahead of time with the same measures; S&P 500 / '
- 'Nasdaq-100 month-ends for Oct and Nov 2026 frozen so 2026 can close on 31 Dec; scorecard index comparison now counts '
- 'Oct-Nov money at the prices of those months. No price, holding or cash changed. || PREVIOUS ENTRY: Dec 08, 2026 '
- '~07:4x UTC (price-refresh job, 00:30 UTC slot ran late) - MON 7 DEC CLOSES: 61 of 63 booked + SPY 721.14 / QQQ '
- "644.16 + 10Y 5.00 (longbridge NY close 5.0016% dn 0.8bp, corroborated by Trading Economics Dec-8 'eased to 4.98, "
- "-0.02pp from previous session'). CRWD and NET UNRESOLVED (left at 4 Dec; no dated Dec-7 close found - thestreet wrap "
- 'had CRWD -8.2%, tokenpost 4:04pm had NET -5.70%, but no bookable official close). stockanalysis.com stale for the '
- "7th run (quote+history frozen Dec 4/5); closes from pro.thestreet.com 'At close Dec 7, 4:00 PM ET' uppercase pages "
- '(55 tickers, every one chain-tied to the 4 Dec board to the cent except GOOGL -0.22 and ARM +0.09, see report), '
- "StockTitan 'closed at $X on December 7, 2026' overview pages (MRVL 146.71, ANET 191.20, DDOG 174.64, FSLR 147.14), "
- "futunn 'Close Dec 7 16:00 ET' (PANW 455.14, prev 466.61 vs board 466.66 -0.05). 11 moves over 6% (MU -6.73, SNDK "
- '-11.35, STX -6.17, ALAB -7.36, CRDO -7.10, DDOG -6.38, GEV -6.85, VRT -8.76, BE -9.39, STRL -6.34, TSEM -7.19) each '
- 'confirmed on an independent second source (fxbrokertrust Dec-8 wrap exact %s; marketbeat ALAB 186.61 prev 201.43; '
- 'weissratings Dec-7-stamped day-ranges containing each close; ycharts GEV intraday -7.39). || PREVIOUS ENTRY: Dec 07, '
- '2026 06:45 Bangkok - WEEKLY PRICE LINES + FX: one method for all 63 stocks; 10-year 5.01% (2026-12-04) -> '
- 'bond-beating P/E 18.15x; USD/THB 33.973 -> 33.985 (2026-12-04). Standing rows reset: APP $315 -> $315, NVDA $165 -> '
- '$165, PLTR $34 -> $34. Closes at or below their line: NVDA, TSM, AMAT, MU, SNDK, STX, CRDO, FN, FSLR, ORCL, VST, '
- "NFLX, SE, STRL. 10Y: YCharts 10-year indicator '5.01% for Dec 04 2026' (updated Dec 4 18:04 EST), agreeing with the "
- "5 Dec run's Longbridge/Wallstreetcn NY close 5.0097% and Vista Partners 'closed at 5.02%'; USD/THB: Trading "
- "Economics Thailand currency 'rose to 33.9850 on December 4, 2026' (price box 33.9900 Dec/04; 5 Dec run read 33.9730 "
- 'from the same page) || PREVIOUS ENTRY: Dec 05, 2026 17:47 Bangkok - NVDA DECISION (Salee 5 Dec): HOLD all 452 until '
- 'the 10-Q due by 9 Dec; trigger 2 set aside; no sale on 7 Dec. Triggers 1 and 3 stay in force. 7 Dec row rewritten; 9 '
- 'Dec deadline row added; Approvals updated. No positions, budgets or lines changed. || PREVIOUS ENTRY: Dec 5, 2026 '
- '~01:4x UTC (00:30 UTC price-refresh job) - FRI 4 DEC CLOSES: all 63 of 63 booked + SPY 728.08 / QQQ 654.41 + 10Y '
- '5.02. stockanalysis.com stale site-wide for the 6th run (quote frozen Nov 27), Google Finance, Fox and schwab caches '
- 'mostly stale, so closes came from per-ticker DATED post-close sources, chain-validated against the 3 Dec board: '
- "pro.thestreet.com 'At close Dec 4, 4:00 PM ET' uppercase-URL pages (NVDA, MSFT, AMZN, META, AVGO, AMD, CDNS, SNPS, "
- 'MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:04pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, '
- 'RKLB, PLTR, LHX 4:00pm, KTOS, AVAV, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, '
- "NFLX, APP, SE 'se' page, CAT, GE, STRL, TSEM, QQQ), StockTitan 'closed at $X on December 4, 2026' overview pages "
- '(DDOG 186.54, ANET 196.05, BE 215.51, MPWR/AMAT/COHR/RKLB/FTNT/GEV/VRT/STX/ALAB ties to the cent), marketscreener '
- "'Market Closed 04/12/2026' (MRVL 151.91 prev-tie, GOOGL 285.39 prev-tie, NET 384.01 +2.77%, CRWD 267.31 -1.59% w/ "
- "quotes table tie + ycharts 16:00 267.39), fool.com quote pages 'Last close' dated (PANW 466.66 +1.03%, ARM 161.30 "
- '-10.20%, TER 235.60, TSEM 133.15, STRL 301.53, FN 323.13, CIEN 278.01 dated last close 2026-12-04), Fox Business '
- "'Closed Market' (FSLR 149.66 -2.32%), marketalleys closing report 21:00 UTC data (SPY 728.08 -1.50%; chain-ties "
- 'QQQ/NVDA/AMZN/MSFT/GOOGL/META/AAPL to the cent) + 247wallst SPY box 728.08. NVDA -7.81 (10-Q delayed, NT 10-Q '
- 'material weaknesses - GuruFocus post-close 138.81 tie); 20 movers over the 6% gate, each confirmed by a second '
- 'independent source (--allow): ARM -10.20, FN -10.47, CRDO -9.95 (ycharts 101.96 -10.21 noted), COHR -9.53, ORCL '
- '-9.44 (StockTitan bell -9.50), TSEM -8.25, MPWR -8.12, AMD -8.01, AVGO -7.82, NVDA -7.81, TER -7.58, ALAB -7.39, '
- 'STRL -7.24, RKLB -6.98, LRCX -6.85, VRT -6.81, GEV -6.68, STX -6.63, AMAT -6.53, FTNT +8.31. Disagreements carried: '
- "LHX close 270.15 (thestreet + schwab 4:00pm 12/04 both; BOTH show prev close 268.57 vs board's Dec-3 269.82 - the "
- "board's Dec-3 LHX print looks 1.25 high, left for the interactive session); PANW fool dated Dec-3 last close 461.91 "
- 'vs board 462.04 (close 466.66 booked); BE Fox 3:59pm 215.58 vs StockTitan dated close 215.51 (215.51 booked); ARM '
- 'fool 161.30 headline vs fool FAQ 161.39 / StockTitan bell -10.15 implying 161.40 (161.30 booked, self-consistent '
- 'with -18.33 day change off the 179.63 prev tie); CRDO thestreet 102.25 vs ycharts 16:00 101.96 (102.25 booked); CIEN '
- 'fool dated last close 278.01 vs its own headline 277.94 (278.01 booked). SPY 728.08 -1.50% (spyHigh unchanged '
- '779.09, drawdown -6.5%, above the -15% crash-reserve trigger), QQQ 654.41 -2.64%. risk_series: '
- 'spy[2026-12-04]=728.08 added; ust10[2026-12-04] was already 5.01 from the weekly session - left unchanged; this '
- "job's own reading (Globicus dated daily wrap 'close 5.02, -5bp' published 21:30 UTC + MortgageNewsDaily current "
- '5.015 post-4:20pm page) agrees within 0.02 - GATE WATCH: 10-year at or above 5.00%, valuation gate stays ON. || '
- 'PREVIOUS ENTRY: Dec 05, 2026 06:05 Bangkok - ⚠️ NVDA TRIGGER 2 FIRED: 10-Q not filed by 4 Dec; NT 10-Q (Form 12b-25) '
- 'filed ~4:45 pm ET with material weaknesses in internal control, no restatement, 10-Q intended within the extension '
- "(by 9 Dec). 4 Dec row marked done with the result; new DECIDE row Mon 7 Dec (sell 226 of 452 - only on Salee's "
- 'word). No positions, budgets or lines changed. || PREVIOUS ENTRY: Dec 05, 2026 06:10 Bangkok - WEEKLY PRICE LINES + '
- 'FX: one method for all 63 stocks; 10-year 5.01% (2026-12-04) -> bond-beating P/E 18.15x; USD/THB 33.921 -> 33.973 '
- '(2026-12-04). Standing rows reset: APP $315 -> $315, NVDA $165 -> $165, PLTR $34 -> $34. Closes at or below their '
- "line: NVDA, TSM, AMAT, MU, SNDK, STX, CRDO, FSLR, ORCL, VST, SE, STRL. 10Y: Longbridge/Wallstreetcn 'New York close "
- "Friday (Dec 4) 5.0097%' + Vista Partners closing scoreboard 'closed at 5.02%' (agree within 0.02; YCharts not yet "
- "updated past Dec 3); USD/THB: Trading Economics Thailand currency 'rose to 33.9730 on December 4, 2026' (TE "
- 'usdthb:cur page showed 33.8160 for Dec 4 - conflict noted) || PREVIOUS ENTRY: Dec 04, 2026 18:39 Bangkok - MRVL Q3 '
- 'FY2027 result recorded on its Schedule row (revenue $3,155m +52%, data centre +75%, Q4 guide $3.90bn; Lumentum close '
- 'now targeted by end-2027); row marked done. No orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Dec 4, '
- '2026 ~00:54 UTC (00:30 UTC price-refresh job) - THU 3 DEC CLOSES: all 63 of 63 booked + SPY 739.18 / QQQ 672.16 '
- "(both Schwab 'as of close 12/03/2026', prev ties 738.86 / 666.26). stockanalysis.com stale site-wide for the 5th run "
- '(quote frozen Nov 27, history ends Dec 1), Google Finance caches weeks old, financialcontent mostly Dec 2, so closes '
- "came from per-ticker DATED post-close sources, chain-validated against the 2 Dec board: pro.thestreet.com 'At close "
- "Dec 3, 4:00 PM ET' uppercase-URL pages (NVDA, MSFT, GOOGL, AMZN, AVGO, AMD, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, "
- 'KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, '
- "DDOG, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE 'se' page, CAT, GE, "
- "STRL, TSEM), StockTitan 'closed at $X on December 3, 2026' (NVDA 150.57 tie, MRVL 161.45, AMD tie, SNDK 101.12 tie, "
- 'FTNT 164.58 tie, BE 227.18, ARM 179.63 via /company page), schwab.wallst 4:00pm 12/03 (ANET 201.15), marketscreener '
- "'Market Closed 2026-12-03' (CRWD 271.62, fool quote page ties to the cent), fool.com quote pages 'Last close "
- "2026-12-03' (PANW 462.04, NET 373.65, CIEN 293.40, META via wrap bar), fool.com Dec-3 wrap 4:45pm (S&P 500 +0.07% "
- '7,406, Nasdaq +0.34% 24,773, META 627.51 booked - quote bar ties NVDA/AAPL/AMZN/MSFT/SPCX to the cent), GuruFocus '
- 'Dec-3 notes (NET 373.65 tie, PANW ~14%), ycharts 16:00 placement checks (MPWR 1458.57 vs booked 1458.09, QQQ 672.29 '
- 'vs booked 672.16, META/NET noted). 7 movers over the 6% gate, each confirmed by a second independent source '
- '(--allow): PANW +14.21 (NSA post-quantum encryption warning - fool 462.04, GuruFocus 460.74 intraday, marketbeat '
- '+14.2%, new ATH), CRWD +13.53 (Q3 beat, marketscreener close + fool tie 271.62), NET +13.23 (fool + GuruFocus tie '
- '373.65, 52w high), SNDK +12.27 (TheStreet + StockTitan tie), FTNT +11.32 (TheStreet + StockTitan tie), AMD +7.14 '
- '(TheStreet + StockTitan tie), MPWR +6.31 (TheStreet + ycharts placement). Cybersecurity surge on the NSA '
- 'post-quantum shift call; mega-caps soft (META -2.90, MSFT -1.98, AMZN -1.41, AAPL -1.17). SPY 739.18 +0.04% (spyHigh '
- 'unchanged 779.09, drawdown -5.1%, above the -15% crash-reserve trigger), QQQ 672.16 +0.89%. risk_series: '
- "spy[2026-12-03]=739.18; ust10[2026-12-03]=5.07 (Longbridge/Reuters NY close 5.0744 +1.21bp; fool wrap 'near 5.07%'; "
- 'TradingEconomics 5.06 noted) - GATE WATCH: 10-year at or above 5.00%, valuation gate stays ON; 2 Dec 5.08 '
- "PROVISIONAL left unchanged (sources conflict: Longbridge implies 5.06, TradingEconomics 'around 5.07' - for the "
- 'interactive session). Disagreements carried: META fool-header/ycharts 627.57 vs Fox 4:00pm + fool wrap bar + fool '
- 'FAQ 627.51 (627.51 booked); PANW GuruFocus 460.74 vs fool close 462.04 (462.04 booked; prior-day print 404.58 at '
- "fool/schwab/StockTitan/Fox vs board 404.54 - board's Dec-2 PANW was 0.04 low); NET ycharts 372.35 and 247wallst "
- '4:11pm 373.72 vs fool + GuruFocus 373.65 (373.65 booked); CIEN Fox implied 293.15 vs fool dated last close 293.40 '
- '(293.40 booked); BE Fox 3:59pm 227.32 vs StockTitan dated close 227.18 (227.18 booked); SNDK 247wallst 4:11pm 100.57 '
- 'and FTNT 164.72 and CRWD 271.85 vs two-source ties (booked 101.12 / 164.58 / 271.62). FSLR 153.22 single source (Fox '
- '4:00 PM EDT stamp, chain ties, +0.92%). || PREVIOUS ENTRY: Dec 03, 2026 18:17 Bangkok - 10-YEAR BACKFILLED, '
- 'VALUATION GATE ON: the overnight job had skipped the 10-year on 1 and 2 Dec (no clean dated close), leaving the '
- 'series at 4.94% (27 Nov). Booked: 30 Nov 4.93 (Stockinsky month-end close; FRED as quoted by The Company Chronicle), '
- '1 Dec 5.06 (Stockinsky close; several dated reports; CBOE TNX 5.05), 2 Dec 5.08 PROVISIONAL (single source, TNX '
- 'reading after the close). The 10-year closed at or above 5.00% on 1 Dec, so the 11 Nov valuation gate is ON: no new '
- 'money above 35x forward earnings without a price line. Tripwire (above 5.25%) not hit. No orders, budgets or lines '
- 'changed; lines reset Monday on the latest close. || PREVIOUS ENTRY: Dec 3, 2026 ~01:0x UTC (00:30 UTC price-refresh '
- 'job) - TUE 2 DEC CLOSES: all 63 of 63 booked + SPY 738.86 / QQQ 666.26. stockanalysis.com stale site-wide for the '
- '4th run (frozen at Nov 27), so closes came from per-ticker DATED post-close sources, chain-validated against the 1 '
- "Dec board: pro.thestreet.com 'At close Dec 2, 4:00 PM ET' uppercase-URL pages (MSFT, AMZN, META, ARM, CDNS, SNPS, "
- 'MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, '
- 'RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, '
- "APP, SE, CAT, GE, STRL, TSEM, SPY), StockTitan overview 'closed at $X on December 2, 2026' (NVDA 151.72, GOOGL "
- "291.63, AVGO 340.36, AMD 457.75, MRVL 153.92, FSLR 151.82, BE 225.79), marketscreener 'Market Closed 2026-12-02' "
- '(CRWD 239.25 +2.70 prev ties, CIEN 291.34 -1.61 prev 296.11 ties, QQQ 666.26 -0.56 with 5-day table tying the board '
- "25 Nov-1 Dec, ALAB -8.30 tie), financialcontent 'Official Closing Price 4:10 PM EST Dec 2' (NET 329.98 -0.76, prev "
- '332.50 ties), fool.com quote panels anchored to the Dec-1 last close (ANET 198.88 +1.62, PANW 404.54 +1.75), ycharts '
- '16:00 placement check (LRCX 199.08 vs booked 199.11). 1 mover over the 6% gate, confirmed by a second independent '
- 'source (--allow): ALAB -8.30 (TheStreet at-close + marketscreener Market Closed tie). Mild giveback session after '
- 'the Dec-1 rally: SPY 738.86 -0.03% (prev 739.05 ties; spyHigh unchanged 779.09, drawdown -5.2%, above the -15% '
- 'crash-reserve trigger), QQQ 666.26 -0.56% (prev 670.01 ties). V new 52w high 433.11 (hi52 429.56 -> 433.11). '
- 'risk_series: spy[2026-12-02]=738.86; ust10 SKIPPED for 2026-12-02 - no clean dated close (ycharts latest Nov 30 '
- '4.93; mortgagenewsdaily live header 5.0551 undated; Dec 1 also missing, gap carried). Disagreements carried: BE Fox '
- 'Business 3:59pm 225.63 vs StockTitan dated close 225.79 (225.79 booked); LRCX TheStreet change label -7.70 vs '
- 'board-implied -8.03 (close 199.11 booked, ycharts 199.08 confirms placement); CRWD intraday captures 224.76 9:50am / '
- '236.84 3:24pm / indmoney 239.21 3:59pm superseded by marketscreener close 239.25. CRWD reported Q3 FY27 Dec 2 AMC '
- '(AH ~-1%, not booked); MRVL AH move after Dec-1 print not booked. || PREVIOUS ENTRY: Dec 02, 2026 09:48 Bangkok - '
- 'POEMS RECONCILIATION (positions screen 2 Dec 10:47 SGT, Tue 1 Dec closes): 36 stock lines + SGOV tie to the cent on '
- 'quantity, cost (817,916.59) and market value (812,485.76; stocks 757,868.16, -5,243.13 vs cost). All 36 holding '
- 'prices already matched; GOOGL set to the POEMS figure 299.975 (was 299.98). SGOV mark 100.40 (was 100.71) - an '
- 'ex-dividend-sized drop; dividend cash not booked until seen. No trades. Cash unchanged 1,267.41 (not on this '
- 'screen). || PREVIOUS ENTRY: Dec 2, 2026 ~01:4x UTC (00:30 UTC price-refresh job) - TUE 1 DEC CLOSES: all 63 of 63 '
- 'booked + SPY 739.05 / QQQ 670.01. stockanalysis.com stale site-wide for the 3rd run (frozen at Nov 27), Google '
- 'Finance caches weeks old, Fox Business stale at Nov 30, so closes came from per-ticker DATED post-close sources, '
- "chain-validated against the 30 Nov board: pro.thestreet.com 'At close Dec 1, 4:00 PM ET' (NVDA, MSFT, AMZN, META, "
- 'AVGO, AMD, ARM, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, '
- 'ALAB, CRDO, FN, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, '
- "VST, AAPL, NFLX, APP, SE, STRL, TSEM, SPY, QQQ), StockTitan overview 'closed at $X on December 1, 2026' (GOOGL "
- '299.98, MRVL 153.67, COHR, ANET 195.71, DDOG 184.87, FSLR 155.66, PANW 397.57, RKLB, CAT 590.01, BE 227.22, ETN, '
- 'VRT, PWR ties), fool.com quote-page price stats as second source / primary where TheStreet lowercase caches were '
- 'stale (MRVL, ANET, PLTR, FN, GLW, STRL, TSEM, DDOG ties to the cent; CRWD 232.97, NET 332.50, GE 337.01, CIEN 296.11 '
- 'as primary with full Dec-1 session detail), ycharts 16:00 stamps as placement checks (MPWR 1425.96 vs booked '
- "1425.77, CIEN 296.04 vs booked 296.11), marketscreener 'Market Closed 2026-12-01' (AMD +8.40 tie), fool.com 4:41pm "
- 'wrap (HOOD +6.52 tie, BE +18.09 tie, SPCX -0.30 tie; S&P 500 7,404 +0.81%, Nasdaq 24,800 +1.31%). 18 movers over the '
- '6% gate, each confirmed by a second independent source (--allow): AMD +8.40 (MI500/Zen6 momentum), MRVL +6.03 '
- '(reports Dec 1 AMC; AH -3.8% not booked), MPWR +8.35, GLW +8.81, COHR +9.57, ANET +7.46, FN +11.02, RKLB +7.22, PLTR '
- '+7.22, HOOD +6.52, DDOG +8.20, ETN +6.32, VRT +7.94, PWR +9.42, BE +18.09, STRL +10.83, TSEM +11.03, CIEN +7.13 '
- '(reports Dec 11). Broad AI-infrastructure rally to open December: SPY 739.05 +0.84% (prev 732.92 ties; spyHigh '
- 'unchanged 779.09, drawdown -5.1%, above the -15% crash-reserve trigger), QQQ 670.01 +1.80% (prev 658.15 ties). '
- 'risk_series: spy[2026-12-01]=739.05; ust10 SKIPPED for 2026-12-01 - no clean dated close (YCharts still at Nov 30 '
- '4.93; MND table ends Nov 30 at 4.980 and its live header 5.052 is undated; MND vs YCharts Nov-30 prints conflict '
- '4.98 vs 4.93, so no backfill either; Dec-1 session traded above 5%). Disagreements carried: BE 247wallst 4:10pm card '
- '228.22 vs StockTitan close 227.22 + fool wrap +18.09% (227.22 booked); FN 247wallst 363.93 vs TheStreet/fool 361.99 '
- '(361.99 booked); COHR 247wallst 265.96 vs TheStreet+StockTitan 265.86 (265.86 booked); CIEN ycharts 296.04 vs fool '
- '296.11 (296.11 booked). CRWD 232.97 -0.96% single-source (fool Dec-1 session panel; StockTitan/Google/ycharts/fox '
- 'all stale) - reports Dec 2 AMC. NET 332.50 +0.23% same basis. || PREVIOUS ENTRY: Dec 1, 2026 ~02:3x UTC (00:30 UTC '
- 'price-refresh job) - MON 30 NOV CLOSES: all 63 of 63 booked + SPY 732.92 / QQQ 658.15. stockanalysis.com stale '
- 'site-wide again (frozen at Nov 27), Google Finance caches weeks old, so closes came from per-ticker DATED post-close '
- "sources, chain-validated against the 27 Nov board: pro.thestreet.com 'At close Nov 30, 4:00 PM ET' (AVGO, AMD, TSM, "
- 'ASML, LRCX, AMAT, KLAC, TER, CDNS, SNPS, MPWR, MU, SNDK, STX, APH, GLW, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, '
- 'RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL, V, HOOD, PANW, CRWD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, NFLX, '
- "APP, SE, GE, STRL, TSEM), StockTitan overview 'closed at $X on November 30, 2026' (NVDA, ARM, ANET 182.13, CRWD "
- '235.24, CAT 572.28, CIEN 276.41, BE 192.42, FSLR 147.97, NET 331.75, SPY 732.92), fool.com post-close wrap quote bar '
- '4:38 PM ET (NVDA 152.55, AAPL 354.00, AMZN 258.74, META 633.47, MSFT 487.20), Fox Business 4:00 PM prints (GOOGL '
- '295.16, QQQ 658.15), fool.com quote-page price stats as second source (MU 690.46, TER 236.60, CRWD, BE, NET ties to '
- 'the cent). 14 movers over the 6% gate, each confirmed by a second independent source (--allow): GOOGL +7.35 '
- '(Gemini/TPU momentum), MU +6.73, TER +6.12, STX +10.58, LITE +7.02, COHR +8.42, ALAB +6.00, FN +6.01, RKLB +6.66, '
- 'PANW +10.14, CRWD +8.54, NET +11.78, BE +18.03 (after-hours +8% more on top), CIEN +7.73. Month-end rebound session: '
- 'S&P 500 7,344.73 +0.65%, Nasdaq +1.45% (worst November since 2008 for both per fool.com); SPY 732.92 +0.63% (prev '
- '728.32 ties; spyHigh unchanged 779.09, drawdown -5.9%, above the -15% crash-reserve trigger), QQQ 658.15 +1.10% '
- '(prev 650.99 ties). risk_series: spy[2026-11-30]=732.92; ust10 SKIPPED for 2026-11-30 - no clean dated close '
- "(YCharts/MND still at Nov 27 4.94; TradingEconomics says only 'around 4.95%' Monday; MND undated header 4.978 "
- 'conflicts). Disagreements carried: PANW 247wallst 4:10pm card printed 404.33 vs TheStreet/fool close 403.96 (403.96 '
- 'booked); STX 247wallst 563.58 vs TheStreet 563.59 (563.59 booked); NET intraday captures 324.82/329.63 superseded by '
- "matching closes 331.75 (StockTitan + fool). Note: CRWD prior close printed 217.20 at two sources vs board's 216.73 "
- "(board's 27 Nov value was a 12:58pm half-day print; today's 235.24 supersedes). MRVL 144.93 +3.12% (fool stats + "
- "GuruFocus tie) - the vistapglobal wrap's 'MRVL ~+7%' was intraday, not the close. MRVL reports earnings Dec 1 US "
- 'time. || PREVIOUS ENTRY: Nov 30, 2026 06:32 Bangkok - WEEKLY PRICE LINES + FX: one method for all 63 stocks; 10-year '
- '4.94% (2026-11-27) -> bond-beating P/E 18.38x; USD/THB 33.94 -> 33.921 (2026-11-27). Standing rows reset: APP $330 '
- '-> $315, NVDA $195 -> $165, PLTR $35 -> $34. Closes at or below their line: NVDA, AVGO, TSM, AMAT, MU, SNDK, STX, '
- 'CRDO, FN, FSLR, ORCL, VST, SE, STRL. 10Y: YCharts 10-year indicator (4.94% Nov 27) + Trading Economics US10Y (4.94% '
- 'Nov 27); USD/THB: Trading Economics (33.9210 on Nov 27, 2026) || PREVIOUS ENTRY: Nov 28, 2026 23:09 Bangkok - POEMS '
- 'RECONCILIATION (positions screen 29 Nov 00:06 SGT, Fri 27 Nov closes): 36 stock lines + SGOV tie to the cent on '
- 'quantity, cost (817,916.59) and market value (773,192.79; stocks 718,406.55). AMAT booked 322.04 (was stuck at the '
- '25 Nov close 311.18). SGOV mark 100.71. SNDK (watch-only) REBASED for the 8-for-1 split (split-adjusted trading from '
- '20 Nov 2026): price 633.96 pre-split basis -> 79.245 -> 27 Nov close 85.36 (2 sources, price job); hi52 294.30 '
- '(2,354.39/8), jan2 and 2026 start 30.54 (244.35/8), pe 5.44, fpe 3.18, mcapB 101.11; eps 15.70, fair value 244.96, '
- 'lo52 5.01, ath 294.30 were already post-split. SNDK price-line record corrected to the post-split basis (line stays '
- '$175). --allow SNDK (corporate action, not a market move). || PREVIOUS ENTRY: Nov 28, 2026 17:58 Bangkok - ROIC '
- 'REPLACES ROE IN QUALITY SCORE (Salee 28 Nov): check 27c = ROIC >=20% = 2, >=10% = 1, else 0; ROE only where ROIC '
- 'missing (SPCX, LHX, CIEN); 17 of 63 names change, CRDO now #1; no orders, budgets, lines or gates changed. || '
- 'PREVIOUS ENTRY: Nov 28, 2026 09:26 Bangkok - FCF MARGIN ADDED (Salee 28 Nov): Overview matrix row 25b (FCF / '
- 'revenue); Quality check 27d graded (>=15% = 2, >0 = 1, else 0); 17 of 63 names -1 point, none gain; no orders, '
- 'budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 02:4x UTC (00:30 UTC price-refresh job) - FRI 27 '
- 'NOV HALF-DAY CLOSES (1:00 PM ET): 61 of 63 booked; AMAT unresolved (no dated 27 Nov close found - price stays at the '
- '25 Nov close), SNDK untouched (8-for-1 split price-basis rebase still with the interactive session). '
- 'stockanalysis.com stale site-wide again (frozen at Nov 25), so closes came from per-ticker DATED post-close sources, '
- "chain-validated against the 25 Nov board: StockTitan overview closes ('closed at $X on November 27, 2026': AMD, "
- 'ASML, MU, ANET, APH, DDOG, HOOD, PANW, FTNT, NET, BWXT, GEV, ETN, VRT, PWR, BE, VST, AAPL, SE, CAT, CIEN, MPWR, '
- 'FSLR, CGNX, AVAV, RKLB, COHR, META, AVGO), financialcontent official-close / last-trade pages (NVDA 1:15 PM '
- 'official, GE 4:00 PM official via wedbush, V 429.56 official via wral, GLW 105.08 official via chroniclejournal, '
- 'ALAB 206.84, CRDO 115.57), Schwab wallst 12:58-1:00pm ET prints (MSFT, GOOGL, TSM, ANET, LHX, RKLB, NFLX, '
- 'ISRG-via-wral, BE, LITE, CRWD, SNPS, TSEM, ARM, MRVL, KLAC-via-chroniclejournal, LRCX-via-chroniclejournal), '
- "TheStreet 'At close Nov 27 1:00 PM ET' (NVDA, ARM, TSEM), Fox Business 1:00 PM prints (KTOS 30.39, CDNS 303.91, STRL "
- "272.25, QQQ), fool.com 'Last close 2026-11-27' (STX 509.66, FN 307.59), AAII post-close (TER 222.96), Nov-27 "
- 'market-wrap cross-checks (currentlogic dispersion brief, BigGo, finexus: '
+ASOF = ('Dec 10, 2026 13:19 Bangkok - OVERVIEW: IPO date, IPO price, split-adjusted IPO price and multiple added to the '
+ 'matrix for all 63 stocks (41 with a price; 22 have none - spin-offs, long-listed companies or price not found). '
+ "PORTFOLIO: new 'Scorecard by year' (payoff ratio, biggest single loss, S&P 500 and Nasdaq-100 same money) for 2025, "
+ '2026 and 2027. No price, holding or cash changed. || PREVIOUS ENTRY: Dec 10, 2026 13:09 Bangkok - NVDA buy-back test '
+ 'APPROVED by Salee ("Yes do it"); twice-daily trigger check set up. No price, holding or cash changed. || PREVIOUS '
+ 'ENTRY: Dec 10, 2026 12:59 Bangkok - NVDA: six sell-half triggers APPROVED by Salee (replace trigger 1 of 21 Nov); '
+ 'buy-back test and two-step buy plan recorded on the late-Feb row, to be confirmed. No price, holding or cash '
+ 'changed. || PREVIOUS ENTRY: Dec 10, 2026 12:32 Bangkok - NVDA DECISION (Salee, 10 Dec): HOLD all 452 after the 10-Q; '
+ 'no sale tonight; trigger 1 set aside. Sharper sell-half triggers proposed, not yet approved. No price, holding or '
+ 'cash changed. || PREVIOUS ENTRY: Dec 10, 2026 ~00:5x UTC (00:30 UTC price-refresh job) - WED 9 DEC CLOSES: all 63 of '
+ '63 booked + SPY 724.75 / QQQ 653.69 + 10Y 4.94. stockanalysis.com stale for the 10th run (quote frozen Dec 4); '
+ "closes from pro.thestreet.com 'At close Dec 9, 4:00 PM ET' uppercase pages (52 tickers, every one chain-tied to the "
+ "8 Dec board to the cent; ORCL stamped 4:04 PM as usual), StockTitan 'closed at $X on December 9, 2026' "
+ 'overview/company pages (GOOGL 282.54, ANET 195.00, DDOG 184.83, ARM 161.14, MRVL 153.88, FSLR 146.32, BE 193.59, '
+ "ALAB 192.18 tie, AVAV 140.05 tie, STRL 298.91 tie), marketscreener 'Market Closed 2026-12-09' (CRWD 246.37, prev "
+ '257.23 ties; NET 349.60 via in. mirror, prev 376.00 ties), schwab 4:00pm 12/09 (CIEN 264.25, prev 263.74 ties, fool '
+ 'prev-close field 264.25 agrees), fool.com Dec-9 panels as second source (ARM/MRVL/FSLR/BE/KTOS/MU/SNPS/FN/HOOD field '
+ 'ties to the cent). Fed hiked +0.25 to 4.00-4.25% (unanimous); session ended flat-to-up: S&P 500 7,258.07 +0.01%, '
+ 'Nasdaq +0.16% (vistapglobal Dec-9 21:41 UTC wrap; investrade Dec-9 review ties). 9 moves over the 6% gate, each '
+ "confirmed on an independent second source (--allow): MU +11.11 (fool field 739.08 tie + vistapglobal 'closed at "
+ "$739.08, up 11.13%'), SNPS +8.94 (fool field 457.33 tie + StockTitan live article close +8.94%), FN +8.04 (fool "
+ 'field 336.56 tie), KTOS +7.52 (fool field 32.76 tie), HOOD +7.16 (fool field 74.35 tie), ALAB +6.06 (StockTitan '
+ 'dated 192.18 tie), AVAV +33.84 (Q2 FY27 beat Dec-8 AMC; StockTitan dated 140.05 tie + StockTitan live article '
+ '+33.84%), STRL +6.01 (StockTitan dated 298.91 tie), NET -7.02 (fool panel 349.60 + in.marketscreener Market Closed '
+ "tie). V new 52w high 439.72 (hi52 437.47 -> 439.72). SPY 724.75 +0.05% (unusualwhales Dec-9 5:32 PM EST 'SPY closes "
+ "at $724.75'; StockTitan live 3:59pm +0.04% placement; spyHigh unchanged 779.09, drawdown -7.0%, above the -15% "
+ 'crash-reserve trigger), QQQ 653.69 +0.61% (unusualwhales close + StockTitan live regular-session close +0.61% tie; '
+ 'Nasdaq-100 +0.60% investinglive corroborates). risk_series: spy[2026-12-09]=724.75; ust10[2026-12-09]=4.94 '
+ '(vistapglobal close 4.937 -0.067 + investrade macro table 4.936 -0.071, agree within 0.001; investinglive wrap '
+ 'printed 4.9613 -4.67bp - disagreement carried, that one source sits above 4.95 so the GATE WATCH line stays in the '
+ 'status doc). Disagreements carried: fool headlines ARM 161.17 / MRVL 153.92 / FSLR 146.30 / BE 193.55 / KTOS 32.75 / '
+ 'MU 738.97 / FN 336.80 / HOOD 74.38 vs the two-tie closes booked (field + dated source); Fox Dec-8 CIEN print 263.73 '
+ "vs board's 263.74 (-0.01, not actioned). AVGO reported Q4 Dec 9 AMC (beat; AH +3.99% NOT booked - regular close "
+ '316.37 +1.39% booked); CIEN reports Dec 10 pre-open; SNPS/AVAV Dec-8 prints already on the board. || PREVIOUS ENTRY: '
+ 'Dec 10, 2026 06:07 Bangkok - NVDA 10-Q FILED 9 Dec within the extension: no restatement, figures unchanged; Nvidia '
+ 'confirms the SEC, Justice, Commerce and several states are investigating (trigger 1 of the 21 Nov rule met in '
+ 'substance - Salee to decide: sell half or hold). Fed +0.25 to 4.00-4.25%. Broadcom Q4 beat (AI revenue $22.3bn vs '
+ '$21.7bn guided). Schedule rows updated; no price, holding or cash changed. || PREVIOUS ENTRY: Dec 09, 2026 ~00:5x '
+ 'UTC (00:30 UTC price-refresh job) - TUE 8 DEC CLOSES: all 63 of 63 booked + SPY 724.36 / QQQ 649.73 + 10Y 5.01. '
+ "stockanalysis.com stale for the 9th run (quote+history frozen Dec 4); closes from pro.thestreet.com 'At close Dec 8, "
+ "4:00 PM ET' uppercase pages (all 63 + SPY/QQQ; every one chain-tied to the 7 Dec board to the cent; GLW/ORCL/NET "
+ 'stamped 4:03 PM as usual). 3 moves over the 6% gate, each confirmed on an independent second source (--allow): APP '
+ '+11.40 (fool.com Dec-8 session panel +11.40%, prev-close field 433.38 ties to the cent, day range 386.50-436.30), '
+ "FTNT +9.60 (StockTitan fresh overview '$184.56 close' ties to the cent, 12/08 item listed), DDOG +8.15 (fool.com "
+ 'Dec-8 panel +8.14%, FAQ/prev-close field 188.88 ties to the cent, last close 174.64 dated 2026-12-07 chains the '
+ 'board; fool header printed 188.86 - 188.88 booked from two ties). SPY 724.36 +0.45% (prev 721.14 ties; spyHigh '
+ 'unchanged 779.09, drawdown -7.0%, above the -15% crash-reserve trigger), QQQ 649.73 +0.86% (prev 644.16 ties); '
+ 'vistapglobal Dec-8 21:44 UTC wrap SPX +0.48% / Nasdaq +0.84% corroborates. risk_series: spy[2026-12-08]=724.36; '
+ 'ust10[2026-12-08]=5.01 (Longbridge NY close 20:47 UTC 5.0096% +1.61bp; vistapglobal close table 5.00% - agree within '
+ '0.01). GATE WATCH: 10-year near or above 5.00%. Fed decision due Wed Dec 9. SNPS reported Dec 8 AMC (regular close '
+ 'booked, AH not booked); AVGO reports Dec 9, CIEN Dec 10. || PREVIOUS ENTRY: Dec 08, 2026 ~03:4x UTC (03:30 UTC '
+ 'second-slot price-refresh job) - CATCH-UP, MON 7 DEC: the 00:30 slot had already booked 61/63 + SPY/QQQ/10Y, so this '
+ 'run touched ONLY the two unresolved tickers. CRWD 267.31 -> 245.47 (-8.17%, over the 6% gate, --allow CRWD: '
+ "StockTitan overview 'closed at $245.47 on December 7, 2026' + GuruFocus post-close 22:09 UTC 'fell 8.2% to $245.47', "
+ 'schwab 3:37pm 244.72 placement tie, prev close 267.31 chain-ties the board). NET 384.01 -> 362.30 (-5.65%: '
+ "StockTitan overview 'closed at $362.30 on December 7, 2026' + GuruFocus post-close 22:19 UTC 'fell 5.7% to $362.30', "
+ 'marketbeat mid-day 362.1130 placement, prev close 384.01 chain-ties the board). stockanalysis.com still frozen at '
+ 'Dec 4 (8th stale run). All 63 tickers now at the 7 Dec close. Price-linked ratios rescaled (pe/ps/fpe/peg, M3 pfcf); '
+ 'HISTORY, BENCH, risk_series untouched (already current; CRWD/NET watch-only). GATE WATCH: 10-year near or above '
+ '5.00% (7 Dec booked 5.00 by the earlier run). || PREVIOUS ENTRY: Dec 08, 2026 10:14 Bangkok - PREPARED FOR CALENDAR '
+ "2027 (Salee's request): Portfolio tab, Performance by year now shows the 2027 row (1 Jan - 31 Dec) ahead of time "
+ 'with the same measures; S&P 500 / Nasdaq-100 month-ends for Oct and Nov 2026 frozen so 2026 can close on 31 Dec; '
+ 'scorecard index comparison now counts Oct-Nov money at the prices of those months. No price, holding or cash '
+ 'changed. || PREVIOUS ENTRY: Dec 08, 2026 ~07:4x UTC (price-refresh job, 00:30 UTC slot ran late) - MON 7 DEC CLOSES: '
+ '61 of 63 booked + SPY 721.14 / QQQ 644.16 + 10Y 5.00 (longbridge NY close 5.0016% dn 0.8bp, corroborated by Trading '
+ "Economics Dec-8 'eased to 4.98, -0.02pp from previous session'). CRWD and NET UNRESOLVED (left at 4 Dec; no dated "
+ 'Dec-7 close found - thestreet wrap had CRWD -8.2%, tokenpost 4:04pm had NET -5.70%, but no bookable official close). '
+ "stockanalysis.com stale for the 7th run (quote+history frozen Dec 4/5); closes from pro.thestreet.com 'At close Dec "
+ "7, 4:00 PM ET' uppercase pages (55 tickers, every one chain-tied to the 4 Dec board to the cent except GOOGL -0.22 "
+ "and ARM +0.09, see report), StockTitan 'closed at $X on December 7, 2026' overview pages (MRVL 146.71, ANET 191.20, "
+ "DDOG 174.64, FSLR 147.14), futunn 'Close Dec 7 16:00 ET' (PANW 455.14, prev 466.61 vs board 466.66 -0.05). 11 moves "
+ 'over 6% (MU -6.73, SNDK -11.35, STX -6.17, ALAB -7.36, CRDO -7.10, DDOG -6.38, GEV -6.85, VRT -8.76, BE -9.39, STRL '
+ '-6.34, TSEM -7.19) each confirmed on an independent second source (fxbrokertrust Dec-8 wrap exact %s; marketbeat '
+ 'ALAB 186.61 prev 201.43; weissratings Dec-7-stamped day-ranges containing each close; ycharts GEV intraday -7.39). '
+ '|| PREVIOUS ENTRY: Dec 07, 2026 06:45 Bangkok - WEEKLY PRICE LINES + FX: one method for all 63 stocks; 10-year 5.01% '
+ '(2026-12-04) -> bond-beating P/E 18.15x; USD/THB 33.973 -> 33.985 (2026-12-04). Standing rows reset: APP $315 -> '
+ '$315, NVDA $165 -> $165, PLTR $34 -> $34. Closes at or below their line: NVDA, TSM, AMAT, MU, SNDK, STX, CRDO, FN, '
+ "FSLR, ORCL, VST, NFLX, SE, STRL. 10Y: YCharts 10-year indicator '5.01% for Dec 04 2026' (updated Dec 4 18:04 EST), "
+ "agreeing with the 5 Dec run's Longbridge/Wallstreetcn NY close 5.0097% and Vista Partners 'closed at 5.02%'; "
+ "USD/THB: Trading Economics Thailand currency 'rose to 33.9850 on December 4, 2026' (price box 33.9900 Dec/04; 5 Dec "
+ 'run read 33.9730 from the same page) || PREVIOUS ENTRY: Dec 05, 2026 17:47 Bangkok - NVDA DECISION (Salee 5 Dec): '
+ 'HOLD all 452 until the 10-Q due by 9 Dec; trigger 2 set aside; no sale on 7 Dec. Triggers 1 and 3 stay in force. 7 '
+ 'Dec row rewritten; 9 Dec deadline row added; Approvals updated. No positions, budgets or lines changed. || PREVIOUS '
+ 'ENTRY: Dec 5, 2026 ~01:4x UTC (00:30 UTC price-refresh job) - FRI 4 DEC CLOSES: all 63 of 63 booked + SPY 728.08 / '
+ 'QQQ 654.41 + 10Y 5.02. stockanalysis.com stale site-wide for the 6th run (quote frozen Nov 27), Google Finance, Fox '
+ 'and schwab caches mostly stale, so closes came from per-ticker DATED post-close sources, chain-validated against the '
+ "3 Dec board: pro.thestreet.com 'At close Dec 4, 4:00 PM ET' uppercase-URL pages (NVDA, MSFT, AMZN, META, AVGO, AMD, "
+ 'CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:04pm, LITE, COHR, ALAB, CRDO, FN, '
+ 'CGNX, SPCX, RKLB, PLTR, LHX 4:00pm, KTOS, AVAV, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, '
+ "VST, AAPL, NFLX, APP, SE 'se' page, CAT, GE, STRL, TSEM, QQQ), StockTitan 'closed at $X on December 4, 2026' "
+ 'overview pages (DDOG 186.54, ANET 196.05, BE 215.51, MPWR/AMAT/COHR/RKLB/FTNT/GEV/VRT/STX/ALAB ties to the cent), '
+ "marketscreener 'Market Closed 04/12/2026' (MRVL 151.91 prev-tie, GOOGL 285.39 prev-tie, NET 384.01 +2.77%, CRWD "
+ "267.31 -1.59% w/ quotes table tie + ycharts 16:00 267.39), fool.com quote pages 'Last close' dated (PANW 466.66 "
+ '+1.03%, ARM 161.30 -10.20%, TER 235.60, TSEM 133.15, STRL 301.53, FN 323.13, CIEN 278.01 dated last close '
+ "2026-12-04), Fox Business 'Closed Market' (FSLR 149.66 -2.32%), marketalleys closing report 21:00 UTC data (SPY "
+ '728.08 -1.50%; chain-ties QQQ/NVDA/AMZN/MSFT/GOOGL/META/AAPL to the cent) + 247wallst SPY box 728.08. NVDA -7.81 '
+ '(10-Q delayed, NT 10-Q material weaknesses - GuruFocus post-close 138.81 tie); 20 movers over the 6% gate, each '
+ 'confirmed by a second independent source (--allow): ARM -10.20, FN -10.47, CRDO -9.95 (ycharts 101.96 -10.21 noted), '
+ 'COHR -9.53, ORCL -9.44 (StockTitan bell -9.50), TSEM -8.25, MPWR -8.12, AMD -8.01, AVGO -7.82, NVDA -7.81, TER '
+ '-7.58, ALAB -7.39, STRL -7.24, RKLB -6.98, LRCX -6.85, VRT -6.81, GEV -6.68, STX -6.63, AMAT -6.53, FTNT +8.31. '
+ 'Disagreements carried: LHX close 270.15 (thestreet + schwab 4:00pm 12/04 both; BOTH show prev close 268.57 vs '
+ "board's Dec-3 269.82 - the board's Dec-3 LHX print looks 1.25 high, left for the interactive session); PANW fool "
+ 'dated Dec-3 last close 461.91 vs board 462.04 (close 466.66 booked); BE Fox 3:59pm 215.58 vs StockTitan dated close '
+ '215.51 (215.51 booked); ARM fool 161.30 headline vs fool FAQ 161.39 / StockTitan bell -10.15 implying 161.40 (161.30 '
+ 'booked, self-consistent with -18.33 day change off the 179.63 prev tie); CRDO thestreet 102.25 vs ycharts 16:00 '
+ '101.96 (102.25 booked); CIEN fool dated last close 278.01 vs its own headline 277.94 (278.01 booked). SPY 728.08 '
+ '-1.50% (spyHigh unchanged 779.09, drawdown -6.5%, above the -15% crash-reserve trigger), QQQ 654.41 -2.64%. '
+ 'risk_series: spy[2026-12-04]=728.08 added; ust10[2026-12-04] was already 5.01 from the weekly session - left '
+ "unchanged; this job's own reading (Globicus dated daily wrap 'close 5.02, -5bp' published 21:30 UTC + "
+ 'MortgageNewsDaily current 5.015 post-4:20pm page) agrees within 0.02 - GATE WATCH: 10-year at or above 5.00%, '
+ 'valuation gate stays ON. || PREVIOUS ENTRY: Dec 05, 2026 06:05 Bangkok - ⚠️ NVDA TRIGGER 2 FIRED: 10-Q not filed by '
+ '4 Dec; NT 10-Q (Form 12b-25) filed ~4:45 pm ET with material weaknesses in internal control, no restatement, 10-Q '
+ 'intended within the extension (by 9 Dec). 4 Dec row marked done with the result; new DECIDE row Mon 7 Dec (sell 226 '
+ "of 452 - only on Salee's word). No positions, budgets or lines changed. || PREVIOUS ENTRY: Dec 05, 2026 06:10 "
+ 'Bangkok - WEEKLY PRICE LINES + FX: one method for all 63 stocks; 10-year 5.01% (2026-12-04) -> bond-beating P/E '
+ '18.15x; USD/THB 33.921 -> 33.973 (2026-12-04). Standing rows reset: APP $315 -> $315, NVDA $165 -> $165, PLTR $34 -> '
+ '$34. Closes at or below their line: NVDA, TSM, AMAT, MU, SNDK, STX, CRDO, FSLR, ORCL, VST, SE, STRL. 10Y: '
+ "Longbridge/Wallstreetcn 'New York close Friday (Dec 4) 5.0097%' + Vista Partners closing scoreboard 'closed at "
+ "5.02%' (agree within 0.02; YCharts not yet updated past Dec 3); USD/THB: Trading Economics Thailand currency 'rose "
+ "to 33.9730 on December 4, 2026' (TE usdthb:cur page showed 33.8160 for Dec 4 - conflict noted) || PREVIOUS ENTRY: "
+ 'Dec 04, 2026 18:39 Bangkok - MRVL Q3 FY2027 result recorded on its Schedule row (revenue $3,155m +52%, data centre '
+ '+75%, Q4 guide $3.90bn; Lumentum close now targeted by end-2027); row marked done. No orders, budgets, lines or '
+ 'gates changed. || PREVIOUS ENTRY: Dec 4, 2026 ~00:54 UTC (00:30 UTC price-refresh job) - THU 3 DEC CLOSES: all 63 of '
+ "63 booked + SPY 739.18 / QQQ 672.16 (both Schwab 'as of close 12/03/2026', prev ties 738.86 / 666.26). "
+ 'stockanalysis.com stale site-wide for the 5th run (quote frozen Nov 27, history ends Dec 1), Google Finance caches '
+ 'weeks old, financialcontent mostly Dec 2, so closes came from per-ticker DATED post-close sources, chain-validated '
+ "against the 2 Dec board: pro.thestreet.com 'At close Dec 3, 4:00 PM ET' uppercase-URL pages (NVDA, MSFT, GOOGL, "
+ 'AMZN, AVGO, AMD, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, '
+ 'ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL 4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, '
+ "VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE 'se' page, CAT, GE, STRL, TSEM), StockTitan 'closed at $X on December 3, "
+ "2026' (NVDA 150.57 tie, MRVL 161.45, AMD tie, SNDK 101.12 tie, FTNT 164.58 tie, BE 227.18, ARM 179.63 via /company "
+ "page), schwab.wallst 4:00pm 12/03 (ANET 201.15), marketscreener 'Market Closed 2026-12-03' (CRWD 271.62, fool quote "
+ "page ties to the cent), fool.com quote pages 'Last close 2026-12-03' (PANW 462.04, NET 373.65, CIEN 293.40, META via "
+ 'wrap bar), fool.com Dec-3 wrap 4:45pm (S&P 500 +0.07% 7,406, Nasdaq +0.34% 24,773, META 627.51 booked - quote bar '
+ 'ties NVDA/AAPL/AMZN/MSFT/SPCX to the cent), GuruFocus Dec-3 notes (NET 373.65 tie, PANW ~14%), ycharts 16:00 '
+ 'placement checks (MPWR 1458.57 vs booked 1458.09, QQQ 672.29 vs booked 672.16, META/NET noted). 7 movers over the 6% '
+ 'gate, each confirmed by a second independent source (--allow): PANW +14.21 (NSA post-quantum encryption warning - '
+ 'fool 462.04, GuruFocus 460.74 intraday, marketbeat +14.2%, new ATH), CRWD +13.53 (Q3 beat, marketscreener close + '
+ 'fool tie 271.62), NET +13.23 (fool + GuruFocus tie 373.65, 52w high), SNDK +12.27 (TheStreet + StockTitan tie), FTNT '
+ '+11.32 (TheStreet + StockTitan tie), AMD +7.14 (TheStreet + StockTitan tie), MPWR +6.31 (TheStreet + ycharts '
+ 'placement). Cybersecurity surge on the NSA post-quantum shift call; mega-caps soft (META -2.90, MSFT -1.98, AMZN '
+ '-1.41, AAPL -1.17). SPY 739.18 +0.04% (spyHigh unchanged 779.09, drawdown -5.1%, above the -15% crash-reserve '
+ 'trigger), QQQ 672.16 +0.89%. risk_series: spy[2026-12-03]=739.18; ust10[2026-12-03]=5.07 (Longbridge/Reuters NY '
+ "close 5.0744 +1.21bp; fool wrap 'near 5.07%'; TradingEconomics 5.06 noted) - GATE WATCH: 10-year at or above 5.00%, "
+ 'valuation gate stays ON; 2 Dec 5.08 PROVISIONAL left unchanged (sources conflict: Longbridge implies 5.06, '
+ "TradingEconomics 'around 5.07' - for the interactive session). Disagreements carried: META fool-header/ycharts "
+ '627.57 vs Fox 4:00pm + fool wrap bar + fool FAQ 627.51 (627.51 booked); PANW GuruFocus 460.74 vs fool close 462.04 '
+ "(462.04 booked; prior-day print 404.58 at fool/schwab/StockTitan/Fox vs board 404.54 - board's Dec-2 PANW was 0.04 "
+ 'low); NET ycharts 372.35 and 247wallst 4:11pm 373.72 vs fool + GuruFocus 373.65 (373.65 booked); CIEN Fox implied '
+ '293.15 vs fool dated last close 293.40 (293.40 booked); BE Fox 3:59pm 227.32 vs StockTitan dated close 227.18 '
+ '(227.18 booked); SNDK 247wallst 4:11pm 100.57 and FTNT 164.72 and CRWD 271.85 vs two-source ties (booked 101.12 / '
+ '164.58 / 271.62). FSLR 153.22 single source (Fox 4:00 PM EDT stamp, chain ties, +0.92%). || PREVIOUS ENTRY: Dec 03, '
+ '2026 18:17 Bangkok - 10-YEAR BACKFILLED, VALUATION GATE ON: the overnight job had skipped the 10-year on 1 and 2 Dec '
+ '(no clean dated close), leaving the series at 4.94% (27 Nov). Booked: 30 Nov 4.93 (Stockinsky month-end close; FRED '
+ 'as quoted by The Company Chronicle), 1 Dec 5.06 (Stockinsky close; several dated reports; CBOE TNX 5.05), 2 Dec 5.08 '
+ 'PROVISIONAL (single source, TNX reading after the close). The 10-year closed at or above 5.00% on 1 Dec, so the 11 '
+ 'Nov valuation gate is ON: no new money above 35x forward earnings without a price line. Tripwire (above 5.25%) not '
+ 'hit. No orders, budgets or lines changed; lines reset Monday on the latest close. || PREVIOUS ENTRY: Dec 3, 2026 '
+ '~01:0x UTC (00:30 UTC price-refresh job) - TUE 2 DEC CLOSES: all 63 of 63 booked + SPY 738.86 / QQQ 666.26. '
+ 'stockanalysis.com stale site-wide for the 4th run (frozen at Nov 27), so closes came from per-ticker DATED '
+ "post-close sources, chain-validated against the 1 Dec board: pro.thestreet.com 'At close Dec 2, 4:00 PM ET' "
+ 'uppercase-URL pages (MSFT, AMZN, META, ARM, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, TER, MU, SNDK, STX, APH, '
+ 'GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL 4:03pm, V, HOOD, '
+ 'FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE, CAT, GE, STRL, TSEM, SPY), StockTitan overview '
+ "'closed at $X on December 2, 2026' (NVDA 151.72, GOOGL 291.63, AVGO 340.36, AMD 457.75, MRVL 153.92, FSLR 151.82, BE "
+ "225.79), marketscreener 'Market Closed 2026-12-02' (CRWD 239.25 +2.70 prev ties, CIEN 291.34 -1.61 prev 296.11 ties, "
+ "QQQ 666.26 -0.56 with 5-day table tying the board 25 Nov-1 Dec, ALAB -8.30 tie), financialcontent 'Official Closing "
+ "Price 4:10 PM EST Dec 2' (NET 329.98 -0.76, prev 332.50 ties), fool.com quote panels anchored to the Dec-1 last "
+ 'close (ANET 198.88 +1.62, PANW 404.54 +1.75), ycharts 16:00 placement check (LRCX 199.08 vs booked 199.11). 1 mover '
+ 'over the 6% gate, confirmed by a second independent source (--allow): ALAB -8.30 (TheStreet at-close + '
+ 'marketscreener Market Closed tie). Mild giveback session after the Dec-1 rally: SPY 738.86 -0.03% (prev 739.05 ties; '
+ 'spyHigh unchanged 779.09, drawdown -5.2%, above the -15% crash-reserve trigger), QQQ 666.26 -0.56% (prev 670.01 '
+ 'ties). V new 52w high 433.11 (hi52 429.56 -> 433.11). risk_series: spy[2026-12-02]=738.86; ust10 SKIPPED for '
+ '2026-12-02 - no clean dated close (ycharts latest Nov 30 4.93; mortgagenewsdaily live header 5.0551 undated; Dec 1 '
+ 'also missing, gap carried). Disagreements carried: BE Fox Business 3:59pm 225.63 vs StockTitan dated close 225.79 '
+ '(225.79 booked); LRCX TheStreet change label -7.70 vs board-implied -8.03 (close 199.11 booked, ycharts 199.08 '
+ 'confirms placement); CRWD intraday captures 224.76 9:50am / 236.84 3:24pm / indmoney 239.21 3:59pm superseded by '
+ 'marketscreener close 239.25. CRWD reported Q3 FY27 Dec 2 AMC (AH ~-1%, not booked); MRVL AH move after Dec-1 print '
+ 'not booked. || PREVIOUS ENTRY: Dec 02, 2026 09:48 Bangkok - POEMS RECONCILIATION (positions screen 2 Dec 10:47 SGT, '
+ 'Tue 1 Dec closes): 36 stock lines + SGOV tie to the cent on quantity, cost (817,916.59) and market value '
+ '(812,485.76; stocks 757,868.16, -5,243.13 vs cost). All 36 holding prices already matched; GOOGL set to the POEMS '
+ 'figure 299.975 (was 299.98). SGOV mark 100.40 (was 100.71) - an ex-dividend-sized drop; dividend cash not booked '
+ 'until seen. No trades. Cash unchanged 1,267.41 (not on this screen). || PREVIOUS ENTRY: Dec 2, 2026 ~01:4x UTC '
+ '(00:30 UTC price-refresh job) - TUE 1 DEC CLOSES: all 63 of 63 booked + SPY 739.05 / QQQ 670.01. stockanalysis.com '
+ 'stale site-wide for the 3rd run (frozen at Nov 27), Google Finance caches weeks old, Fox Business stale at Nov 30, '
+ 'so closes came from per-ticker DATED post-close sources, chain-validated against the 30 Nov board: pro.thestreet.com '
+ "'At close Dec 1, 4:00 PM ET' (NVDA, MSFT, AMZN, META, AVGO, AMD, ARM, CDNS, SNPS, MPWR, TSM, ASML, LRCX, AMAT, KLAC, "
+ 'TER, MU, SNDK, STX, APH, GLW 4:03pm, LITE, COHR, ALAB, CRDO, FN, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, ISRG, ORCL '
+ '4:03pm, V, HOOD, FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, AAPL, NFLX, APP, SE, STRL, TSEM, SPY, QQQ), StockTitan '
+ "overview 'closed at $X on December 1, 2026' (GOOGL 299.98, MRVL 153.67, COHR, ANET 195.71, DDOG 184.87, FSLR 155.66, "
+ 'PANW 397.57, RKLB, CAT 590.01, BE 227.22, ETN, VRT, PWR ties), fool.com quote-page price stats as second source / '
+ 'primary where TheStreet lowercase caches were stale (MRVL, ANET, PLTR, FN, GLW, STRL, TSEM, DDOG ties to the cent; '
+ 'CRWD 232.97, NET 332.50, GE 337.01, CIEN 296.11 as primary with full Dec-1 session detail), ycharts 16:00 stamps as '
+ "placement checks (MPWR 1425.96 vs booked 1425.77, CIEN 296.04 vs booked 296.11), marketscreener 'Market Closed "
+ "2026-12-01' (AMD +8.40 tie), fool.com 4:41pm wrap (HOOD +6.52 tie, BE +18.09 tie, SPCX -0.30 tie; S&P 500 7,404 "
+ '+0.81%, Nasdaq 24,800 +1.31%). 18 movers over the 6% gate, each confirmed by a second independent source (--allow): '
+ 'AMD +8.40 (MI500/Zen6 momentum), MRVL +6.03 (reports Dec 1 AMC; AH -3.8% not booked), MPWR +8.35, GLW +8.81, COHR '
+ '+9.57, ANET +7.46, FN +11.02, RKLB +7.22, PLTR +7.22, HOOD +6.52, DDOG +8.20, ETN +6.32, VRT +7.94, PWR +9.42, BE '
+ '+18.09, STRL +10.83, TSEM +11.03, CIEN +7.13 (reports Dec 11). Broad AI-infrastructure rally to open December: SPY '
+ '739.05 +0.84% (prev 732.92 ties; spyHigh unchanged 779.09, drawdown -5.1%, above the -15% crash-reserve trigger), '
+ 'QQQ 670.01 +1.80% (prev 658.15 ties). risk_series: spy[2026-12-01]=739.05; ust10 SKIPPED for 2026-12-01 - no clean '
+ 'dated close (YCharts still at Nov 30 4.93; MND table ends Nov 30 at 4.980 and its live header 5.052 is undated; MND '
+ 'vs YCharts Nov-30 prints conflict 4.98 vs 4.93, so no backfill either; Dec-1 session traded above 5%). Disagreements '
+ 'carried: BE 247wallst 4:10pm card 228.22 vs StockTitan close 227.22 + fool wrap +18.09% (227.22 booked); FN '
+ '247wallst 363.93 vs TheStreet/fool 361.99 (361.99 booked); COHR 247wallst 265.96 vs TheStreet+StockTitan 265.86 '
+ '(265.86 booked); CIEN ycharts 296.04 vs fool 296.11 (296.11 booked). CRWD 232.97 -0.96% single-source (fool Dec-1 '
+ 'session panel; StockTitan/Google/ycharts/fox all stale) - reports Dec 2 AMC. NET 332.50 +0.23% same basis. || '
+ 'PREVIOUS ENTRY: Dec 1, 2026 ~02:3x UTC (00:30 UTC price-refresh job) - MON 30 NOV CLOSES: all 63 of 63 booked + SPY '
+ '732.92 / QQQ 658.15. stockanalysis.com stale site-wide again (frozen at Nov 27), Google Finance caches weeks old, so '
+ 'closes came from per-ticker DATED post-close sources, chain-validated against the 27 Nov board: pro.thestreet.com '
+ "'At close Nov 30, 4:00 PM ET' (AVGO, AMD, TSM, ASML, LRCX, AMAT, KLAC, TER, CDNS, SNPS, MPWR, MU, SNDK, STX, APH, "
+ 'GLW, LITE, COHR, ALAB, CRDO, FN, CGNX, SPCX, RKLB, PLTR, LHX, KTOS, AVAV, DDOG, ISRG, ORCL, V, HOOD, PANW, CRWD, '
+ "FTNT, BWXT, GEV, ETN, VRT, PWR, CEG, VST, NFLX, APP, SE, GE, STRL, TSEM), StockTitan overview 'closed at $X on "
+ "November 30, 2026' (NVDA, ARM, ANET 182.13, CRWD 235.24, CAT 572.28, CIEN 276.41, BE 192.42, FSLR 147.97, NET "
+ '331.75, SPY 732.92), fool.com post-close wrap quote bar 4:38 PM ET (NVDA 152.55, AAPL 354.00, AMZN 258.74, META '
+ '633.47, MSFT 487.20), Fox Business 4:00 PM prints (GOOGL 295.16, QQQ 658.15), fool.com quote-page price stats as '
+ 'second source (MU 690.46, TER 236.60, CRWD, BE, NET ties to the cent). 14 movers over the 6% gate, each confirmed by '
+ 'a second independent source (--allow): GOOGL +7.35 (Gemini/TPU momentum), MU +6.73, TER +6.12, STX +10.58, LITE '
+ '+7.02, COHR +8.42, ALAB +6.00, FN +6.01, RKLB +6.66, PANW +10.14, CRWD +8.54, NET +11.78, BE +18.03 (after-hours +8% '
+ 'more on top), CIEN +7.73. Month-end rebound session: S&P 500 7,344.73 +0.65%, Nasdaq +1.45% (worst November since '
+ '2008 for both per fool.com); SPY 732.92 +0.63% (prev 728.32 ties; spyHigh unchanged 779.09, drawdown -5.9%, above '
+ 'the -15% crash-reserve trigger), QQQ 658.15 +1.10% (prev 650.99 ties). risk_series: spy[2026-11-30]=732.92; ust10 '
+ "SKIPPED for 2026-11-30 - no clean dated close (YCharts/MND still at Nov 27 4.94; TradingEconomics says only 'around "
+ "4.95%' Monday; MND undated header 4.978 conflicts). Disagreements carried: PANW 247wallst 4:10pm card printed 404.33 "
+ 'vs TheStreet/fool close 403.96 (403.96 booked); STX 247wallst 563.58 vs TheStreet 563.59 (563.59 booked); NET '
+ 'intraday captures 324.82/329.63 superseded by matching closes 331.75 (StockTitan + fool). Note: CRWD prior close '
+ "printed 217.20 at two sources vs board's 216.73 (board's 27 Nov value was a 12:58pm half-day print; today's 235.24 "
+ "supersedes). MRVL 144.93 +3.12% (fool stats + GuruFocus tie) - the vistapglobal wrap's 'MRVL ~+7%' was intraday, not "
+ 'the close. MRVL reports earnings Dec 1 US time. || PREVIOUS ENTRY: Nov 30, 2026 06:32 Bangkok - WEEKLY PRICE LINES + '
+ 'FX: one method for all 63 stocks; 10-year 4.94% (2026-11-27) -> bond-beating P/E 18.38x; USD/THB 33.94 -> 33.921 '
+ '(2026-11-27). Standing rows reset: APP $330 -> $315, NVDA $195 -> $165, PLTR $35 -> $34. Closes at or below their '
+ 'line: NVDA, AVGO, TSM, AMAT, MU, SNDK, STX, CRDO, FN, FSLR, ORCL, VST, SE, STRL. 10Y: YCharts 10-year indicator '
+ '(4.94% Nov 27) + Trading Economics US10Y (4.94% Nov 27); USD/THB: Trading Economics (33.9210 on Nov 27, 2026) || '
+ 'PREVIOUS ENTRY: Nov 28, 2026 23:09 Bangkok - POEMS RECONCILIATION (positions screen 29 Nov 00:06 SGT, Fri 27 Nov '
+ 'closes): 36 stock lines + SGOV tie to the cent on quantity, cost (817,916.59) and market value (773,192.79; stocks '
+ '718,406.55). AMAT booked 322.04 (was stuck at the 25 Nov close 311.18). SGOV mark 100.71. SNDK (watch-only) REBASED '
+ 'for the 8-for-1 split (split-adjusted trading from 20 Nov 2026): price 633.96 pre-split basis -> 79.245 -> 27 Nov '
+ 'close 85.36 (2 sources, price job); hi52 294.30 (2,354.39/8), jan2 and 2026 start 30.54 (244.35/8), pe 5.44, fpe '
+ '3.18, mcapB 101.11; eps 15.70, fair value 244.96, lo52 5.01, ath 294.30 were already post-split. SNDK price-line '
+ 'record corrected to the post-split basis (line stays $175). --allow SNDK (corporate action, not a market move). || '
+ 'PREVIOUS ENTRY: Nov 28, 2026 17:58 Bangkok - ROIC REPLACES ROE IN QUALITY SCORE (Salee 28 Nov): check 27c = ROIC '
+ '>=20% = 2, >=10% = 1, else 0; ROE only where ROIC missing (SPCX, LHX, CIEN); 17 of 63 names change, CRDO now #1; no '
+ 'orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 09:26 Bangkok - FCF MARGIN ADDED (Salee 28 '
+ 'Nov): Overview matrix row 25b (FCF / revenue); Quality check 27d graded (>=15% = 2, >0 = 1, else 0); 17 of 63 names '
+ '-1 point, none gain; no orders, budgets, lines or gates changed. || PREVIOUS ENTRY: Nov 28, 2026 02:4x UTC (00:30 '
+ 'UTC price-refresh job) - FRI 27 NOV HALF-DAY CLOSES (1:00 PM ET): 61 of 63 booked; AMAT unresolved (no dated 27 Nov '
+ 'close found - price stays at the 25 Nov close), SNDK untouched (8-for-1 split price-basis rebase still with the '
+ 'interactive session). stockanalysis.com stale site-wide again (frozen at Nov 25), so closes came from per-ticker '
+ "DATED post-close sources, chain-validated against the 25 Nov board: StockTitan overview closes ('closed at $X on "
+ "November 27, 2026': AMD, ASML, MU, ANET, APH, DDOG, HOOD, PANW, FTNT, NET, BWXT, GEV, ETN, VRT, PWR, BE, VST, AAPL, "
+ 'SE, CAT, CIEN, MPWR, FSLR, CGNX, AVAV, RKLB, COHR, META, AVGO), financialcontent official-close / last-trade pages '
+ '(NVDA 1:15 PM official, GE 4:00 PM official via wedbush, V 429.56 official via wral, GLW 105.08 official via '
+ 'chroniclejournal, ALAB 206.84, CRDO 115.57), Schwab wallst 12:58-1:00pm ET prints (MSFT, GOOGL, TSM, ANET, LHX, '
+ 'RKLB, NFLX, ISRG-via-wral, BE, LITE, CRWD, SNPS, TSEM, ARM, MRVL, KLAC-via-chroniclejournal, '
+ "LRCX-via-chroniclejournal), TheStreet 'At close Nov 27 1:00 PM ET' (NVDA, ARM, TSEM), Fox Business 1:00 PM prints "
+ "(KTOS 30.39, CDNS 303.91, STRL 272.25, QQQ), fool.com 'Last close 2026-11-27' (STX 509.66, FN 307.59), AAII "
+ 'post-close (TER 222.96), Nov-27 market-wrap cross-checks (currentlogic dispersion brief, BigGo, finexus: '
  'NVDA/AMZN/META/MU/AVGO/AMD/PLTR/APP/CEG/VST/AAPL/SPCX ties). 13 movers over the 6% gate, each confirmed by a second '
  'independent source (--allow): ARM +6.22, MRVL +7.34, MU +7.60, STX +7.90, ANET +6.55, LITE +7.98, COHR +14.07 '
  '(optical rebound, GuruFocus +14.1 confirms), ALAB +8.67, CRDO +8.21, FN +6.18, RKLB +8.21, BE +6.63, TSEM +6.69. '
@@ -311,7 +314,8 @@ STOCKS = [{'an': 59,
   'roe': 34.73,
   'roi': 28.34,
   't': 'GOOGL',
-  'yr': {'2026': {'c': 282.54, 'cd': '2026-12-09', 'o': 316.9}}},
+  'yr': {'2026': {'c': 282.54, 'cd': '2026-12-09', 'o': 316.9}},
+  'ipo': {'k': 'ipo', 'd': '2004-08-19', 'p': 85.0, 'f': 40, 'v': 1}},
  {'an': 58,
   'ath': 555.45,
   'budget': 58000,
@@ -345,7 +349,8 @@ STOCKS = [{'an': 59,
   'roe': 30.31,
   'roi': 21.72,
   't': 'MSFT',
-  'yr': {'2026': {'c': 457.89, 'cd': '2026-12-09', 'o': 482.24}}},
+  'yr': {'2026': {'c': 457.89, 'cd': '2026-12-09', 'o': 482.24}},
+  'ipo': {'k': 'ipo', 'd': '1986-03-13', 'p': 21.0, 'f': 288, 'v': 1}},
  {'an': 62,
   'ath': 284.02,
   'budget': 48000,
@@ -379,7 +384,8 @@ STOCKS = [{'an': 59,
   'roe': 21.97,
   'roi': 13.49,
   't': 'AMZN',
-  'yr': {'2026': {'c': 257.55, 'cd': '2026-12-09', 'o': 231.34}}},
+  'yr': {'2026': {'c': 257.55, 'cd': '2026-12-09', 'o': 231.34}},
+  'ipo': {'k': 'ipo', 'd': '1997-05-15', 'p': 18.0, 'f': 240, 'v': 1}},
  {'an': 62,
   'ath': 796.25,
   'budget': 52000,
@@ -412,7 +418,8 @@ STOCKS = [{'an': 59,
   'roe': 27.63,
   'roi': 19.75,
   't': 'META',
-  'yr': {'2026': {'c': 651.17, 'cd': '2026-12-09', 'o': 649.25}}},
+  'yr': {'2026': {'c': 651.17, 'cd': '2026-12-09', 'o': 649.25}},
+  'ipo': {'k': 'ipo', 'd': '2012-05-18', 'p': 38.0, 'f': 1, 'v': 1, 'n': 'as Facebook'}},
  {'an': 63,
   'ath': 236.54,
   'budget': 95000,
@@ -446,7 +453,8 @@ STOCKS = [{'an': 59,
   'roe': 84.85,
   'roi': 104.67,
   't': 'NVDA',
-  'yr': {'2026': {'c': 132.82, 'cd': '2026-12-09', 'o': 189.6}}},
+  'yr': {'2026': {'c': 132.82, 'cd': '2026-12-09', 'o': 189.6}},
+  'ipo': {'k': 'ipo', 'd': '1999-01-22', 'p': 12.0, 'f': 480, 'v': 1}},
  {'an': 22,
   'ath': 495.0,
   'budget': 50000,
@@ -480,7 +488,8 @@ STOCKS = [{'an': 59,
   'roe': 40.42,
   'roi': 33.76,
   't': 'AVGO',
-  'yr': {'2026': {'c': 316.37, 'cd': '2026-12-09', 'o': 352.78}}},
+  'yr': {'2026': {'c': 316.37, 'cd': '2026-12-09', 'o': 352.78}},
+  'ipo': {'k': 'ipo', 'd': '2009-08-06', 'p': 15.0, 'f': 10, 'v': 1, 'n': 'as Avago Technologies'}},
  {'an': 54,
   'ath': 584.73,
   'budget': 24000,
@@ -514,7 +523,8 @@ STOCKS = [{'an': 59,
   'roe': 12.09,
   'roi': 7.83,
   't': 'AMD',
-  'yr': {'2026': {'c': 437.85, 'cd': '2026-12-09', 'o': 218.9}}},
+  'yr': {'2026': {'c': 437.85, 'cd': '2026-12-09', 'o': 218.9}},
+  'ipo': {'k': 'ipo', 'd': '1972-09-27', 'p': 15.5, 'f': 27, 'v': 1}},
  {'an': 43,
   'ath': 452.7,
   'budget': None,
@@ -548,7 +558,8 @@ STOCKS = [{'an': 59,
   'roe': 10.3,
   'roi': 14.16,
   't': 'ARM',
-  'yr': {'2026': {'c': 161.14, 'cd': '2026-12-09', 'o': 112.83}}},
+  'yr': {'2026': {'c': 161.14, 'cd': '2026-12-09', 'o': 112.83}},
+  'ipo': {'k': 'ipo', 'd': '2023-09-14', 'p': 51.0, 'f': 1, 'v': 1}},
  {'an': 42,
   'ath': 329.88,
   'budget': 21000,
@@ -582,7 +593,8 @@ STOCKS = [{'an': 59,
   'roe': 7.51,
   'roi': 7.56,
   't': 'MRVL',
-  'yr': {'2026': {'c': 153.88, 'cd': '2026-12-09', 'o': 86.74}}},
+  'yr': {'2026': {'c': 153.88, 'cd': '2026-12-09', 'o': 86.74}},
+  'ipo': {'k': 'ipo', 'd': '2000-06-27', 'p': 15.0, 'f': 4, 'v': 1}},
  {'an': 25,
   'ath': 416.69,
   'bk': 1,
@@ -617,7 +629,8 @@ STOCKS = [{'an': 59,
   'roe': 22.87,
   'roi': 17.3,
   't': 'CDNS',
-  'yr': {'2026': {'c': 311.87, 'cd': '2026-12-09', 'o': 315.7}}},
+  'yr': {'2026': {'c': 311.87, 'cd': '2026-12-09', 'o': 315.7}},
+  'ipo': {'k': 'ipo', 'd': '1987-06-10', 'p': None, 'f': None, 'v': 1, 'n': 'listed as ECAD; IPO price not found'}},
  {'an': 24,
   'ath': 651.73,
   'budget': 13000,
@@ -651,7 +664,8 @@ STOCKS = [{'an': 59,
   'roe': 2.58,
   'roi': 2.15,
   't': 'SNPS',
-  'yr': {'2026': {'c': 457.33, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 457.33, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'ipo', 'd': '1992-02-26', 'p': 18.0, 'f': 2, 'v': 1}},
  {'an': 16,
   'ath': 1714.09,
   'budget': None,
@@ -685,7 +699,8 @@ STOCKS = [{'an': 59,
   'roe': 23.88,
   'roi': 31.84,
   't': 'MPWR',
-  'yr': {'2026': {'c': 1357.8, 'cd': '2026-12-09', 'o': 927.61}}},
+  'yr': {'2026': {'c': 1357.8, 'cd': '2026-12-09', 'o': 927.61}},
+  'ipo': {'k': 'ipo', 'd': '2004-11-19', 'p': 8.5, 'f': 1, 'v': 1}},
  {'an': 21,
   'ath': 479.0,
   'budget': 74000,
@@ -718,7 +733,13 @@ STOCKS = [{'an': 59,
   'roe': 41.85,
   'roi': 60.3,
   't': 'TSM',
-  'yr': {'2026': {'c': 341.43, 'cd': '2026-12-09', 'o': 311.98}}},
+  'yr': {'2026': {'c': 341.43, 'cd': '2026-12-09', 'o': 311.98}},
+  'ipo': {'k': 'ipo',
+          'd': '1994-09-05',
+          'p': None,
+          'f': None,
+          'v': 1,
+          'n': 'Taiwan listing; New York shares since 1997; price not found'}},
  {'an': 41,
   'ath': 1999.96,
   'budget': 41000,
@@ -752,7 +773,8 @@ STOCKS = [{'an': 59,
   'roe': 53.94,
   'roi': 65.98,
   't': 'ASML',
-  'yr': {'2026': {'c': 1309.24, 'cd': '2026-12-09', 'o': 1133.76}}},
+  'yr': {'2026': {'c': 1309.24, 'cd': '2026-12-09', 'o': 1133.76}},
+  'ipo': {'k': 'ipo', 'd': '1995-03-15', 'p': None, 'f': None, 'v': 1, 'n': 'IPO price not found'}},
  {'an': 34,
   'ath': 438.5,
   'budget': 16000,
@@ -785,7 +807,8 @@ STOCKS = [{'an': 59,
   'roe': 60.75,
   'roi': 78.6,
   't': 'LRCX',
-  'yr': {'2026': {'c': 191.72, 'cd': '2026-12-09', 'o': 177.85}}},
+  'yr': {'2026': {'c': 191.72, 'cd': '2026-12-09', 'o': 177.85}},
+  'ipo': {'k': 'ipo', 'd': '1984', 'p': None, 'f': None, 'v': 1, 'n': 'IPO price not found'}},
  {'an': 40,
   'ath': 739.67,
   'budget': 22000,
@@ -819,7 +842,8 @@ STOCKS = [{'an': 59,
   'roe': 43.37,
   'roi': 42.19,
   't': 'AMAT',
-  'yr': {'2026': {'c': 325.98, 'cd': '2026-12-09', 'o': 267.08}}},
+  'yr': {'2026': {'c': 325.98, 'cd': '2026-12-09', 'o': 267.08}},
+  'ipo': {'k': 'ipo', 'd': '1972-10-05', 'p': 10.0, 'f': 288, 'v': 1}},
  {'an': 29,
   'ath': 307.37,
   'budget': 14000,
@@ -853,7 +877,8 @@ STOCKS = [{'an': 59,
   'roe': 80.6,
   'roi': 70.73,
   't': 'KLAC',
-  'yr': {'2026': {'c': 143.6, 'cd': '2026-12-09', 'o': 125.97}}},
+  'yr': {'2026': {'c': 143.6, 'cd': '2026-12-09', 'o': 125.97}},
+  'ipo': {'k': 'ipo', 'd': '1980', 'p': None, 'f': None, 'v': 0, 'n': 'IPO price not found'}},
  {'an': 17,
   'ath': 487.91,
   'bk': 1,
@@ -888,7 +913,8 @@ STOCKS = [{'an': 59,
   'roe': 36.46,
   'roi': 38.24,
   't': 'TER',
-  'yr': {'2026': {'c': 228.66, 'cd': '2026-12-09', 'o': 199.29}}},
+  'yr': {'2026': {'c': 228.66, 'cd': '2026-12-09', 'o': 199.29}},
+  'ipo': {'k': 'old', 'd': None, 'p': None, 'f': None, 'v': 0, 'n': 'listed for decades; no IPO price on record'}},
  {'an': 49,
   'ath': 1255.0,
   'budget': 51000,
@@ -921,7 +947,8 @@ STOCKS = [{'an': 59,
   'roe': 88.26,
   'roi': 93.42,
   't': 'MU',
-  'yr': {'2026': {'c': 739.08, 'cd': '2026-12-09', 'o': 295.13}}},
+  'yr': {'2026': {'c': 739.08, 'cd': '2026-12-09', 'o': 295.13}},
+  'ipo': {'k': 'ipo', 'd': '1984-06-01', 'p': 13.0, 'f': 10, 'v': 1, 'n': 'one source only'}},
  {'an': 25,
   'ath': 294.3,
   'budget': None,
@@ -955,7 +982,8 @@ STOCKS = [{'an': 59,
   'roe': 107.1,
   'roi': 102.23,
   't': 'SNDK',
-  'yr': {'2026': {'c': 93.42, 'cd': '2026-12-09', 'o': 30.54}}},
+  'yr': {'2026': {'c': 93.42, 'cd': '2026-12-09', 'o': 30.54}},
+  'ipo': {'k': 'spin', 'd': '2025-02-24', 'p': None, 'f': None, 'v': 0, 'n': 'spun off from Western Digital'}},
  {'an': 26,
   'ath': 1145.0,
   'budget': None,
@@ -989,7 +1017,8 @@ STOCKS = [{'an': 59,
   'roe': 371.53,
   'roi': 89.43,
   't': 'STX',
-  'yr': {'2026': {'c': 537.92, 'cd': '2026-12-09', 'o': 286.835}}},
+  'yr': {'2026': {'c': 537.92, 'cd': '2026-12-09', 'o': 286.835}},
+  'ipo': {'k': 'ipo', 'd': '2002-12-11', 'p': 12.0, 'f': 1, 'v': 1, 'n': 'second listing'}},
  {'an': 30,
   'ath': 210.5,
   'budget': 25000,
@@ -1023,7 +1052,8 @@ STOCKS = [{'an': 59,
   'roe': 28.89,
   'roi': 237.43,
   't': 'ANET',
-  'yr': {'2026': {'c': 195.0, 'cd': '2026-12-09', 'o': 134.05}}},
+  'yr': {'2026': {'c': 195.0, 'cd': '2026-12-09', 'o': 134.05}},
+  'ipo': {'k': 'ipo', 'd': '2014-06-06', 'p': 43.0, 'f': 16, 'v': 1}},
  {'an': 19,
   'ath': 89.26,
   'budget': 15000,
@@ -1057,7 +1087,8 @@ STOCKS = [{'an': 59,
   'roe': 34.64,
   'roi': 20.19,
   't': 'APH',
-  'yr': {'2026': {'c': 77.32, 'cd': '2026-12-09', 'o': 68.56}}},
+  'yr': {'2026': {'c': 77.32, 'cd': '2026-12-09', 'o': 68.56}},
+  'ipo': {'k': 'ipo', 'd': '1991-11-08', 'p': None, 'f': None, 'v': 1, 'n': 'IPO price not found'}},
  {'an': 19,
   'ath': 271.78,
   'budget': None,
@@ -1091,7 +1122,8 @@ STOCKS = [{'an': 59,
   'roe': 16.81,
   'roi': 11.27,
   't': 'GLW',
-  'yr': {'2026': {'c': 108.51, 'cd': '2026-12-09', 'o': 88.91}}},
+  'yr': {'2026': {'c': 108.51, 'cd': '2026-12-09', 'o': 88.91}},
+  'ipo': {'k': 'old', 'd': None, 'p': None, 'f': None, 'v': 0, 'n': 'listed for decades; no IPO price on record'}},
  {'an': 26,
   'ath': 1085.68,
   'budget': 14000,
@@ -1125,7 +1157,8 @@ STOCKS = [{'an': 59,
   'roe': -143.9,
   'roi': 8.3,
   't': 'LITE',
-  'yr': {'2026': {'c': 582.62, 'cd': '2026-12-09', 'o': 379.38}}},
+  'yr': {'2026': {'c': 582.62, 'cd': '2026-12-09', 'o': 379.38}},
+  'ipo': {'k': 'spin', 'd': '2015-08', 'p': None, 'f': None, 'v': 0, 'n': 'spun off from JDS Uniphase'}},
  {'an': 27,
   'ath': 440.0,
   'budget': None,
@@ -1159,7 +1192,8 @@ STOCKS = [{'an': 59,
   'roe': 8.5,
   'roi': 6.05,
   't': 'COHR',
-  'yr': {'2026': {'c': 240.76, 'cd': '2026-12-09', 'o': 194.33}}},
+  'yr': {'2026': {'c': 240.76, 'cd': '2026-12-09', 'o': 194.33}},
+  'ipo': {'k': 'ipo', 'd': '1987-10-02', 'p': None, 'f': None, 'v': 1, 'n': 'listed as II-VI; IPO price not found'}},
  {'an': 25,
   'ath': 499.48,
   'budget': 11000,
@@ -1193,7 +1227,8 @@ STOCKS = [{'an': 59,
   'roe': 23.07,
   'roi': 79.74,
   't': 'ALAB',
-  'yr': {'2026': {'c': 192.18, 'cd': '2026-12-09', 'o': 171.69}}},
+  'yr': {'2026': {'c': 192.18, 'cd': '2026-12-09', 'o': 171.69}},
+  'ipo': {'k': 'ipo', 'd': '2024-03-20', 'p': 36.0, 'f': 1, 'v': 1}},
  {'an': 20,
   'ath': 308.67,
   'budget': 18000,
@@ -1227,7 +1262,8 @@ STOCKS = [{'an': 59,
   'roe': 20.56,
   'roi': 25.6,
   't': 'CRDO',
-  'yr': {'2026': {'c': 94.24, 'cd': '2026-12-09', 'o': 148.4}}},
+  'yr': {'2026': {'c': 94.24, 'cd': '2026-12-09', 'o': 148.4}},
+  'ipo': {'k': 'ipo', 'd': '2022-01-27', 'p': 10.0, 'f': 1, 'v': 1}},
  {'an': 9,
   'ath': 748.89,
   'budget': None,
@@ -1261,7 +1297,8 @@ STOCKS = [{'an': 59,
   'roe': 19.1,
   'roi': 30.23,
   't': 'FN',
-  'yr': {'2026': {'c': 336.56, 'cd': '2026-12-09', 'o': 464.74}}},
+  'yr': {'2026': {'c': 336.56, 'cd': '2026-12-09', 'o': 464.74}},
+  'ipo': {'k': 'ipo', 'd': '2010-06-25', 'p': 10.0, 'f': 1, 'v': 1}},
  {'an': 36,
   'ath': 320.95,
   'bk': 1,
@@ -1296,7 +1333,8 @@ STOCKS = [{'an': 59,
   'roe': 19.51,
   'roi': 20.58,
   't': 'FSLR',
-  'yr': {'2026': {'c': 146.32, 'cd': '2026-12-09', 'o': 265.86}}},
+  'yr': {'2026': {'c': 146.32, 'cd': '2026-12-09', 'o': 265.86}},
+  'ipo': {'k': 'ipo', 'd': '2006-11-17', 'p': 20.0, 'f': 1, 'v': 1}},
  {'an': 20,
   'ath': 72.88,
   'budget': 12000,
@@ -1330,7 +1368,8 @@ STOCKS = [{'an': 59,
   'roe': 14.06,
   'roi': 12.65,
   't': 'CGNX',
-  'yr': {'2026': {'c': 48.79, 'cd': '2026-12-09', 'o': 36.43}}},
+  'yr': {'2026': {'c': 48.79, 'cd': '2026-12-09', 'o': 36.43}},
+  'ipo': {'k': 'ipo', 'd': '1989-07-20', 'p': None, 'f': None, 'v': 1, 'n': 'IPO price not found'}},
  {'an': 39,
   'ath': 225.64,
   'budget': None,
@@ -1363,7 +1402,8 @@ STOCKS = [{'an': 59,
   'roe': None,
   'roi': None,
   't': 'SPCX',
-  'yr': {'2026': {'c': 137.98, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 137.98, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'ipo', 'd': '2026-06-12', 'p': 135.0, 'f': 1, 'v': 1}},
  {'an': 22,
   'ath': 151.0,
   'budget': None,
@@ -1397,7 +1437,13 @@ STOCKS = [{'an': 59,
   'roe': -3.91,
   'roi': -5.51,
   't': 'RKLB',
-  'yr': {'2026': {'c': 58.06, 'cd': '2026-12-09', 'o': 70.63}}},
+  'yr': {'2026': {'c': 58.06, 'cd': '2026-12-09', 'o': 70.63}},
+  'ipo': {'k': 'spac',
+          'd': '2021-08-25',
+          'p': 10.0,
+          'f': 1,
+          'v': 0,
+          'n': 'listed by merging with a shell company (SPAC) priced at $10'}},
  {'an': 36,
   'ath': 207.52,
   'budget': 16000,
@@ -1431,7 +1477,13 @@ STOCKS = [{'an': 59,
   'roe': 32.67,
   'roi': 306.8,
   't': 'PLTR',
-  'yr': {'2026': {'c': 188.41, 'cd': '2026-12-09', 'o': 181.3}}},
+  'yr': {'2026': {'c': 188.41, 'cd': '2026-12-09', 'o': 181.3}},
+  'ipo': {'k': 'direct',
+          'd': '2020-09-30',
+          'p': 7.25,
+          'f': 1,
+          'v': 1,
+          'n': 'direct listing; $7.25 was the reference price'}},
  {'an': 23,
   'ath': None,
   'budget': None,
@@ -1465,7 +1517,8 @@ STOCKS = [{'an': 59,
   'roe': 10.41,
   'roi': None,
   't': 'LHX',
-  'yr': {'2026': {'c': 263.5, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 263.5, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'old', 'd': None, 'p': None, 'f': None, 'v': 0, 'n': 'listed for decades; no IPO price on record'}},
  {'an': 25,
   'ath': 134.0,
   'budget': None,
@@ -1499,7 +1552,13 @@ STOCKS = [{'an': 59,
   'roe': 0.64,
   'roi': 0.82,
   't': 'KTOS',
-  'yr': {'2026': {'c': 32.76, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 32.76, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'ipo',
+          'd': '1999-11-05',
+          'p': 15.0,
+          'f': 0.1,
+          'v': 1,
+          'n': 'as Wireless Facilities; 1-for-10 reverse split in 2009'}},
  {'an': 23,
   'ath': 417.86,
   'budget': 11000,
@@ -1533,7 +1592,8 @@ STOCKS = [{'an': 59,
   'roe': -3.91,
   'roi': 0.52,
   't': 'AVAV',
-  'yr': {'2026': {'c': 140.05, 'cd': '2026-12-09', 'o': 248.45}}},
+  'yr': {'2026': {'c': 140.05, 'cd': '2026-12-09', 'o': 248.45}},
+  'ipo': {'k': 'ipo', 'd': '2007-01-23', 'p': 17.0, 'f': 1, 'v': 1}},
  {'an': 49,
   'ath': 292.72,
   'budget': None,
@@ -1567,7 +1627,8 @@ STOCKS = [{'an': 59,
   'roe': 5.56,
   'roi': 2.71,
   't': 'DDOG',
-  'yr': {'2026': {'c': 184.83, 'cd': '2026-12-09', 'o': 133.77}}},
+  'yr': {'2026': {'c': 184.83, 'cd': '2026-12-09', 'o': 133.77}},
+  'ipo': {'k': 'ipo', 'd': '2019-09-19', 'p': 27.0, 'f': 1, 'v': 1}},
  {'an': 34,
   'ath': 603.88,
   'budget': 32000,
@@ -1600,7 +1661,8 @@ STOCKS = [{'an': 59,
   'roe': 17.93,
   'roi': 24.09,
   't': 'ISRG',
-  'yr': {'2026': {'c': 412.63, 'cd': '2026-12-09', 'o': 566.78}}},
+  'yr': {'2026': {'c': 412.63, 'cd': '2026-12-09', 'o': 566.78}},
+  'ipo': {'k': 'ipo', 'd': '2000-06-13', 'p': 9.0, 'f': 4.5, 'v': 1}},
  {'an': 42,
   'ath': 345.72,
   'budget': None,
@@ -1633,7 +1695,8 @@ STOCKS = [{'an': 59,
   'roe': 41.19,
   'roi': 11.71,
   't': 'ORCL',
-  'yr': {'2026': {'c': 99.35, 'cd': '2026-12-09', 'o': 193.84}}},
+  'yr': {'2026': {'c': 99.35, 'cd': '2026-12-09', 'o': 193.84}},
+  'ipo': {'k': 'ipo', 'd': '1986-03-12', 'p': 15.0, 'f': 324, 'v': 0}},
  {'an': 40,
   'ath': 414.34,
   'budget': 9000,
@@ -1667,7 +1730,8 @@ STOCKS = [{'an': 59,
   'roe': 61.26,
   'roi': 34.22,
   't': 'V',
-  'yr': {'2026': {'c': 439.72, 'cd': '2026-12-09', 'o': 349.77}}},
+  'yr': {'2026': {'c': 439.72, 'cd': '2026-12-09', 'o': 349.77}},
+  'ipo': {'k': 'ipo', 'd': '2008-03-19', 'p': 44.0, 'f': 4, 'v': 1}},
  {'an': 32,
   'ath': 153.86,
   'budget': None,
@@ -1701,7 +1765,8 @@ STOCKS = [{'an': 59,
   'roe': 22.75,
   'roi': 9.24,
   't': 'HOOD',
-  'yr': {'2026': {'c': 74.35, 'cd': '2026-12-09', 'o': 115.27}}},
+  'yr': {'2026': {'c': 74.35, 'cd': '2026-12-09', 'o': 115.27}},
+  'ipo': {'k': 'ipo', 'd': '2021-07-29', 'p': 38.0, 'f': 1, 'v': 1}},
  {'an': 55,
   'ath': 396.0,
   'budget': 11000,
@@ -1735,7 +1800,8 @@ STOCKS = [{'an': 59,
   'roe': 1.59,
   'roi': 2.15,
   't': 'PANW',
-  'yr': {'2026': {'c': 455.87, 'cd': '2026-12-09', 'o': 184.81}}},
+  'yr': {'2026': {'c': 455.87, 'cd': '2026-12-09', 'o': 184.81}},
+  'ipo': {'k': 'ipo', 'd': '2012-07-20', 'p': 42.0, 'f': 6, 'v': 1}},
  {'an': 48,
   'ath': 245.7,
   'bk': 1,
@@ -1770,7 +1836,8 @@ STOCKS = [{'an': 59,
   'roe': 1.63,
   'roi': -31.88,
   't': 'CRWD',
-  'yr': {'2026': {'c': 246.37, 'cd': '2026-12-09', 'o': 118.5}}},
+  'yr': {'2026': {'c': 246.37, 'cd': '2026-12-09', 'o': 118.5}},
+  'ipo': {'k': 'ipo', 'd': '2019-06-12', 'p': 34.0, 'f': 4, 'v': 1}},
  {'an': 43,
   'ath': 181.91,
   'budget': None,
@@ -1804,7 +1871,8 @@ STOCKS = [{'an': 59,
   'roe': 101.58,
   'roi': 57.89,
   't': 'FTNT',
-  'yr': {'2026': {'c': 175.81, 'cd': '2026-12-09', 'o': 79.22}}},
+  'yr': {'2026': {'c': 175.81, 'cd': '2026-12-09', 'o': 79.22}},
+  'ipo': {'k': 'ipo', 'd': '2009-11-18', 'p': 12.5, 'f': 10, 'v': 1}},
  {'an': 34,
   'ath': 327.23,
   'budget': None,
@@ -1838,7 +1906,8 @@ STOCKS = [{'an': 59,
   'roe': -16.3,
   'roi': -2.51,
   't': 'NET',
-  'yr': {'2026': {'c': 349.6, 'cd': '2026-12-09', 'o': 182.78}}},
+  'yr': {'2026': {'c': 349.6, 'cd': '2026-12-09', 'o': 182.78}},
+  'ipo': {'k': 'ipo', 'd': '2019-09-13', 'p': 15.0, 'f': 1, 'v': 1}},
  {'an': 17,
   'ath': 241.82,
   'budget': None,
@@ -1872,7 +1941,8 @@ STOCKS = [{'an': 59,
   'roe': 26.51,
   'roi': 10.78,
   't': 'BWXT',
-  'yr': {'2026': {'c': 135.13, 'cd': '2026-12-09', 'o': 174.53}}},
+  'yr': {'2026': {'c': 135.13, 'cd': '2026-12-09', 'o': 174.53}},
+  'ipo': {'k': 'spin', 'd': '2010', 'p': None, 'f': None, 'v': 0, 'n': 'spun off from McDermott as Babcock & Wilcox'}},
  {'an': 38,
   'ath': 1195.94,
   'budget': 13000,
@@ -1906,7 +1976,8 @@ STOCKS = [{'an': 59,
   'roe': 44.1,
   'roi': 18.2,
   't': 'GEV',
-  'yr': {'2026': {'c': 741.49, 'cd': '2026-12-09', 'o': 661.19}}},
+  'yr': {'2026': {'c': 741.49, 'cd': '2026-12-09', 'o': 661.19}},
+  'ipo': {'k': 'spin', 'd': '2024-04-02', 'p': None, 'f': None, 'v': 0, 'n': 'spun off from General Electric'}},
  {'an': 28,
   'ath': 459.96,
   'budget': 11000,
@@ -1940,7 +2011,8 @@ STOCKS = [{'an': 59,
   'roe': 18.58,
   'roi': 12.39,
   't': 'ETN',
-  'yr': {'2026': {'c': 336.56, 'cd': '2026-12-09', 'o': 323.21}}},
+  'yr': {'2026': {'c': 336.56, 'cd': '2026-12-09', 'o': 323.21}},
+  'ipo': {'k': 'old', 'd': None, 'p': None, 'f': None, 'v': 0, 'n': 'listed for decades; no IPO price on record'}},
  {'an': 32,
   'ath': 379.94,
   'budget': 21000,
@@ -1974,7 +2046,13 @@ STOCKS = [{'an': 59,
   'roe': 38.13,
   'roi': 37.58,
   't': 'VRT',
-  'yr': {'2026': {'c': 185.03, 'cd': '2026-12-09', 'o': 169.47}}},
+  'yr': {'2026': {'c': 185.03, 'cd': '2026-12-09', 'o': 169.47}},
+  'ipo': {'k': 'spac',
+          'd': '2020-02',
+          'p': 10.0,
+          'f': 1,
+          'v': 0,
+          'n': 'listed by merging with a shell company (SPAC) priced at $10'}},
  {'an': 32,
   'ath': 788.75,
   'budget': None,
@@ -2008,7 +2086,8 @@ STOCKS = [{'an': 59,
   'roe': 18.86,
   'roi': 10.02,
   't': 'PWR',
-  'yr': {'2026': {'c': 640.31, 'cd': '2026-12-09', 'o': 439.53}}},
+  'yr': {'2026': {'c': 640.31, 'cd': '2026-12-09', 'o': 439.53}},
+  'ipo': {'k': 'ipo', 'd': '1998-02-12', 'p': 9.0, 'f': 1.5, 'v': 1}},
  {'an': 29,
   'ath': 351.28,
   'budget': None,
@@ -2041,7 +2120,8 @@ STOCKS = [{'an': 59,
   'roe': 39.61,
   'roi': 27.24,
   't': 'BE',
-  'yr': {'2026': {'c': 193.59, 'cd': '2026-12-09', 'o': 98.69}}},
+  'yr': {'2026': {'c': 193.59, 'cd': '2026-12-09', 'o': 98.69}},
+  'ipo': {'k': 'ipo', 'd': '2018-07-25', 'p': 15.0, 'f': 1, 'v': 1}},
  {'an': 25,
   'ath': 412.7,
   'budget': 17000,
@@ -2075,7 +2155,8 @@ STOCKS = [{'an': 59,
   'roe': 13.36,
   'roi': 7.43,
   't': 'CEG',
-  'yr': {'2026': {'c': 242.32, 'cd': '2026-12-09', 'o': 358.0}}},
+  'yr': {'2026': {'c': 242.32, 'cd': '2026-12-09', 'o': 358.0}},
+  'ipo': {'k': 'spin', 'd': '2022-02-02', 'p': None, 'f': None, 'v': 0, 'n': 'spun off from Exelon'}},
  {'an': 24,
   'ath': 219.82,
   'budget': 18310.33,
@@ -2109,7 +2190,13 @@ STOCKS = [{'an': 59,
   'roe': 42.96,
   'roi': 11.82,
   't': 'VST',
-  'yr': {'2026': {'c': 137.04, 'cd': '2026-12-09', 'o': 163.89}}},
+  'yr': {'2026': {'c': 137.04, 'cd': '2026-12-09', 'o': 163.89}},
+  'ipo': {'k': 'other',
+          'd': '2016-10',
+          'p': None,
+          'f': None,
+          'v': 0,
+          'n': "began trading after its parent's bankruptcy; no IPO price"}},
  {'an': 44,
   'ath': 348.22,
   'budget': 24000,
@@ -2143,7 +2230,8 @@ STOCKS = [{'an': 59,
   'roe': 119.91,
   'roi': 104.33,
   't': 'AAPL',
-  'yr': {'2026': {'c': 352.27, 'cd': '2026-12-09', 'o': 270.51}}},
+  'yr': {'2026': {'c': 352.27, 'cd': '2026-12-09', 'o': 270.51}},
+  'ipo': {'k': 'ipo', 'd': '1980-12-12', 'p': 22.0, 'f': 224, 'v': 1}},
  {'an': 51,
   'ath': 126.71,
   'budget': None,
@@ -2176,7 +2264,8 @@ STOCKS = [{'an': 59,
   'roe': 53.46,
   'roi': 35.16,
   't': 'NFLX',
-  'yr': {'2026': {'c': 59.94, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 59.94, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'ipo', 'd': '2002-05-23', 'p': 15.0, 'f': 140, 'v': 1}},
  {'an': 32,
   'ath': 745.61,
   'budget': 18000,
@@ -2210,7 +2299,8 @@ STOCKS = [{'an': 59,
   'roe': 151.98,
   'roi': 132.73,
   't': 'APP',
-  'yr': {'2026': {'c': 437.0, 'cd': '2026-12-09', 'o': 618.32}}},
+  'yr': {'2026': {'c': 437.0, 'cd': '2026-12-09', 'o': 618.32}},
+  'ipo': {'k': 'ipo', 'd': '2021-04-15', 'p': 80.0, 'f': 1, 'v': 1}},
  {'an': 29,
   'ath': 199.3,
   'budget': 13000,
@@ -2244,7 +2334,8 @@ STOCKS = [{'an': 59,
   'roe': 13.46,
   'roi': 21.65,
   't': 'SE',
-  'yr': {'2026': {'c': 72.98, 'cd': '2026-12-09', 'o': 133.52}}},
+  'yr': {'2026': {'c': 72.98, 'cd': '2026-12-09', 'o': 133.52}},
+  'ipo': {'k': 'ipo', 'd': '2017-10-20', 'p': 15.0, 'f': 1, 'v': 1}},
  {'an': 29,
   'ath': 1073.46,
   'budget': None,
@@ -2278,7 +2369,13 @@ STOCKS = [{'an': 59,
   'roe': 55.5,
   'roi': 18.3,
   't': 'CAT',
-  'yr': {'2026': {'c': 574.87, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 574.87, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'old',
+          'd': '1929',
+          'p': None,
+          'f': None,
+          'v': 0,
+          'n': 'listed in New York since 1929; no IPO price on record'}},
  {'an': 23,
   'ath': 388.84,
   'budget': None,
@@ -2311,7 +2408,8 @@ STOCKS = [{'an': 59,
   'roe': 50.16,
   'roi': 31.83,
   't': 'GE',
-  'yr': {'2026': {'c': 346.12, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 346.12, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'old', 'd': '1892', 'p': None, 'f': None, 'v': 0, 'n': 'listed since 1892; no IPO price on record'}},
  {'an': 9,
   'ath': 1005.68,
   'budget': None,
@@ -2345,7 +2443,8 @@ STOCKS = [{'an': 59,
   'roe': 36.76,
   'roi': 41.69,
   't': 'STRL',
-  'yr': {'2026': {'c': 298.91, 'cd': '2026-12-09', 'o': 306.22}}},
+  'yr': {'2026': {'c': 298.91, 'cd': '2026-12-09', 'o': 306.22}},
+  'ipo': {'k': 'old', 'd': None, 'p': None, 'f': None, 'v': 0, 'n': 'listed for decades; no IPO price on record'}},
  {'an': 10,
   'ath': None,
   'budget': None,
@@ -2379,7 +2478,8 @@ STOCKS = [{'an': 59,
   'roe': 11.1,
   'roi': 14.84,
   't': 'TSEM',
-  'yr': {'2026': {'c': 129.74, 'cd': '2026-12-09', 'o': None}}},
+  'yr': {'2026': {'c': 129.74, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'ipo', 'd': '1994-10-25', 'p': None, 'f': None, 'v': 1, 'n': 'IPO price not found'}},
  {'an': 20,
   'ath': None,
   'budget': None,
@@ -2412,7 +2512,8 @@ STOCKS = [{'an': 59,
   'roe': None,
   'roi': None,
   't': 'CIEN',
-  'yr': {'2026': {'c': 264.25, 'cd': '2026-12-09', 'o': None}}}]
+  'yr': {'2026': {'c': 264.25, 'cd': '2026-12-09', 'o': None}},
+  'ipo': {'k': 'ipo', 'd': '1997-02-07', 'p': 23.0, 'f': 0.285714, 'v': 1, 'n': '1-for-7 reverse split in 2006'}}]
 
 POS = {'AAPL': {'budget': 11437.61, 'cost': 11437.61, 'shares': 46},
  'ALAB': {'budget': 3805.47, 'cost': 3805.47, 'shares': 15},
@@ -5199,7 +5300,61 @@ TOTALS = {'dividendsNote': '23 Nov 2026: a further +7.54 unidentified credit in 
                              'reconciled line by line. 41 buys, no sells, total 148,594.96 - every month and every lot '
                              'count matches the monthly ledger to the cent. 13 stocks at 31 Dec 2025: market value '
                              '168,180.04, cost 148,594.96, unrealised +19,585.08 (+13.2%). USD cash 218,059.23. '
-                             'Replaces the 153,245.03 estimate of 14 Nov (14,935.01 too low).'}},
+                             'Replaces the 153,245.03 estimate of 14 Nov (14,935.01 too low).',
+                      'pos': {'GOOGL': {'sh': 115, 'cost': 24643.22, 'mv': 35995.0},
+                              'NVDA': {'sh': 138, 'cost': 24253.69, 'mv': 25737.0},
+                              'AMZN': {'sh': 93, 'cost': 21023.06, 'mv': 21466.26},
+                              'META': {'sh': 32, 'cost': 22264.55, 'mv': 21122.88},
+                              'MSFT': {'sh': 41, 'cost': 20853.65, 'mv': 19828.42},
+                              'ISRG': {'sh': 20, 'cost': 8949.11, 'mv': 11327.2},
+                              'TSM': {'sh': 23, 'cost': 6225.53, 'mv': 6989.47},
+                              'AMAT': {'sh': 25, 'cost': 4083.72, 'mv': 6424.75},
+                              'AAPL': {'sh': 20, 'cost': 4088.73, 'mv': 5437.2},
+                              'ASML': {'sh': 5, 'cost': 3736.06, 'mv': 5349.3},
+                              'AVGO': {'sh': 13, 'cost': 4426.52, 'mv': 4499.3},
+                              'LRCX': {'sh': 12, 'cost': 2108.56, 'mv': 2054.16},
+                              'ORCL': {'sh': 10, 'cost': 1938.56, 'mv': 1949.1}}},
+             '2026': {'auto': True,
+                      'd': '2026-12-09',
+                      'mv': 723133.7,
+                      'cost': 763111.29,
+                      'cash': 56072.71,
+                      'pos': {'GOOGL': {'sh': 217, 'cost': 59475.92, 'mv': 61311.18},
+                              'MSFT': {'sh': 126, 'cost': 57617.71, 'mv': 57694.14},
+                              'AMZN': {'sh': 209, 'cost': 48600.75, 'mv': 53827.95},
+                              'META': {'sh': 77.5, 'cost': 51119.33, 'mv': 50465.67},
+                              'NVDA': {'sh': 452, 'cost': 86302.2, 'mv': 60034.64},
+                              'AVGO': {'sh': 103.5, 'cost': 34755.15, 'mv': 32744.3},
+                              'AMD': {'sh': 74, 'cost': 23872.96, 'mv': 32400.9},
+                              'MRVL': {'sh': 95.5, 'cost': 20585.11, 'mv': 14695.54},
+                              'CDNS': {'sh': 12, 'cost': 3918.01, 'mv': 3742.44},
+                              'TSM': {'sh': 196.5, 'cost': 73830.12, 'mv': 67090.99},
+                              'ASML': {'sh': 17, 'cost': 22867.8, 'mv': 22257.08},
+                              'LRCX': {'sh': 22, 'cost': 4100.12, 'mv': 4217.84},
+                              'AMAT': {'sh': 57, 'cost': 19702.16, 'mv': 18580.86},
+                              'KLAC': {'sh': 18, 'cost': 3510.69, 'mv': 2584.8},
+                              'TER': {'sh': 10, 'cost': 3567.37, 'mv': 2286.6},
+                              'MU': {'sh': 49.45, 'cost': 37284.98, 'mv': 36547.51},
+                              'ANET': {'sh': 98, 'cost': 15585.57, 'mv': 19110.0},
+                              'APH': {'sh': 105, 'cost': 8339.73, 'mv': 8118.6},
+                              'LITE': {'sh': 11.5, 'cost': 9372.74, 'mv': 6700.13},
+                              'ALAB': {'sh': 15, 'cost': 3805.47, 'mv': 2882.7},
+                              'CRDO': {'sh': 111, 'cost': 17453.25, 'mv': 10460.64},
+                              'FSLR': {'sh': 10, 'cost': 2003.56, 'mv': 1463.2},
+                              'CGNX': {'sh': 62, 'cost': 4067.62, 'mv': 3024.98},
+                              'RKLB': {'sh': 23, 'cost': 1942.58, 'mv': 1335.38},
+                              'PLTR': {'sh': 40, 'cost': 5533.09, 'mv': 7536.4},
+                              'AVAV': {'sh': 18, 'cost': 3758.3, 'mv': 2520.9},
+                              'ISRG': {'sh': 38, 'cost': 16381.68, 'mv': 15679.94},
+                              'V': {'sh': 23, 'cost': 8884.61, 'mv': 10113.56},
+                              'PANW': {'sh': 38, 'cost': 9494.82, 'mv': 17323.06},
+                              'GEV': {'sh': 13, 'cost': 12480.78, 'mv': 9639.37},
+                              'ETN': {'sh': 26, 'cost': 10881.31, 'mv': 8750.56},
+                              'VRT': {'sh': 84, 'cost': 20707.73, 'mv': 15542.52},
+                              'CEG': {'sh': 64, 'cost': 16888.73, 'mv': 15508.48},
+                              'VST': {'sh': 132, 'cost': 18282.55, 'mv': 18089.28},
+                              'AAPL': {'sh': 46, 'cost': 11437.61, 'mv': 16204.42},
+                              'CAT': {'sh': 22, 'cost': 14699.18, 'mv': 12647.14}}}},
  'yearNote': 'Calendar years, stocks only (SGOV and cash excluded, as in the lifetime tile). Money in = buys minus '
              'sale proceeds by month (the monthly ledger for Jul-Dec 2025, verified to the cent against POEMS; Jan-Feb '
              '2026 scaled to the POEMS cost at end-Feb; the trade ledger after). 31 Dec 2025 value = $168,180.04, '

@@ -239,6 +239,9 @@ B. FIRST TRADING DAY OF THE YEAR (2027: Mon 4 Jan; 2028: Mon 3 Jan).
 
 SPLITS: if a ticker splits, its stored `o`/`c` for earlier dates must be divided by the split ratio in the
 same commit that adjusts `jan2`, `hi52`, `lo52` and `ath` - report it; do not do it silently.
+Also multiply that stock's `ipo['f']` (shares one IPO share has become - Overview rows I1-I4, added 10 Dec 2026)
+by the split ratio (divide for a reverse split), and make the same change in src/ipo_data.py, or the
+"IPO price adjusted for splits" row will be wrong by the split ratio.
 Known gap: CAT has no 2026 `o` (its 2 Jan 2026 open was not found on 20 Nov 2026); `jan2` stays None.
 
 
@@ -293,3 +296,14 @@ F. FIRST TRADING DAY OF THE YEAR (2027: Mon 4 Jan; 2028: Mon 3 Jan) - in additio
    year "so far (to MM/DD)" with a Start value equal to the old year's End value; report if it does not.
    Fills booked in the new year need a MONTHLY row for the new month ('ym': '2027-01', ...) as always -
    the ledger gate in sanity_check.py already fails without it.
+
+
+## YEAR-END POSITIONS FOR THE SCORECARD BY YEAR (added 10 Dec 2026)
+The Portfolio tab has "Scorecard by year" (payoff ratio, biggest single loss, S&P 500 and Nasdaq-100 same money,
+one row per calendar year). Its "biggest single loss" needs each stock's shares, cost and value at every year end:
+`TOTALS['yearEnd'][YYYY]['pos']`. gen_dashboard.py writes that entry by itself on every build for the year the
+prices are dated in (`'auto': True`), so it freezes on the last build of the year - you do not edit it.
+ONE CASE NEEDS A HAND: if a fill dated in the OLD year is booked AFTER prices have moved into the new year, the frozen
+entry is stale. Then correct `TOTALS['yearEnd'][<old year>]` by hand (pos for that ticker, plus mv, cost and cash)
+from the POEMS year-end statement and say so in the report. The 2025 entry is hand-written from POEMS (no 'auto');
+never overwrite it.
