@@ -307,3 +307,12 @@ ONE CASE NEEDS A HAND: if a fill dated in the OLD year is booked AFTER prices ha
 entry is stale. Then correct `TOTALS['yearEnd'][<old year>]` by hand (pos for that ticker, plus mv, cost and cash)
 from the POEMS year-end statement and say so in the report. The 2025 entry is hand-written from POEMS (no 'auto');
 never overwrite it.
+
+## ANT (Anthropic) is facts-only - never graded
+Claude is made by Anthropic. The stock ANT carries `ng: 1` in STOCKS, and every job must keep it that way:
+- Update only published facts: price, market cap, 52-week range, revenue, margins, cash flow, share count, dates.
+- Never set `fvAvg`, `fvMin`, `fvMax`, `an`, a price line, a budget, a quality score or a rank for ANT.
+- Never write a view, a recommendation, a conviction level or a "buy / hold / sell" word about ANT in ASOF, the Schedule, notes or alerts.
+  Report what happened and stop. Where a grade would go, write "Not graded: Anthropic conflict".
+- Analysts' targets may be quoted in the `ngn` note as third-party figures, with the date.
+- The same no-view rule covers OpenAI and other companies whose main business is competing AI models.

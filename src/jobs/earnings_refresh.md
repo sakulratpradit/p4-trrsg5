@@ -50,3 +50,12 @@ IF THE PUSH IS REJECTED, someone else pushed first. That is the system working. 
 Report which tickers you updated, any figure that surprised you versus consensus, any one-off item inflating a headline number, and anything the sanity gate blocked. Every figure must come from a real source — if you cannot find a number, leave the old value and say so. Do not estimate.
 
 FINAL STEP - ALWAYS: write the project doc `claude/p4-earnings-refresh-status.md` (overwrite) with run time, PUSHED/NOT PUSHED/NOTHING TO DO, tickers updated, and any blocker verbatim.
+
+## ANT (Anthropic) is facts-only - never graded
+Claude is made by Anthropic. The stock ANT carries `ng: 1` in STOCKS, and every job must keep it that way:
+- Update only published facts: price, market cap, 52-week range, revenue, margins, cash flow, share count, dates.
+- Never set `fvAvg`, `fvMin`, `fvMax`, `an`, a price line, a budget, a quality score or a rank for ANT.
+- Never write a view, a recommendation, a conviction level or a "buy / hold / sell" word about ANT in ASOF, the Schedule, notes or alerts.
+  Report what happened and stop. Where a grade would go, write "Not graded: Anthropic conflict".
+- Analysts' targets may be quoted in the `ngn` note as third-party figures, with the date.
+- The same no-view rule covers OpenAI and other companies whose main business is competing AI models.

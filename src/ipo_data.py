@@ -6,6 +6,7 @@ IPO = {
  'MSFT':  dict(k='ipo', d='1986-03-13', p=21.0, f=288, v=1),
  'AMZN':  dict(k='ipo', d='1997-05-15', p=18.0, f=240, v=1),
  'META':  dict(k='ipo', d='2012-05-18', p=38.0, f=1, v=1, n='as Facebook'),
+ 'ANT':   dict(k='ipo', d='2026-11-19', p=83.0, f=1, v=1, n='priced 18 Nov 2026; not graded - Anthropic conflict'),
  'NVDA':  dict(k='ipo', d='1999-01-22', p=12.0, f=480, v=1),
  'AVGO':  dict(k='ipo', d='2009-08-06', p=15.0, f=10, v=1, n='as Avago Technologies'),
  'AMD':   dict(k='ipo', d='1972-09-27', p=15.5, f=27, v=1),

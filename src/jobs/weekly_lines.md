@@ -32,3 +32,12 @@ If either input cannot be confirmed: DO NOT run the script with a guess. Leave l
   (i) standing row with money (an order for that evening: Day LIMIT at the close, one raise to +1%, after 22:00 Bangkok, never in the first 30 minutes; check Market = NASD/NYSE and USD), (ii) held with budget room (waits for February under the funding gate unless Salee decides), (iii) information only.
 - Anything that could not be done. Never place trades. Never invent a number.
 - Write the project doc `claude/p4-weekly-lines-status.md` (overwrite) with run time, inputs, PUSHED/NOT PUSHED, commit hash.
+
+## ANT (Anthropic) is facts-only - never graded
+Claude is made by Anthropic. The stock ANT carries `ng: 1` in STOCKS, and every job must keep it that way:
+- Update only published facts: price, market cap, 52-week range, revenue, margins, cash flow, share count, dates.
+- Never set `fvAvg`, `fvMin`, `fvMax`, `an`, a price line, a budget, a quality score or a rank for ANT.
+- Never write a view, a recommendation, a conviction level or a "buy / hold / sell" word about ANT in ASOF, the Schedule, notes or alerts.
+  Report what happened and stop. Where a grade would go, write "Not graded: Anthropic conflict".
+- Analysts' targets may be quoted in the `ngn` note as third-party figures, with the date.
+- The same no-view rule covers OpenAI and other companies whose main business is competing AI models.

@@ -46,6 +46,10 @@ def main():
     lines = {}
     for s in p.STOCKS:
         t, px, fpe, fv = s["t"], s.get("price"), s.get("fpe"), s.get("fvAvg")
+        if s.get("ng"):   # not graded (Anthropic conflict): facts only, never a price line
+            lines[t] = {"line": None, "a": None, "b": None, "eps": None, "fv": None, "by": None,
+                        "why": "not graded - Anthropic conflict (facts only)"}
+            continue
         eps = round(px / fpe, 2) if (px and fpe and fpe > 0) else None
         A = round(fv * 0.70, 2) if fv else None
         B = round(eps * bpe, 2) if eps else None

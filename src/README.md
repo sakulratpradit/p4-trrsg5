@@ -148,3 +148,12 @@ raise the threshold to make a failure go away.
 
 ## IPO data (added 10 Dec 2026)
 `src/ipo_data.py` holds the IPO date, offer price and split factor for every board stock, with a flag for what was read from a source that day. Each stock in `portfolio_data.py` carries the same record as `s['ipo']` (Overview matrix rows I1-I4 and the stock card). When a stock is ADDED to the board, add its `ipo` record in both places; when one SPLITS, multiply `f` by the split ratio in both places.
+
+## ANT (Anthropic) is facts-only - never graded
+Claude is made by Anthropic. The stock ANT carries `ng: 1` in STOCKS, and every job must keep it that way:
+- Update only published facts: price, market cap, 52-week range, revenue, margins, cash flow, share count, dates.
+- Never set `fvAvg`, `fvMin`, `fvMax`, `an`, a price line, a budget, a quality score or a rank for ANT.
+- Never write a view, a recommendation, a conviction level or a "buy / hold / sell" word about ANT in ASOF, the Schedule, notes or alerts.
+  Report what happened and stop. Where a grade would go, write "Not graded: Anthropic conflict".
+- Analysts' targets may be quoted in the `ngn` note as third-party figures, with the date.
+- The same no-view rule covers OpenAI and other companies whose main business is competing AI models.
