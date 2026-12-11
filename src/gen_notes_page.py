@@ -83,6 +83,16 @@ def nvda_html():
     path=os.path.join(HERE,'nvda_note.html')
     return open(path,encoding='utf-8').read() if os.path.exists(path) else '<div class="card">NVDA calendar not found.</div>'
 
+def ant_html():
+    """Hand-written HTML fragment (ant_note.html) -> Notes tab chip (filed 12 Dec 2026). FACTS ONLY - never a view (Anthropic conflict)."""
+    path=os.path.join(HERE,'ant_note.html')
+    return open(path,encoding='utf-8').read() if os.path.exists(path) else '<div class="card">ANT note not found.</div>'
+
+def hyspread_html():
+    """Hand-written HTML fragment (hyspread_note.html) -> Notes tab chip (filed 12 Dec 2026)."""
+    path=os.path.join(HERE,'hyspread_note.html')
+    return open(path,encoding='utf-8').read() if os.path.exists(path) else '<div class="card">High-yield spread note not found.</div>'
+
 def expat_html():
     """Hand-written HTML fragment (expat_note.html) -> Notes tab chip (filed 28 Nov 2026)."""
     path=os.path.join(HERE,'expat_note.html')
@@ -157,7 +167,7 @@ def build(out_path):
         })
     fups = [{'t': f[0], 'type': f[1], 'text': f[2], 'raised': f[3]} for f in FOLLOW_UPS]
     today = datetime.date.today().strftime('%b %d, %Y')
-    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html(), 'nvda': nvda_html()},
+    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html(), 'nvda': nvda_html(), 'ant': ant_html(), 'hy': hyspread_html()},
                       ensure_ascii=False).replace('</', '<\\/')
 
     page = """<!doctype html>
@@ -247,6 +257,8 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
     <div class="chip" data-f="pline">Price line calculation</div>
     <div class="chip" data-f="fcf">FCF margin</div>
     <div class="chip" data-f="nvda">NVDA calendar</div>
+    <div class="chip" data-f="ant">ANT (Anthropic) facts</div>
+    <div class="chip" data-f="hy">High-yield spread (8% line)</div>
     <div class="chip" data-f="roic">ROIC method</div>
     <div class="chip" data-f="dc">Data-centre exposure</div>
     <div class="chip" data-f="expat">Expats leaving Bangkok (P2)</div>
@@ -318,6 +330,8 @@ function render(){
   if(filter==='dc'){ out.innerHTML = DATA.dc; return; }
   if(filter==='expat'){ out.innerHTML = DATA.expat; return; }
   if(filter==='nvda'){ out.innerHTML = DATA.nvda; return; }
+  if(filter==='ant'){ out.innerHTML = DATA.ant; return; }
+  if(filter==='hy'){ out.innerHTML = DATA.hy; return; }
   if(filter==='perf'){ out.innerHTML = DATA.perf; return; }
   if(filter==='fup'){
     out.innerHTML = DATA.fups.map(f => '<div class="fup"><b>'+esc(f.t)+'</b> · '+esc(f.type)+' · raised '+esc(f.raised)+'<br>'+esc(f.text)+'</div>').join('');
