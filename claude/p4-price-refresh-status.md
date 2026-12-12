@@ -26,4 +26,4 @@
 - stockanalysis.com quote AND /history/ caches: pre-close for all 23 names (quote stamps Nov 13 - Dec 4).
 - Google Finance: caches Sep 25 - Oct 27 old, per-ticker. financialcontent/stocknear: 2025-old. chartmill, futunn: JS-walled. investrade: dead. technewsreel: robots-blocked.
 - Fresh post-close Dec-11 copies came from: gurufocus 16:1x-18:1x ET pieces, quantisnow /company pages ("as of the Dec 11, 2026 close"), stoculator/techi/stockalarm OHLC history tables (each validated by the Dec-10 row tying the board), finexus post-close stock-data block, polymarket resolution.
-- Live page https://sakulratpradit.github.io/p4-trrsg5/ : see verification note in final report (GitHub Pages rebuild lags the push by a few minutes).
+- Live page https://sakulratpradit.github.io/p4-trrsg5/ : COULD NOT BE FETCHED from this sandbox (github.io is not on the network allowlist; WebFetch provenance also blocked it). Verified instead that remote main (9b81b70) serves the exact built page: origin/main index.html carries the new ASOF and the new prices. Pages normally redeploys within minutes of a push; if the page looks stale, that is the remaining unverified step of this run.
