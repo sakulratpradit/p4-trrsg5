@@ -3,49 +3,52 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 15, 2026 18:09 Bangkok - NVDA row (25 Feb DECIDE) and NVDA calendar note updated after a Money Chat slide graded '
- 'Useful: Nvidia itself reported (Reuters, CNBC; unnamed sources) to have paused four export-compliant chips for '
- 'China; no Commerce order, so trigger 3 NOT fired; Senate letter of 14 Dec asks Commerce to suspend all Nvidia China '
- 'licences before the 17 Dec hearing. No price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 '
- '15:10 Bangkok - SPCX DECIDE row (10 Dec) updated with facts after a StockRichter slide graded Useful: Tesla-SpaceX '
- 'merger talks ended 7 Dec (no agreement on terms including valuation; committees dissolved); up to 797.6m SpaceX '
- 'shares free to sell after 8 Dec; SPCX $144.76 on 11 Dec. Rate rule still bars new money (loss-maker, 10-year 4.88%). '
- 'No price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 ~04:45 UTC (03:30 UTC price-refresh '
- 'mop-up job) - MON 14 DEC CLOSES, REMAINING 28 of 28 BOOKED + SPY 697.43 -1.11% (www.stockanalysis.com/etf/spy live '
- "fetch, 'At close: Dec 14, 2026, 4:00 PM EST', prev printed 705.29 = the Dec-11 vendor variant noted on 12 Dec vs "
- "board 705.36). ALL 64 TICKERS NOW DATED 2026-12-14. Sources - 9 live stockanalysis quote-page variants 'At close: "
- "Dec 14, 2026, 4:00 PM EST' with prev closes tying the board exactly: AMZN 253.28 +0.35%, CDNS 305.74 +1.81%, HOOD "
- '66.95 -0.27%, GLW 100.25 -1.60%, LHX 266.07 +0.07%, NFLX 59.41 -4.01%, AVAV 130.22 -4.12%, MPWR 1288.30 -5.36%, TSEM '
- '125.53 -2.58% (its printed prev 128.85 also SECOND-SOURCES the Dec-11 gurufocus print the last two runs could not '
- "confirm; +3.37% vs the Dec-10 board price over two sessions). 10 StockTitan company/charts pages 'closed at $X on "
- "December 14, 2026' (updated 16:36-22:11 EST, each chain-tied to the Dec-11 board): ARM 151.90 -3.22% (printed change "
- 'ties exactly), MRVL 147.51 -1.04%, SNPS 453.55 +4.26%, ASML 1271.57 -3.16%, STX 525.71 +3.26%, LITE 575.05 +0.05%, '
- 'ALAB 184.34 -1.46%, KTOS 32.59 +0.56%, ETN 317.45 -1.47%, VST 127.60 +1.71%, GE 338.40 -2.25% (charts-page printed '
- "change ties the Dec-11 board exactly). 3 pro.stockalarm.io quotes 'Dec 14, 4:00 PM ET' with prev closes tying the "
- 'board exactly and sane OHLC: SPCX 146.95 +1.51%, BE 176.65 +0.40%, STRL 287.00 +0.20%. 4 Schwab public research '
- "pages 'As of 4:00pm ET, 12/14/2026': AMAT 297.27 -4.07% (prev 309.87 ties board exactly), CIEN 249.96 +2.86% and APP "
- '431.93 -3.70% (both CONFIRMED to the cent by pro.stockalarm.io, prev closes tie board), CRWD 227.34 -1.75% SINGLE '
- 'SOURCE - the one name without a second source or prev-close tie; the same Schwab backend tied the board to the cent '
- "on AMAT/BE/CIEN/APP tonight, booked with that caveat. CRDO 83.70 -7.33% vs board SECOND-SOURCED (StockTitan 'closed "
- "at $83.70 on December 14' 21:29 EST + the 00:30 run's live stockanalysis quote 83.70 'At close Dec 14') -> gate run "
- 'with --allow CRDO; lo52 extends 86.49 -> 83.70; the Dec-11 vendor disagreement (board 90.32 techi vs stockanalysis '
- "prev 88.39) is still open but does not affect today's close. No other 52-week range moved. HISTORY row 2026-12-14 "
- 'refreshed in place with mop-up prices. Risk series: spy 2026-12-14 = 697.43 appended (10Y 4.86 already booked by the '
- '00:30 run). SPY 697.43/779.09 high = -10.5%, above the -15% crash reserve trigger. || PREVIOUS ENTRY: Dec 15, 2026 '
- '~02:25 UTC (00:30 UTC price-refresh job) - MON 14 DEC CLOSES: 36 of 64 booked + QQQ 631.80 -1.37% (stockanalysis '
- "live quote, 'At close: Dec 14, 2026, 4:00 PM EST', prev 640.57 ties board) + 10Y 4.86 (three dated post-close "
- 'sources agree within 0.03: vistapglobal 21:30 UTC close table 4.859 -0.024; ceoeconomy close report 4.86 -2bp from '
- "Dec 11; AP 4:31PM ET wrap 'fell to 4.86% from 4.88% late Friday' - mortgagenewsdaily/ycharts tables not reachable, "
- 'booked per the two-source fallback). SPY UNRESOLVED - every stockanalysis SPY variant served a pre-close stored '
- 'copy; spyLast stays 2026-12-11 and the spy risk series skips the day. Early gains reversed hard: S&P 500 6,984.58 '
- '-1.15%, Dow 48,499.55 -1.01%, Nasdaq 23,308.75 -1.18%, SOX -3.07%, VIX ~24.5 (vistapglobal + ceoeconomy tie); Oracle '
- 'beat after the bell, ORCL +~4% after hours NOT booked (regular close 98.60 +1.46% booked, ceoeconomy, chain-tie '
- "exact). Sources: 26 closes from StockTitan overview pages ('closed at $X on December 14, 2026', fetches stamped "
- "16:00-19:21 EST); 6 from live stockanalysis quote pages 'At close Dec 14' with prev closes tying the board exactly "
- '(META MU KLAC TER FN DDOG; META prev-close printed 686.82 vs board 687.34 - vendor variant, booked 659.14 -4.03% per '
- "page); ANT 123.21 +1.29% double-sourced (vistapglobal + ceoeconomy, chain-tie exact; AP's intraday note of +7.5% was "
- 'a swing high, not the close); LRCX 174.49 from ceoeconomy close report (-4.19% computed vs -4.21% printed, single '
- 'dated source). DDOG +6.44% to 176.00 SECOND-SOURCED (StockTitan 18:01 EST + stockanalysis live, prev 165.35 ties) -> '
+ASOF = ('Dec 15, 2026 18:11 Bangkok - NVDA row (25 Feb DECIDE) and 10 Dec agenda: added the New York Times report of 14 Dec '
+ 'that Nscale is asking Nvidia for a guarantee on its paused West Virginia campus (nothing signed, no amount). No '
+ 'price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 18:09 Bangkok - NVDA row (25 Feb '
+ 'DECIDE) and NVDA calendar note updated after a Money Chat slide graded Useful: Nvidia itself reported (Reuters, '
+ 'CNBC; unnamed sources) to have paused four export-compliant chips for China; no Commerce order, so trigger 3 NOT '
+ 'fired; Senate letter of 14 Dec asks Commerce to suspend all Nvidia China licences before the 17 Dec hearing. No '
+ 'price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 15:10 Bangkok - SPCX DECIDE row (10 '
+ 'Dec) updated with facts after a StockRichter slide graded Useful: Tesla-SpaceX merger talks ended 7 Dec (no '
+ 'agreement on terms including valuation; committees dissolved); up to 797.6m SpaceX shares free to sell after 8 Dec; '
+ 'SPCX $144.76 on 11 Dec. Rate rule still bars new money (loss-maker, 10-year 4.88%). No price, holding, cash, budget '
+ 'or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 ~04:45 UTC (03:30 UTC price-refresh mop-up job) - MON 14 DEC '
+ "CLOSES, REMAINING 28 of 28 BOOKED + SPY 697.43 -1.11% (www.stockanalysis.com/etf/spy live fetch, 'At close: Dec 14, "
+ "2026, 4:00 PM EST', prev printed 705.29 = the Dec-11 vendor variant noted on 12 Dec vs board 705.36). ALL 64 TICKERS "
+ "NOW DATED 2026-12-14. Sources - 9 live stockanalysis quote-page variants 'At close: Dec 14, 2026, 4:00 PM EST' with "
+ 'prev closes tying the board exactly: AMZN 253.28 +0.35%, CDNS 305.74 +1.81%, HOOD 66.95 -0.27%, GLW 100.25 -1.60%, '
+ 'LHX 266.07 +0.07%, NFLX 59.41 -4.01%, AVAV 130.22 -4.12%, MPWR 1288.30 -5.36%, TSEM 125.53 -2.58% (its printed prev '
+ '128.85 also SECOND-SOURCES the Dec-11 gurufocus print the last two runs could not confirm; +3.37% vs the Dec-10 '
+ "board price over two sessions). 10 StockTitan company/charts pages 'closed at $X on December 14, 2026' (updated "
+ '16:36-22:11 EST, each chain-tied to the Dec-11 board): ARM 151.90 -3.22% (printed change ties exactly), MRVL 147.51 '
+ '-1.04%, SNPS 453.55 +4.26%, ASML 1271.57 -3.16%, STX 525.71 +3.26%, LITE 575.05 +0.05%, ALAB 184.34 -1.46%, KTOS '
+ '32.59 +0.56%, ETN 317.45 -1.47%, VST 127.60 +1.71%, GE 338.40 -2.25% (charts-page printed change ties the Dec-11 '
+ "board exactly). 3 pro.stockalarm.io quotes 'Dec 14, 4:00 PM ET' with prev closes tying the board exactly and sane "
+ "OHLC: SPCX 146.95 +1.51%, BE 176.65 +0.40%, STRL 287.00 +0.20%. 4 Schwab public research pages 'As of 4:00pm ET, "
+ "12/14/2026': AMAT 297.27 -4.07% (prev 309.87 ties board exactly), CIEN 249.96 +2.86% and APP 431.93 -3.70% (both "
+ 'CONFIRMED to the cent by pro.stockalarm.io, prev closes tie board), CRWD 227.34 -1.75% SINGLE SOURCE - the one name '
+ 'without a second source or prev-close tie; the same Schwab backend tied the board to the cent on AMAT/BE/CIEN/APP '
+ "tonight, booked with that caveat. CRDO 83.70 -7.33% vs board SECOND-SOURCED (StockTitan 'closed at $83.70 on "
+ "December 14' 21:29 EST + the 00:30 run's live stockanalysis quote 83.70 'At close Dec 14') -> gate run with --allow "
+ 'CRDO; lo52 extends 86.49 -> 83.70; the Dec-11 vendor disagreement (board 90.32 techi vs stockanalysis prev 88.39) is '
+ "still open but does not affect today's close. No other 52-week range moved. HISTORY row 2026-12-14 refreshed in "
+ 'place with mop-up prices. Risk series: spy 2026-12-14 = 697.43 appended (10Y 4.86 already booked by the 00:30 run). '
+ 'SPY 697.43/779.09 high = -10.5%, above the -15% crash reserve trigger. || PREVIOUS ENTRY: Dec 15, 2026 ~02:25 UTC '
+ '(00:30 UTC price-refresh job) - MON 14 DEC CLOSES: 36 of 64 booked + QQQ 631.80 -1.37% (stockanalysis live quote, '
+ "'At close: Dec 14, 2026, 4:00 PM EST', prev 640.57 ties board) + 10Y 4.86 (three dated post-close sources agree "
+ 'within 0.03: vistapglobal 21:30 UTC close table 4.859 -0.024; ceoeconomy close report 4.86 -2bp from Dec 11; AP '
+ "4:31PM ET wrap 'fell to 4.86% from 4.88% late Friday' - mortgagenewsdaily/ycharts tables not reachable, booked per "
+ 'the two-source fallback). SPY UNRESOLVED - every stockanalysis SPY variant served a pre-close stored copy; spyLast '
+ 'stays 2026-12-11 and the spy risk series skips the day. Early gains reversed hard: S&P 500 6,984.58 -1.15%, Dow '
+ '48,499.55 -1.01%, Nasdaq 23,308.75 -1.18%, SOX -3.07%, VIX ~24.5 (vistapglobal + ceoeconomy tie); Oracle beat after '
+ 'the bell, ORCL +~4% after hours NOT booked (regular close 98.60 +1.46% booked, ceoeconomy, chain-tie exact). '
+ "Sources: 26 closes from StockTitan overview pages ('closed at $X on December 14, 2026', fetches stamped 16:00-19:21 "
+ "EST); 6 from live stockanalysis quote pages 'At close Dec 14' with prev closes tying the board exactly (META MU KLAC "
+ 'TER FN DDOG; META prev-close printed 686.82 vs board 687.34 - vendor variant, booked 659.14 -4.03% per page); ANT '
+ "123.21 +1.29% double-sourced (vistapglobal + ceoeconomy, chain-tie exact; AP's intraday note of +7.5% was a swing "
+ 'high, not the close); LRCX 174.49 from ceoeconomy close report (-4.19% computed vs -4.21% printed, single dated '
+ 'source). DDOG +6.44% to 176.00 SECOND-SOURCED (StockTitan 18:01 EST + stockanalysis live, prev 165.35 ties) -> '
  'sanity gate run with --allow DDOG. NVDA 123.62 extends lo52 125.53 -> 123.62 (new 2026 low). 28 UNRESOLVED at prior '
  'closes (every page tried came back a pre-close stored copy; 03:30 mop-up to re-check): AMZN ARM MRVL CDNS SNPS MPWR '
  'ASML AMAT STX GLW LITE ALAB CRDO SPCX LHX KTOS AVAV HOOD CRWD ETN BE VST NFLX APP GE STRL TSEM(Dec-10) CIEN. CRDO '
@@ -9674,47 +9677,60 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
                  "the board's own investigation report (no date); any Commerce action on the Taiwan deliveries; "
                  'Commerce Secretary Lutnick at Senate Banking 17 Dec; any SEC warning of charges or Justice '
                  'Department step.',
-            'cond': 'UPDATE 15 Dec - CHINA SHIPMENT PAUSE, NO TRIGGER FIRED. Reuters (14 Dec, two unnamed sources) and '
-                    'CNBC (two unnamed sources) report that NVIDIA ITSELF told Chinese customers it is suspending '
-                    'shipments of four chips that comply with US export rules, including the L20, RTX Pro 5000 and RTX '
-                    'Pro 6000D, and cancelled small trial shipments of the RTX Pro 5500 planned for December. No '
-                    'reason and no end date were given. Nvidia has not commented; there is no company filing. TRIGGER '
-                    "3 (Commerce suspends or restricts Nvidia's export licences beyond a single customer): NOT FIRED - "
-                    'no government order, licence suspension or notice is reported. BUT on 14 Dec four senators '
-                    "(Warren, Kennedy, Banks, Kim) wrote to Commerce Secretary Lutnick asking him to 'immediately "
-                    "revoke or suspend all active export licenses' for Nvidia AI chips to China and to four South-East "
-                    'Asian countries, and to commit in writing before he testifies on 17 Dec. If Commerce does so, '
-                    'trigger 3 fires. TRIGGER 6 (guidance cut or margin guide below 70%): NOT FIRED - no guidance '
-                    'change reported; one outlet says the fourth-quarter forecast already excludes China data-centre '
-                    'revenue (not checked against the filing). SIZE: revenue from customers based in China and Hong '
-                    "Kong was $11.05bn in the quarter to 25 Oct 2026, about 9.5% of $115.84bn. The '$35bn' in social "
-                    'posts is the list value of RTX Pro 5500 orders by ByteDance, Alibaba and Tencent reported in '
-                    'October - not cancelled revenue. ALSO REPORTED (Financial Times via Stocktwits, not verified): '
-                    'extended payment terms for large customers - Amazon 364 days, Meta 90 days. Not a restatement, so '
-                    'trigger 4 is NOT FIRED; it is a question for the annual report. PRICE: $123.62 at the 14 Dec '
-                    'close (-3.07% on the day). Disclosure: Nvidia is a reported investor in Anthropic, which made '
-                    'Claude. || APPROVED 10 Dec 2026 (Salee: "For now let say I follow those six") - SELL HALF (226 of '
-                    '452) on the next US session, Day LIMIT, after 22:00 Bangkok, Market NASD, currency USD, ONLY ON '
-                    "SALEE'S WORD, if ANY of: (1) the SEC sends a Wells notice or brings charges against Nvidia or Mr "
-                    'Huang; (2) the Justice Department charges Nvidia or a serving officer; (3) Commerce suspends or '
-                    "restricts Nvidia's export licences beyond a single customer; (4) a restatement, or PwC resigns or "
-                    'does not give a clean opinion on the financial statements; (5) Mr Huang leaves again or the '
-                    'general counsel leaves; (6) guidance is cut or gross margin is guided below 70%. These replace '
-                    'trigger 1 of 21 Nov. Proceeds go to SGOV. || APPROVED 10 Dec 2026 (Salee: "Yes do it") - BUY-BACK '
-                    "TEST (buying resumes only when ALL seven are yes): (a) none of the six has fired; (b) the board's "
-                    'investigation is finished and published with no finding that the company knowingly broke export '
-                    "rules, and Mr Huang's position is settled; (c) the annual report is filed on time with a clean "
-                    'PwC opinion on the financial statements; (d) the Taiwan deliveries matter is closed or its '
-                    'penalty is known and under $5bn; (e) Q4 revenue is at least the $130bn guide and the next margin '
-                    'guide is 70% or more; (f) a close at or below the weekly price line (now $165); (g) the February '
-                    'money has arrived, the 10-year is below 5.25%, and NVDA stays at or under 10% of stocks after the '
-                    'buy. THE BUY: the remaining budget room of $8,697.80 in two halves - about $4,350 on the first US '
-                    'session after the test passes, about $4,350 after the next clean quarterly report (late May '
-                    '2027). Day LIMIT at the prior close, raise once to a cap 1% higher, after 22:00 Bangkok, NASD, '
-                    'USD. If half has been sold on a trigger, buying back the 226 needs the same seven plus the '
-                    'trigger event resolved. From 10 Dec a twice-daily scheduled check (08:37 and 20:37 Bangkok, '
-                    'Mon-Sat) reads the news against the six triggers and tells Salee the same day. Claude is made by '
-                    'Anthropic; Nvidia is a reported investor in Anthropic.'},
+            'cond': 'UPDATE 15 Dec (2) - NSCALE ASKS NVIDIA FOR A GUARANTEE; NOTHING SIGNED. The New York Times (14 '
+                    'Dec, one person close to Nscale; read through three secondary reports, not the article itself) '
+                    'reports Nscale is in talks with Nvidia for a guarantee to restart its paused 460 MW campus in '
+                    'West Virginia - described as a residual-value guarantee, under which Nvidia would step in, take '
+                    'over the site for a time and help find a buyer and tenant if Nscale defaulted. No amount is given '
+                    'and no agreement is signed. Nscale needs more than $30bn to finish; it has spent over $2.5bn; it '
+                    'expects financing to close in Q1 2027. Nvidia has already invested more than $2bn in Nscale. The '
+                    'tenant is Anthropic (contract of about $45bn over six years, which it may end if capacity is '
+                    "late). Nvidia's existing guarantees: $118bn maximum at 25 Oct 2026, of which $105bn is the Ohio "
+                    'campus leased by an OpenAI affiliate; no payments made so far. A new Nscale guarantee would add '
+                    'to that. It is not one of the six triggers. NOT FOUND: any report that Google is involved, and '
+                    "the 'buyers of last resort' quote attributed to Chamath Palihapitiya. Disclosure: Claude is made "
+                    'by Anthropic, the tenant named here; facts only. || UPDATE 15 Dec - CHINA SHIPMENT PAUSE, NO '
+                    'TRIGGER FIRED. Reuters (14 Dec, two unnamed sources) and CNBC (two unnamed sources) report that '
+                    'NVIDIA ITSELF told Chinese customers it is suspending shipments of four chips that comply with US '
+                    'export rules, including the L20, RTX Pro 5000 and RTX Pro 6000D, and cancelled small trial '
+                    'shipments of the RTX Pro 5500 planned for December. No reason and no end date were given. Nvidia '
+                    "has not commented; there is no company filing. TRIGGER 3 (Commerce suspends or restricts Nvidia's "
+                    'export licences beyond a single customer): NOT FIRED - no government order, licence suspension or '
+                    'notice is reported. BUT on 14 Dec four senators (Warren, Kennedy, Banks, Kim) wrote to Commerce '
+                    "Secretary Lutnick asking him to 'immediately revoke or suspend all active export licenses' for "
+                    'Nvidia AI chips to China and to four South-East Asian countries, and to commit in writing before '
+                    'he testifies on 17 Dec. If Commerce does so, trigger 3 fires. TRIGGER 6 (guidance cut or margin '
+                    'guide below 70%): NOT FIRED - no guidance change reported; one outlet says the fourth-quarter '
+                    'forecast already excludes China data-centre revenue (not checked against the filing). SIZE: '
+                    'revenue from customers based in China and Hong Kong was $11.05bn in the quarter to 25 Oct 2026, '
+                    "about 9.5% of $115.84bn. The '$35bn' in social posts is the list value of RTX Pro 5500 orders by "
+                    'ByteDance, Alibaba and Tencent reported in October - not cancelled revenue. ALSO REPORTED '
+                    '(Financial Times via Stocktwits, not verified): extended payment terms for large customers - '
+                    'Amazon 364 days, Meta 90 days. Not a restatement, so trigger 4 is NOT FIRED; it is a question for '
+                    'the annual report. PRICE: $123.62 at the 14 Dec close (-3.07% on the day). Disclosure: Nvidia is '
+                    'a reported investor in Anthropic, which made Claude. || APPROVED 10 Dec 2026 (Salee: "For now let '
+                    'say I follow those six") - SELL HALF (226 of 452) on the next US session, Day LIMIT, after 22:00 '
+                    "Bangkok, Market NASD, currency USD, ONLY ON SALEE'S WORD, if ANY of: (1) the SEC sends a Wells "
+                    'notice or brings charges against Nvidia or Mr Huang; (2) the Justice Department charges Nvidia or '
+                    "a serving officer; (3) Commerce suspends or restricts Nvidia's export licences beyond a single "
+                    'customer; (4) a restatement, or PwC resigns or does not give a clean opinion on the financial '
+                    'statements; (5) Mr Huang leaves again or the general counsel leaves; (6) guidance is cut or gross '
+                    'margin is guided below 70%. These replace trigger 1 of 21 Nov. Proceeds go to SGOV. || APPROVED '
+                    '10 Dec 2026 (Salee: "Yes do it") - BUY-BACK TEST (buying resumes only when ALL seven are yes): '
+                    "(a) none of the six has fired; (b) the board's investigation is finished and published with no "
+                    "finding that the company knowingly broke export rules, and Mr Huang's position is settled; (c) "
+                    'the annual report is filed on time with a clean PwC opinion on the financial statements; (d) the '
+                    'Taiwan deliveries matter is closed or its penalty is known and under $5bn; (e) Q4 revenue is at '
+                    'least the $130bn guide and the next margin guide is 70% or more; (f) a close at or below the '
+                    'weekly price line (now $165); (g) the February money has arrived, the 10-year is below 5.25%, and '
+                    'NVDA stays at or under 10% of stocks after the buy. THE BUY: the remaining budget room of '
+                    '$8,697.80 in two halves - about $4,350 on the first US session after the test passes, about '
+                    '$4,350 after the next clean quarterly report (late May 2027). Day LIMIT at the prior close, raise '
+                    'once to a cap 1% higher, after 22:00 Bangkok, NASD, USD. If half has been sold on a trigger, '
+                    'buying back the 226 needs the same seven plus the trigger event resolved. From 10 Dec a '
+                    'twice-daily scheduled check (08:37 and 20:37 Bangkok, Mon-Sat) reads the news against the six '
+                    'triggers and tells Salee the same day. Claude is made by Anthropic; Nvidia is a reported investor '
+                    'in Anthropic.'},
            {'a': 'WATCH',
             'amt': 0,
             'c': 'estimated',
