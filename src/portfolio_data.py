@@ -3,83 +3,86 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 15, 2026 15:10 Bangkok - SPCX DECIDE row (10 Dec) updated with facts after a StockRichter slide graded Useful: '
- 'Tesla-SpaceX merger talks ended 7 Dec (no agreement on terms including valuation; committees dissolved); up to '
- '797.6m SpaceX shares free to sell after 8 Dec; SPCX $144.76 on 11 Dec. Rate rule still bars new money (loss-maker, '
- '10-year 4.88%). No price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 ~04:45 UTC (03:30 '
- 'UTC price-refresh mop-up job) - MON 14 DEC CLOSES, REMAINING 28 of 28 BOOKED + SPY 697.43 -1.11% '
- "(www.stockanalysis.com/etf/spy live fetch, 'At close: Dec 14, 2026, 4:00 PM EST', prev printed 705.29 = the Dec-11 "
- 'vendor variant noted on 12 Dec vs board 705.36). ALL 64 TICKERS NOW DATED 2026-12-14. Sources - 9 live stockanalysis '
- "quote-page variants 'At close: Dec 14, 2026, 4:00 PM EST' with prev closes tying the board exactly: AMZN 253.28 "
- '+0.35%, CDNS 305.74 +1.81%, HOOD 66.95 -0.27%, GLW 100.25 -1.60%, LHX 266.07 +0.07%, NFLX 59.41 -4.01%, AVAV 130.22 '
- '-4.12%, MPWR 1288.30 -5.36%, TSEM 125.53 -2.58% (its printed prev 128.85 also SECOND-SOURCES the Dec-11 gurufocus '
- 'print the last two runs could not confirm; +3.37% vs the Dec-10 board price over two sessions). 10 StockTitan '
- "company/charts pages 'closed at $X on December 14, 2026' (updated 16:36-22:11 EST, each chain-tied to the Dec-11 "
- 'board): ARM 151.90 -3.22% (printed change ties exactly), MRVL 147.51 -1.04%, SNPS 453.55 +4.26%, ASML 1271.57 '
- '-3.16%, STX 525.71 +3.26%, LITE 575.05 +0.05%, ALAB 184.34 -1.46%, KTOS 32.59 +0.56%, ETN 317.45 -1.47%, VST 127.60 '
- "+1.71%, GE 338.40 -2.25% (charts-page printed change ties the Dec-11 board exactly). 3 pro.stockalarm.io quotes 'Dec "
- "14, 4:00 PM ET' with prev closes tying the board exactly and sane OHLC: SPCX 146.95 +1.51%, BE 176.65 +0.40%, STRL "
- "287.00 +0.20%. 4 Schwab public research pages 'As of 4:00pm ET, 12/14/2026': AMAT 297.27 -4.07% (prev 309.87 ties "
- 'board exactly), CIEN 249.96 +2.86% and APP 431.93 -3.70% (both CONFIRMED to the cent by pro.stockalarm.io, prev '
- 'closes tie board), CRWD 227.34 -1.75% SINGLE SOURCE - the one name without a second source or prev-close tie; the '
- 'same Schwab backend tied the board to the cent on AMAT/BE/CIEN/APP tonight, booked with that caveat. CRDO 83.70 '
- "-7.33% vs board SECOND-SOURCED (StockTitan 'closed at $83.70 on December 14' 21:29 EST + the 00:30 run's live "
- "stockanalysis quote 83.70 'At close Dec 14') -> gate run with --allow CRDO; lo52 extends 86.49 -> 83.70; the Dec-11 "
- "vendor disagreement (board 90.32 techi vs stockanalysis prev 88.39) is still open but does not affect today's close. "
- 'No other 52-week range moved. HISTORY row 2026-12-14 refreshed in place with mop-up prices. Risk series: spy '
- '2026-12-14 = 697.43 appended (10Y 4.86 already booked by the 00:30 run). SPY 697.43/779.09 high = -10.5%, above the '
- '-15% crash reserve trigger. || PREVIOUS ENTRY: Dec 15, 2026 ~02:25 UTC (00:30 UTC price-refresh job) - MON 14 DEC '
- "CLOSES: 36 of 64 booked + QQQ 631.80 -1.37% (stockanalysis live quote, 'At close: Dec 14, 2026, 4:00 PM EST', prev "
- '640.57 ties board) + 10Y 4.86 (three dated post-close sources agree within 0.03: vistapglobal 21:30 UTC close table '
- "4.859 -0.024; ceoeconomy close report 4.86 -2bp from Dec 11; AP 4:31PM ET wrap 'fell to 4.86% from 4.88% late "
- "Friday' - mortgagenewsdaily/ycharts tables not reachable, booked per the two-source fallback). SPY UNRESOLVED - "
- 'every stockanalysis SPY variant served a pre-close stored copy; spyLast stays 2026-12-11 and the spy risk series '
- 'skips the day. Early gains reversed hard: S&P 500 6,984.58 -1.15%, Dow 48,499.55 -1.01%, Nasdaq 23,308.75 -1.18%, '
- 'SOX -3.07%, VIX ~24.5 (vistapglobal + ceoeconomy tie); Oracle beat after the bell, ORCL +~4% after hours NOT booked '
- '(regular close 98.60 +1.46% booked, ceoeconomy, chain-tie exact). Sources: 26 closes from StockTitan overview pages '
- "('closed at $X on December 14, 2026', fetches stamped 16:00-19:21 EST); 6 from live stockanalysis quote pages 'At "
- "close Dec 14' with prev closes tying the board exactly (META MU KLAC TER FN DDOG; META prev-close printed 686.82 vs "
- 'board 687.34 - vendor variant, booked 659.14 -4.03% per page); ANT 123.21 +1.29% double-sourced (vistapglobal + '
- "ceoeconomy, chain-tie exact; AP's intraday note of +7.5% was a swing high, not the close); LRCX 174.49 from "
- 'ceoeconomy close report (-4.19% computed vs -4.21% printed, single dated source). DDOG +6.44% to 176.00 '
- 'SECOND-SOURCED (StockTitan 18:01 EST + stockanalysis live, prev 165.35 ties) -> sanity gate run with --allow DDOG. '
- 'NVDA 123.62 extends lo52 125.53 -> 123.62 (new 2026 low). 28 UNRESOLVED at prior closes (every page tried came back '
- 'a pre-close stored copy; 03:30 mop-up to re-check): AMZN ARM MRVL CDNS SNPS MPWR ASML AMAT STX GLW LITE ALAB CRDO '
- 'SPCX LHX KTOS AVAV HOOD CRWD ETN BE VST NFLX APP GE STRL TSEM(Dec-10) CIEN. CRDO WARNING for next run: live '
- "stockanalysis quote printed 83.70 'At close Dec 14' (-5.31% vs its prev 88.39), but that prev DISAGREES with the "
- "board's Dec-11 print 90.32 (techi OHLC) and the vs-board move is -7.33% with no second source found - left unchanged "
- 'per the 6% gate; resolve with a second source and reconcile the Dec-11 print. Dec-11 print variants also noted: MRVL '
- 'board 149.06 vs stockanalysis history 148.86; STX board 509.10 vs history 509.54. HISTORY row 2026-12-14 appended '
- '(mv 697146.29, unreal -65965.0, -8.64%). || PREVIOUS ENTRY: Dec 14, 2026 06:32 Bangkok - WEEKLY PRICE LINES + FX: '
- 'one method for all 64 stocks; 10-year 4.88% (2026-12-11) -> bond-beating P/E 18.59x; USD/THB 33.985 -> 33.951 '
- '(2026-12-11). Standing rows reset: APP $315 -> $330, NVDA $165 -> $155, PLTR $34 -> $35. Closes at or below their '
- 'line: NVDA, TSM, LRCX, AMAT, MU, SNDK, STX, CRDO, FN, FSLR, ORCL, CEG, VST, CAT, STRL. 10Y: advisorperspectives.com '
- 'Treasury Yields Snapshot Dec 11 2026 (4.88%) + insiderfinance.io 10-year page (closed 4.88% Fri Dec 11); USD/THB: '
- 'tradingeconomics.com/thailand/currency (fell to 33.9510 on Dec 11, 2026) || PREVIOUS ENTRY: Dec 12, 2026 ~04:05 UTC '
- '(03:30 UTC price-refresh mop-up job) - FRI 11 DEC CLOSES, REMAINING 22 of 23 BOOKED: ARM 156.95 +3.2%, MPWR 1361.21 '
- '+5.6%, KLAC 142.10 +4.3% (gurufocus 16:14-16:41 ET post-close pieces, each chain-tied to the Dec-10 board); ORCL '
- '97.18 +0.43% (finexus 16:48 ET post-close stock-data block, exact tie); MRVL 149.06 +2.67%, LRCX 182.12 +2.37%, GLW '
- "101.88, STX 509.10 +0.84%, ISRG 402.79 +1.79% (quantisnow pages stamped 'as of the Dec 11, 2026 close'; page "
- 'variants noted: MRVL FAQ 148.86, STX FAQ 509.54 with prev 504.86 vs board 504.57, ISRG FAQ 402.67 - headline values '
- 'booked); CDNS 300.29, CGNX 46.76, LHX 265.89, KTOS 32.41, PLTR 179.83 (stoculator OHLC tables, Dec-10 rows tie board '
- 'exactly; PLTR also boxed 178-180 by polymarket resolution and fool 2:31PM widget 179.79); CRDO 90.32 +4.1%, AVAV '
- '135.82 -2.9% (techi OHLC, Dec-10 ties); FN 332.90 (stockalarm OHLC, Dec-10 ties); ETN 322.19 (techi, tickeron '
- 'intraday 322.71 agrees); BE 175.94 -2.4% (stoculator; marketbeat -2.5% Dec-11 alert agrees); STRL 286.42 +4.3% '
- '(stockalarm, Dec-10 274.62 ties); CIEN 243.01 +4.0%, BWXT 125.85 (stoculator). TSEM LEFT UNRESOLVED at Dec-10 '
- "121.44: only source is gurufocus 18:14 ET 'rose 6.1% to 128.85' - a move over 6% needs a second independent source "
- 'and none was found (6ix.com confirms the Dec-10 base only); next run should re-check. No move over 6% was booked, no '
- '52-week range extended. HISTORY row 2026-12-11 refreshed in place with mop-up prices: mv 705717.93 -> 706960.46, '
- 'unreal -56150.83 (-7.36%), net -49886.95. SPY/QQQ/10Y already booked by the 00:30 run - untouched. stockanalysis.com '
- 'quote AND history caches were pre-close for all 23 names; Google Finance caches Sep-Oct old; '
- 'financialcontent/stocknear caches 2025-old; chartmill and futunn JS-walled; technewsreel robots-blocked; investrade '
- 'dead. || PREVIOUS ENTRY: Dec 12, 2026 09:32 Bangkok - AVGO DECIDE row (10 Dec) updated with earnings-call facts '
- 'after a MarketBeat slide graded Useful: fiscal 2027 AI guidance $125bn (from $115bn); customer-financing exposure '
- '$1.5bn at 1 Nov, about $50bn expected at end of fiscal 2027 (two customers, one named: Anthropic); fiscal 2028 '
- '$230bn figure not restated; gross margin 73% -> about 71% guided. No price, holding, cash, budget or rule changed. '
- '|| PREVIOUS ENTRY: Dec 12, 2026 ~01:25 UTC (00:30 UTC price-refresh job) - FRI 11 DEC CLOSES: 41 of 64 booked + SPY '
- "705.36 / QQQ 640.57 + 10Y 4.88 (two dated post-close sources agree within 0.03: Longbridge 20:11 UTC 'NY close "
- "Friday Dec 11' 4.8831% -2.81bp; TheCompanyChronicle 16:50 ET 4.88 vs 4.93 Thu, Treasury par yield curve). Chip "
- 'rebound on Broadcom beat-and-raise: Nasdaq +1.09%, S&P 500 +0.27%, Dow -0.31% (fool.com 4:43PM ET wrap + '
+ASOF = ('Dec 15, 2026 18:09 Bangkok - NVDA row (25 Feb DECIDE) and NVDA calendar note updated after a Money Chat slide graded '
+ 'Useful: Nvidia itself reported (Reuters, CNBC; unnamed sources) to have paused four export-compliant chips for '
+ 'China; no Commerce order, so trigger 3 NOT fired; Senate letter of 14 Dec asks Commerce to suspend all Nvidia China '
+ 'licences before the 17 Dec hearing. No price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 '
+ '15:10 Bangkok - SPCX DECIDE row (10 Dec) updated with facts after a StockRichter slide graded Useful: Tesla-SpaceX '
+ 'merger talks ended 7 Dec (no agreement on terms including valuation; committees dissolved); up to 797.6m SpaceX '
+ 'shares free to sell after 8 Dec; SPCX $144.76 on 11 Dec. Rate rule still bars new money (loss-maker, 10-year 4.88%). '
+ 'No price, holding, cash, budget or rule changed. || PREVIOUS ENTRY: Dec 15, 2026 ~04:45 UTC (03:30 UTC price-refresh '
+ 'mop-up job) - MON 14 DEC CLOSES, REMAINING 28 of 28 BOOKED + SPY 697.43 -1.11% (www.stockanalysis.com/etf/spy live '
+ "fetch, 'At close: Dec 14, 2026, 4:00 PM EST', prev printed 705.29 = the Dec-11 vendor variant noted on 12 Dec vs "
+ "board 705.36). ALL 64 TICKERS NOW DATED 2026-12-14. Sources - 9 live stockanalysis quote-page variants 'At close: "
+ "Dec 14, 2026, 4:00 PM EST' with prev closes tying the board exactly: AMZN 253.28 +0.35%, CDNS 305.74 +1.81%, HOOD "
+ '66.95 -0.27%, GLW 100.25 -1.60%, LHX 266.07 +0.07%, NFLX 59.41 -4.01%, AVAV 130.22 -4.12%, MPWR 1288.30 -5.36%, TSEM '
+ '125.53 -2.58% (its printed prev 128.85 also SECOND-SOURCES the Dec-11 gurufocus print the last two runs could not '
+ "confirm; +3.37% vs the Dec-10 board price over two sessions). 10 StockTitan company/charts pages 'closed at $X on "
+ "December 14, 2026' (updated 16:36-22:11 EST, each chain-tied to the Dec-11 board): ARM 151.90 -3.22% (printed change "
+ 'ties exactly), MRVL 147.51 -1.04%, SNPS 453.55 +4.26%, ASML 1271.57 -3.16%, STX 525.71 +3.26%, LITE 575.05 +0.05%, '
+ 'ALAB 184.34 -1.46%, KTOS 32.59 +0.56%, ETN 317.45 -1.47%, VST 127.60 +1.71%, GE 338.40 -2.25% (charts-page printed '
+ "change ties the Dec-11 board exactly). 3 pro.stockalarm.io quotes 'Dec 14, 4:00 PM ET' with prev closes tying the "
+ 'board exactly and sane OHLC: SPCX 146.95 +1.51%, BE 176.65 +0.40%, STRL 287.00 +0.20%. 4 Schwab public research '
+ "pages 'As of 4:00pm ET, 12/14/2026': AMAT 297.27 -4.07% (prev 309.87 ties board exactly), CIEN 249.96 +2.86% and APP "
+ '431.93 -3.70% (both CONFIRMED to the cent by pro.stockalarm.io, prev closes tie board), CRWD 227.34 -1.75% SINGLE '
+ 'SOURCE - the one name without a second source or prev-close tie; the same Schwab backend tied the board to the cent '
+ "on AMAT/BE/CIEN/APP tonight, booked with that caveat. CRDO 83.70 -7.33% vs board SECOND-SOURCED (StockTitan 'closed "
+ "at $83.70 on December 14' 21:29 EST + the 00:30 run's live stockanalysis quote 83.70 'At close Dec 14') -> gate run "
+ 'with --allow CRDO; lo52 extends 86.49 -> 83.70; the Dec-11 vendor disagreement (board 90.32 techi vs stockanalysis '
+ "prev 88.39) is still open but does not affect today's close. No other 52-week range moved. HISTORY row 2026-12-14 "
+ 'refreshed in place with mop-up prices. Risk series: spy 2026-12-14 = 697.43 appended (10Y 4.86 already booked by the '
+ '00:30 run). SPY 697.43/779.09 high = -10.5%, above the -15% crash reserve trigger. || PREVIOUS ENTRY: Dec 15, 2026 '
+ '~02:25 UTC (00:30 UTC price-refresh job) - MON 14 DEC CLOSES: 36 of 64 booked + QQQ 631.80 -1.37% (stockanalysis '
+ "live quote, 'At close: Dec 14, 2026, 4:00 PM EST', prev 640.57 ties board) + 10Y 4.86 (three dated post-close "
+ 'sources agree within 0.03: vistapglobal 21:30 UTC close table 4.859 -0.024; ceoeconomy close report 4.86 -2bp from '
+ "Dec 11; AP 4:31PM ET wrap 'fell to 4.86% from 4.88% late Friday' - mortgagenewsdaily/ycharts tables not reachable, "
+ 'booked per the two-source fallback). SPY UNRESOLVED - every stockanalysis SPY variant served a pre-close stored '
+ 'copy; spyLast stays 2026-12-11 and the spy risk series skips the day. Early gains reversed hard: S&P 500 6,984.58 '
+ '-1.15%, Dow 48,499.55 -1.01%, Nasdaq 23,308.75 -1.18%, SOX -3.07%, VIX ~24.5 (vistapglobal + ceoeconomy tie); Oracle '
+ 'beat after the bell, ORCL +~4% after hours NOT booked (regular close 98.60 +1.46% booked, ceoeconomy, chain-tie '
+ "exact). Sources: 26 closes from StockTitan overview pages ('closed at $X on December 14, 2026', fetches stamped "
+ "16:00-19:21 EST); 6 from live stockanalysis quote pages 'At close Dec 14' with prev closes tying the board exactly "
+ '(META MU KLAC TER FN DDOG; META prev-close printed 686.82 vs board 687.34 - vendor variant, booked 659.14 -4.03% per '
+ "page); ANT 123.21 +1.29% double-sourced (vistapglobal + ceoeconomy, chain-tie exact; AP's intraday note of +7.5% was "
+ 'a swing high, not the close); LRCX 174.49 from ceoeconomy close report (-4.19% computed vs -4.21% printed, single '
+ 'dated source). DDOG +6.44% to 176.00 SECOND-SOURCED (StockTitan 18:01 EST + stockanalysis live, prev 165.35 ties) -> '
+ 'sanity gate run with --allow DDOG. NVDA 123.62 extends lo52 125.53 -> 123.62 (new 2026 low). 28 UNRESOLVED at prior '
+ 'closes (every page tried came back a pre-close stored copy; 03:30 mop-up to re-check): AMZN ARM MRVL CDNS SNPS MPWR '
+ 'ASML AMAT STX GLW LITE ALAB CRDO SPCX LHX KTOS AVAV HOOD CRWD ETN BE VST NFLX APP GE STRL TSEM(Dec-10) CIEN. CRDO '
+ "WARNING for next run: live stockanalysis quote printed 83.70 'At close Dec 14' (-5.31% vs its prev 88.39), but that "
+ "prev DISAGREES with the board's Dec-11 print 90.32 (techi OHLC) and the vs-board move is -7.33% with no second "
+ 'source found - left unchanged per the 6% gate; resolve with a second source and reconcile the Dec-11 print. Dec-11 '
+ 'print variants also noted: MRVL board 149.06 vs stockanalysis history 148.86; STX board 509.10 vs history 509.54. '
+ 'HISTORY row 2026-12-14 appended (mv 697146.29, unreal -65965.0, -8.64%). || PREVIOUS ENTRY: Dec 14, 2026 06:32 '
+ 'Bangkok - WEEKLY PRICE LINES + FX: one method for all 64 stocks; 10-year 4.88% (2026-12-11) -> bond-beating P/E '
+ '18.59x; USD/THB 33.985 -> 33.951 (2026-12-11). Standing rows reset: APP $315 -> $330, NVDA $165 -> $155, PLTR $34 -> '
+ '$35. Closes at or below their line: NVDA, TSM, LRCX, AMAT, MU, SNDK, STX, CRDO, FN, FSLR, ORCL, CEG, VST, CAT, STRL. '
+ '10Y: advisorperspectives.com Treasury Yields Snapshot Dec 11 2026 (4.88%) + insiderfinance.io 10-year page (closed '
+ '4.88% Fri Dec 11); USD/THB: tradingeconomics.com/thailand/currency (fell to 33.9510 on Dec 11, 2026) || PREVIOUS '
+ 'ENTRY: Dec 12, 2026 ~04:05 UTC (03:30 UTC price-refresh mop-up job) - FRI 11 DEC CLOSES, REMAINING 22 of 23 BOOKED: '
+ 'ARM 156.95 +3.2%, MPWR 1361.21 +5.6%, KLAC 142.10 +4.3% (gurufocus 16:14-16:41 ET post-close pieces, each chain-tied '
+ 'to the Dec-10 board); ORCL 97.18 +0.43% (finexus 16:48 ET post-close stock-data block, exact tie); MRVL 149.06 '
+ "+2.67%, LRCX 182.12 +2.37%, GLW 101.88, STX 509.10 +0.84%, ISRG 402.79 +1.79% (quantisnow pages stamped 'as of the "
+ "Dec 11, 2026 close'; page variants noted: MRVL FAQ 148.86, STX FAQ 509.54 with prev 504.86 vs board 504.57, ISRG FAQ "
+ '402.67 - headline values booked); CDNS 300.29, CGNX 46.76, LHX 265.89, KTOS 32.41, PLTR 179.83 (stoculator OHLC '
+ 'tables, Dec-10 rows tie board exactly; PLTR also boxed 178-180 by polymarket resolution and fool 2:31PM widget '
+ '179.79); CRDO 90.32 +4.1%, AVAV 135.82 -2.9% (techi OHLC, Dec-10 ties); FN 332.90 (stockalarm OHLC, Dec-10 ties); '
+ 'ETN 322.19 (techi, tickeron intraday 322.71 agrees); BE 175.94 -2.4% (stoculator; marketbeat -2.5% Dec-11 alert '
+ 'agrees); STRL 286.42 +4.3% (stockalarm, Dec-10 274.62 ties); CIEN 243.01 +4.0%, BWXT 125.85 (stoculator). TSEM LEFT '
+ "UNRESOLVED at Dec-10 121.44: only source is gurufocus 18:14 ET 'rose 6.1% to 128.85' - a move over 6% needs a second "
+ 'independent source and none was found (6ix.com confirms the Dec-10 base only); next run should re-check. No move '
+ 'over 6% was booked, no 52-week range extended. HISTORY row 2026-12-11 refreshed in place with mop-up prices: mv '
+ '705717.93 -> 706960.46, unreal -56150.83 (-7.36%), net -49886.95. SPY/QQQ/10Y already booked by the 00:30 run - '
+ 'untouched. stockanalysis.com quote AND history caches were pre-close for all 23 names; Google Finance caches Sep-Oct '
+ 'old; financialcontent/stocknear caches 2025-old; chartmill and futunn JS-walled; technewsreel robots-blocked; '
+ 'investrade dead. || PREVIOUS ENTRY: Dec 12, 2026 09:32 Bangkok - AVGO DECIDE row (10 Dec) updated with earnings-call '
+ 'facts after a MarketBeat slide graded Useful: fiscal 2027 AI guidance $125bn (from $115bn); customer-financing '
+ 'exposure $1.5bn at 1 Nov, about $50bn expected at end of fiscal 2027 (two customers, one named: Anthropic); fiscal '
+ '2028 $230bn figure not restated; gross margin 73% -> about 71% guided. No price, holding, cash, budget or rule '
+ 'changed. || PREVIOUS ENTRY: Dec 12, 2026 ~01:25 UTC (00:30 UTC price-refresh job) - FRI 11 DEC CLOSES: 41 of 64 '
+ 'booked + SPY 705.36 / QQQ 640.57 + 10Y 4.88 (two dated post-close sources agree within 0.03: Longbridge 20:11 UTC '
+ "'NY close Friday Dec 11' 4.8831% -2.81bp; TheCompanyChronicle 16:50 ET 4.88 vs 4.93 Thu, Treasury par yield curve). "
+ 'Chip rebound on Broadcom beat-and-raise: Nasdaq +1.09%, S&P 500 +0.27%, Dow -0.31% (fool.com 4:43PM ET wrap + '
  "chipdispatch 00:31 UTC Dec-12 wrap tie). stockanalysis.com quote cache fresh only for NVDA (127.53, 'At close Dec 11 "
  "4:00 PM EST', prev close ties board 125.57); 26 closes from StockTitan 'closed at $X on December 11, 2026' overview "
  'pages (each prev-day value chain-tied to the Dec-10 board); 8 from gurufocus 22:0x-23:1x UTC post-close pieces (AMD '
@@ -9671,10 +9674,29 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
                  "the board's own investigation report (no date); any Commerce action on the Taiwan deliveries; "
                  'Commerce Secretary Lutnick at Senate Banking 17 Dec; any SEC warning of charges or Justice '
                  'Department step.',
-            'cond': 'APPROVED 10 Dec 2026 (Salee: "For now let say I follow those six") - SELL HALF (226 of 452) on '
-                    "the next US session, Day LIMIT, after 22:00 Bangkok, Market NASD, currency USD, ONLY ON SALEE'S "
-                    'WORD, if ANY of: (1) the SEC sends a Wells notice or brings charges against Nvidia or Mr Huang; '
-                    '(2) the Justice Department charges Nvidia or a serving officer; (3) Commerce suspends or '
+            'cond': 'UPDATE 15 Dec - CHINA SHIPMENT PAUSE, NO TRIGGER FIRED. Reuters (14 Dec, two unnamed sources) and '
+                    'CNBC (two unnamed sources) report that NVIDIA ITSELF told Chinese customers it is suspending '
+                    'shipments of four chips that comply with US export rules, including the L20, RTX Pro 5000 and RTX '
+                    'Pro 6000D, and cancelled small trial shipments of the RTX Pro 5500 planned for December. No '
+                    'reason and no end date were given. Nvidia has not commented; there is no company filing. TRIGGER '
+                    "3 (Commerce suspends or restricts Nvidia's export licences beyond a single customer): NOT FIRED - "
+                    'no government order, licence suspension or notice is reported. BUT on 14 Dec four senators '
+                    "(Warren, Kennedy, Banks, Kim) wrote to Commerce Secretary Lutnick asking him to 'immediately "
+                    "revoke or suspend all active export licenses' for Nvidia AI chips to China and to four South-East "
+                    'Asian countries, and to commit in writing before he testifies on 17 Dec. If Commerce does so, '
+                    'trigger 3 fires. TRIGGER 6 (guidance cut or margin guide below 70%): NOT FIRED - no guidance '
+                    'change reported; one outlet says the fourth-quarter forecast already excludes China data-centre '
+                    'revenue (not checked against the filing). SIZE: revenue from customers based in China and Hong '
+                    "Kong was $11.05bn in the quarter to 25 Oct 2026, about 9.5% of $115.84bn. The '$35bn' in social "
+                    'posts is the list value of RTX Pro 5500 orders by ByteDance, Alibaba and Tencent reported in '
+                    'October - not cancelled revenue. ALSO REPORTED (Financial Times via Stocktwits, not verified): '
+                    'extended payment terms for large customers - Amazon 364 days, Meta 90 days. Not a restatement, so '
+                    'trigger 4 is NOT FIRED; it is a question for the annual report. PRICE: $123.62 at the 14 Dec '
+                    'close (-3.07% on the day). Disclosure: Nvidia is a reported investor in Anthropic, which made '
+                    'Claude. || APPROVED 10 Dec 2026 (Salee: "For now let say I follow those six") - SELL HALF (226 of '
+                    '452) on the next US session, Day LIMIT, after 22:00 Bangkok, Market NASD, currency USD, ONLY ON '
+                    "SALEE'S WORD, if ANY of: (1) the SEC sends a Wells notice or brings charges against Nvidia or Mr "
+                    'Huang; (2) the Justice Department charges Nvidia or a serving officer; (3) Commerce suspends or '
                     "restricts Nvidia's export licences beyond a single customer; (4) a restatement, or PwC resigns or "
                     'does not give a clean opinion on the financial statements; (5) Mr Huang leaves again or the '
                     'general counsel leaves; (6) guidance is cut or gross margin is guided below 70%. These replace '
