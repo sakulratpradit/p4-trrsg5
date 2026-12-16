@@ -1,5 +1,22 @@
 # P4 price refresh — status
 
+**STILL BLOCKED after the 03:30 UTC mop-up run — NOT PUSHED. ACTION NEEDED FROM SALEE / THE MAIN SESSION: `sanity_check.py` hard-fails OPENAI's by-design `price: None`, so EVERY dashboard push is blocked until the gate gets the one-line exemption below. The board is frozen at Mon 14 Dec closes and will stay frozen through every scheduled run until the gate is amended.**
+
+## 03:30 UTC run (2026-12-16, mop-up)
+
+- **Run time (UTC):** 2026-12-16 03:32 → 03:45
+- **Trading date recorded:** none — **NOT PUSHED**, no data commit
+- **What it did:** pulled fresh (HEAD e3c15dd), rebuilt the page unchanged, ran the gate: it fails with exactly the 00:30 blocker — `X OPENAI BAD PRICE None` — on a build with zero edits, proving the block is structural, not data-driven.
+- **Why no prices were fetched:** the same safety principle that stopped the 00:30 run from editing its own oversight gate applies to this run; with the gate unfixable from inside a scheduled job, no build can ship, and all 65 Tue-15-Dec closes are already recorded in full in the table below (00:30 run). Re-fetching them into an unpushable working tree would add nothing — a fresh session clones from scratch.
+- **Prices changed:** 0 shipped. 65/65 Dec-15 closes remain available below for the main session to re-verify and book.
+- **Unresolved tickers:** n/a this run (no fetch pass). From the 00:30 run: none of the 65; SPY alone unresolved.
+- **Blocker verbatim:** `X OPENAI BAD PRICE None -- must be a positive number / RESULT: BLOCKED`
+- **What the main session should do:** apply the suggested patch below to `src/sanity_check.py` (price None in BOTH builds → WARN, not FAIL), then either re-run the price job or book the Dec-15 closes from the table below after spot-checking a few against live sources. The staleness badges on the page are correctly showing Dec-14 ages meanwhile.
+
+---
+
+## 00:30 UTC run (original report)
+
 **BLOCKED - BUILD NOT PUSHED: sanity gate fails on OPENAI (price None by design); the gate needs a one-line exemption that this scheduled run was not permitted to make. ACTION NEEDED FROM THE MAIN SESSION — see "Blocker" below. All 65 closes WERE resolved and are listed in full at the bottom so nothing is lost.**
 
 - **Run time (UTC):** 2026-12-16 00:33 → ~02:20 (00:30 UTC price-refresh job)
