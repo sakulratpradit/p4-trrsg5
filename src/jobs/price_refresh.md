@@ -317,12 +317,5 @@ Claude is made by Anthropic. The stock ANT carries `ng: 1` in STOCKS, and every 
 - Analysts' targets may be quoted in the `ngn` note as third-party figures, with the date.
 - The same no-view rule covers OpenAI and other companies whose main business is competing AI models.
 
-## OPENAI is private and facts-only - never priced, never graded
-OpenAI is on the board as `OPENAI` (not a real ticker) with `ng: 1`, `price: None`, `pxd: None`, `ex: None`.
-- The price job SKIPS it: there is no price to find. Do not count it in "N of N closes booked", and never invent a price or a market cap for it.
-- OpenAI is the direct competitor of Anthropic, which made Claude. The ANT rule above applies in full: published facts only, no fair value, analysts' count, price line, budget, score, rank or view.
-- Update its `ngn` note and its Schedule row when a dated fact appears: a public S-1, the funding-round close, a listing date, exchange and ticker.
-- If it lists, replace `OPENAI` with the real ticker everywhere (STOCKS, POS, M3, PLINES, ipo_data.py, the OVERVIEW block in index.html, the Schedule row), set `ex`, and start booking the price. `ng: 1` stays.
-
 ## TSLA is graded normally
 Tesla was added on 15 Dec 2026 as an ordinary watch stock. When Claude gives a view on it, disclose that Tesla is led by Mr Musk, whose SpaceX AI unit competes with Anthropic.

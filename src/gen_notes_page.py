@@ -103,6 +103,49 @@ def rules_html():
     path=os.path.join(HERE,'rules_sheet.html')
     return open(path,encoding='utf-8').read() if os.path.exists(path) else ''
 
+def decisions_html():
+    """Every approval / standing decision (P.APPROVALS). The page hides the last month, which the dashboard shows."""
+    out = ['<div class="card method"><h2>Decision history</h2><p>Approvals and standing decisions older than one month. '
+           'Newer ones are on the <a href="index.html">dashboard</a> Overview and move here by themselves.</p>']
+    for a in reversed(P.APPROVALS):
+        out.append('<div class="dec" data-d="%s"><h3>%s</h3><p class="by">%s</p><p>%s</p><table><tr><th>Item</th><th>What was decided</th><th>Due</th></tr>'
+                   % (a['d'], a['title'], a['by'], a['why']))
+        for i in a['items']:
+            out.append('<tr><td><b>%s</b></td><td>%s</td><td>%s</td></tr>' % (i['k'], i['text'], i.get('due') or '-'))
+        out.append('</table>')
+        if a.get('after'):
+            out.append('<p><b>What happened next:</b> %s</p>' % a['after'])
+        out.append('</div>')
+    out.append('</div>')
+    return ''.join(out)
+
+
+def risk_html():
+    """Risk sensitivity panel, moved off the dashboard 16 Dec 2026. Data: P.RISK (jobs/risk_sensitivity.py, monthly)."""
+    R = P.RISK
+    n = lambda v, d=2, s='': '-' if v is None else ('%.*f' % (d, v)) + s
+    sg = lambda v, d=2, s='': '-' if v is None else ('%+.*f' % (d, v)) + s
+    out = ['<div class="card method"><h2>Risk sensitivity</h2><p>How much our holdings move when the S&amp;P 500 or the 10-year yield moves. '
+           'Daily closes %s to %s (%s days), calculated %s, refreshed monthly.</p>' % (R['from'], R['to'], R['days'], R['asof'])]
+    out.append('<table><tr><th>Portfolio beta</th><th>Bad-day beta</th><th>Rate effect per +0.10 pt</th><th>10-year used</th></tr>'
+               '<tr><td><b>%s</b></td><td><b>%s</b></td><td><b>%s</b></td><td>%s</td></tr></table>'
+               % (n(R['beta']), n(R['downBeta']), sg(R['rate'], 2, '%'), n(R['ust10'], 2, '%')))
+    out.append('<p><b>Beta 1.5</b> = when the S&amp;P 500 moves 1%, the stock has typically moved 1.5% the same way. <b>Bad-day beta</b> = the same, only on days the S&amp;P 500 fell. '
+               '<b>Rate</b> = % move per +0.10 point in the 10-year yield, market held constant. <b>Fit</b> = how much of the daily moves the S&amp;P 500 explains. '
+               'These describe the past, they do not predict prices.</p>')
+    out.append('<h3>Scenarios on $%s</h3><table><tr><th>Scenario</th><th>Est. change</th><th>Dollars</th></tr>' % format(R['holdUSD'], ','))
+    for s in R['scen']:
+        out.append('<tr><td>S&amp;P 500 %+g%%%s</td><td class="%s">%+.1f%%</td><td>%s$%s</td></tr>'
+                   % (s['spx'], ', 10-year +%g pt' % s['ust'] if s['ust'] else '', 'neg' if s['pct'] < 0 else 'pos', s['pct'], '-' if s['usd'] < 0 else '+', format(abs(s['usd']), ',')))
+    out.append('</table><h3>By stock</h3><div style="overflow-x:auto"><table><tr><th>Stock</th><th>Weight</th><th>Beta</th><th>Bad-day beta</th><th>Rate</th><th>Volatility</th><th>Fit</th><th>Days</th><th>Confidence</th></tr>')
+    for r in R['rows']:
+        conf = '-' if r['beta'] is None else ('fair' if r['n'] >= 30 and (r['r2'] or 0) >= 15 else 'low')
+        pc = lambda v: '-' if v is None else '%s%%' % v
+        out.append('<tr>' + ''.join('<td>%s</td>' % c for c in ('<b>%s</b>' % r['t'], n(r['w'], 1, '%'), n(r['beta']), n(r['downBeta']), sg(r['rate'], 2, '%'), pc(r['vol']), pc(r['r2']), r['n'], conf)) + '</tr>')
+    out.append('</table></div><p>\u26a0\ufe0f %s</p></div>' % R['note'])
+    return ''.join(out)
+
+
 def _ov(v):
     """Company overview record; tolerates the older plain-string format."""
     if isinstance(v, str):
@@ -167,7 +210,7 @@ def build(out_path):
         })
     fups = [{'t': f[0], 'type': f[1], 'text': f[2], 'raised': f[3]} for f in FOLLOW_UPS]
     today = datetime.date.today().strftime('%b %d, %Y')
-    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html(), 'nvda': nvda_html(), 'ant': ant_html(), 'hy': hyspread_html()},
+    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'decisions': decisions_html(), 'risk': risk_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html(), 'nvda': nvda_html(), 'ant': ant_html(), 'hy': hyspread_html()},
                       ensure_ascii=False).replace('</', '<\\/')
 
     page = """<!doctype html>
@@ -251,6 +294,8 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
     <div class="chip warn" data-f="warn">⚠ Red flags</div>
     <div class="chip" data-f="fup">Open follow-ups</div>
     <div class="chip" data-f="method">How we rank stocks</div>
+    <div class="chip" data-f="decisions">Decision history</div>
+    <div class="chip" data-f="risk">Risk sensitivity</div>
     <div class="chip" data-f="agenda">10 Dec agenda</div>
     <div class="chip" data-f="layers">AI layers: who sells what</div>
     <div class="chip" data-f="macro">MACRO</div>
@@ -319,6 +364,13 @@ function render(){
   const term = q.value.trim().toUpperCase();
   back.style.display='none';
   if(filter==='method'){ out.innerHTML = DATA.method; return; }
+  if(filter==='decisions'){
+    out.innerHTML = DATA.decisions;
+    const cut = new Date(); cut.setHours(0,0,0,0); cut.setMonth(cut.getMonth()-1);   /* same cut-off as renderApprovals in index.html */
+    out.querySelectorAll('.dec').forEach(e => { if(new Date(e.dataset.d+'T00:00:00') >= cut) e.remove(); });
+    return;
+  }
+  if(filter==='risk'){ out.innerHTML = DATA.risk; return; }
   if(filter==='agenda'){ out.innerHTML = DATA.agenda; return; }
   if(filter==='layers'){ out.innerHTML = DATA.layers; return; }
   if(filter==='macro'){ out.innerHTML = DATA.macro; return; }
@@ -370,7 +422,9 @@ document.querySelectorAll('.chip').forEach(c=>c.addEventListener('click', ()=>{
   document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));
   c.classList.add('on'); filter=c.dataset.f; render();
 }));
-render();
+/* links such as notes.html#decisions open that chip */
+const openHash = () => { const c=[...document.querySelectorAll('.chip')].find(x=>x.dataset.f===location.hash.slice(1)); if(c) c.click(); };
+render(); openHash(); window.addEventListener('hashchange', openHash);
 </script>
 </body>
 </html>"""
