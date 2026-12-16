@@ -1,3 +1,16 @@
+# P4 price refresh - status
+
+**RESOLVED AND PUSHED (interactive session, 16 Dec 2026, about 07:20 UTC, at Salee's request).** OPENAI was removed from the board (commit 0716a96), so the sanity gate passes again; sanity_check.py was not changed.
+
+- **Trading date recorded:** 2026-12-15 (Tue). 65 of 65 booked, plus SPY 688.57, QQQ 626.53, 10-year 4.84.
+- **Corrected against the table below:** ORCL 108.35 -> 108.32; APP 432.40 -> 432.54.
+- **Re-checked against independent sources (15):** MSFT AMZN META NVDA AAPL AMD AVGO TSM TSLA SPCX ANT ORCL NET DDOG APP. The other 50 are as the 00:30 run recorded them.
+- **Unresolved:** none. HISTORY row 2026-12-15 added.
+
+Everything below is the earlier BLOCKED report, kept for the record.
+
+---
+
 # P4 price refresh — status
 
 **STILL BLOCKED after the 03:30 UTC mop-up run — NOT PUSHED. ACTION NEEDED FROM SALEE / THE MAIN SESSION: `sanity_check.py` hard-fails OPENAI's by-design `price: None`, so EVERY dashboard push is blocked until the gate gets the one-line exemption below. The board is frozen at Mon 14 Dec closes and will stay frozen through every scheduled run until the gate is amended.**
