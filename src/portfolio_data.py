@@ -3,25 +3,37 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 17, 2026 ~02:20 UTC (00:30 UTC price-refresh job) - TUE 16 DEC CLOSES: 63 of 65 booked + SPY 696.15 + QQQ 638.94 '
- '(beinsure.com Dec-16 piece, +1.98% ties prev 626.53 exactly) + 10Y 4.90 (two dated post-close sources within 0.03: '
- 'ceoeconomy 5:30 PM ET close report 4.90 +6bp; AP/Yahoo market wrap ticker 4.8950). Chip rally on US-China trade '
- 'hopes and the Micron-Apple $8.5bn deal: S&P 500 6,974.08 +1.17%, Dow +0.43%, Nasdaq +1.48%, SOX +6%, VIX 23.48. '
- 'stockanalysis.com quote AND history pages served pre-close stored copies for every name tried - closes booked from '
- "dated independent sources, each chain-tied to the Dec-15 board: 23 StockTitan company/overview pages 'closed at $X "
- "on December 16, 2026' (17:14-19:25 EST); 8 pro.thestreet.com quotes 'Dec 16, 4:00 PM ET' (PLTR PANW NFLX APP ETN TER "
- 'GLW HOOD); 9 fool.com 4:55 PM ET wrap widgets (ANT SPCX AAPL AMZN MSFT NVDA TSLA META MU); 3 pro.stockalarm.io '
- "quotes 'Dec 16, 4:00 PM ET' with sane OHLC (AMAT CDNS TSM, FN too); LHX+CIEN+V from "
- "thestreet/kalshi/stocktitan-charts dated pages; CRWD massive.com 'At close' Dec 16; ISRG coindesk 4:00 PM ET quote "
- '(chain-tie exact, no calendar date printed - flagged). ALL 21 moves over 6% second-sourced '
- '(fool/sedaily/beinsure/longbridge/247wallst percent tables, unusualwhales+gurufocus intraday pieces, and Robinhood '
- 'Dec-16 session pages whose ranges bracket each close): AMD +9.30 MU +7.88 SNDK +11.87 STX +11.14 MPWR +7.99 LRCX '
- '+7.94 ARM +9.17 KLAC +6.18 MRVL +6.70 LITE +7.72 CRDO +9.87 GEV +8.63 VRT +7.67 TSEM +11.30 ANET +7.16 ALAB +10.44 '
- 'GLW +6.55 TER +9.07 FN +10.65 BE +7.78 CIEN +13.66 -> gate run with --allow for each. TWO UNRESOLVED, left at Dec-15 '
- 'closes with pxd 2026-12-15 (every page tried was a stale stored copy; 03:30 mop-up to re-check): GE, NET. CAVEATS '
- 'for the next run: SPY 696.15 is SINGLE-SOURCED (marketchameleon.com after-hours page, close dated Dec 16, AH VWAP '
- '696.38 consistent; schwab 3:28 PM intraday 697.89 brackets) - verify and correct against a second source; GLW '
- 'prev-close vendor variant (thestreet/massive print prev 99.16 vs board 99.10); CIEN close 279.37 from '
+ASOF = ('Dec 17, 2026 ~03:45 UTC (03:30 UTC price-refresh mop-up job) - WED 16 DEC CLOSES, REMAINING 2 of 2 BOOKED; ALL 65 '
+ 'TICKERS NOW DATED 2026-12-16 (note: the 00:30 entry mislabeled 16 Dec as TUE; it was Wednesday). GE 320.20 -2.72% '
+ "(StockTitan charts page: 'GE regular close for Dec 16, 2026 $320.20, change -2.72%'; implied prev 329.15 ties the "
+ "board's Dec-15 print exactly; the page's own 'Prev close' field misprints 320.20 - flagged, chain-tie trusted). NET "
+ "348.51 +1.45% (StockTitan overview: 'closed at $348.51 on December 16, 2026', printed prev 343.54 ties the board "
+ 'exactly). Both under the 6% gate; no 52-week range moved; HISTORY row 2026-12-16 unchanged (GE and NET are '
+ 'watch-only, no shares). SPY/QQQ CAVEAT RESOLVED: everhint.com Market Snapshot Daily Wrap Dec 16 (published 4:05 PM '
+ 'ET close) prints SPY 696.02 +1.08% and QQQ 638.84 +1.96% - an independent dated source placing both within 0.02% of '
+ 'the booked 696.15 / 638.94; the 10-13 cent gaps read as 4:00 PM last-trade vs closing-auction variance, so the '
+ 'booked auction prints (marketchameleon dated close; beinsure +1.98% exact prev tie) are KEPT. stockanalysis.com '
+ 'quote AND history pages were still stale stored copies for GE (Nov 20 / Oct 27), NET (Dec 11) and SPY (Dec 11). '
+ 'Still open for a later run: GLW prev-close vendor variant (99.16 vs 99.10) and CIEN 279.37 kalshi vendor variant / '
+ 'unidentified gap-up driver, both from the 00:30 entry. || PREVIOUS ENTRY: Dec 17, 2026 ~02:20 UTC (00:30 UTC '
+ 'price-refresh job) - TUE 16 DEC CLOSES: 63 of 65 booked + SPY 696.15 + QQQ 638.94 (beinsure.com Dec-16 piece, +1.98% '
+ 'ties prev 626.53 exactly) + 10Y 4.90 (two dated post-close sources within 0.03: ceoeconomy 5:30 PM ET close report '
+ '4.90 +6bp; AP/Yahoo market wrap ticker 4.8950). Chip rally on US-China trade hopes and the Micron-Apple $8.5bn deal: '
+ 'S&P 500 6,974.08 +1.17%, Dow +0.43%, Nasdaq +1.48%, SOX +6%, VIX 23.48. stockanalysis.com quote AND history pages '
+ 'served pre-close stored copies for every name tried - closes booked from dated independent sources, each chain-tied '
+ "to the Dec-15 board: 23 StockTitan company/overview pages 'closed at $X on December 16, 2026' (17:14-19:25 EST); 8 "
+ "pro.thestreet.com quotes 'Dec 16, 4:00 PM ET' (PLTR PANW NFLX APP ETN TER GLW HOOD); 9 fool.com 4:55 PM ET wrap "
+ "widgets (ANT SPCX AAPL AMZN MSFT NVDA TSLA META MU); 3 pro.stockalarm.io quotes 'Dec 16, 4:00 PM ET' with sane OHLC "
+ "(AMAT CDNS TSM, FN too); LHX+CIEN+V from thestreet/kalshi/stocktitan-charts dated pages; CRWD massive.com 'At close' "
+ 'Dec 16; ISRG coindesk 4:00 PM ET quote (chain-tie exact, no calendar date printed - flagged). ALL 21 moves over 6% '
+ 'second-sourced (fool/sedaily/beinsure/longbridge/247wallst percent tables, unusualwhales+gurufocus intraday pieces, '
+ 'and Robinhood Dec-16 session pages whose ranges bracket each close): AMD +9.30 MU +7.88 SNDK +11.87 STX +11.14 MPWR '
+ '+7.99 LRCX +7.94 ARM +9.17 KLAC +6.18 MRVL +6.70 LITE +7.72 CRDO +9.87 GEV +8.63 VRT +7.67 TSEM +11.30 ANET +7.16 '
+ 'ALAB +10.44 GLW +6.55 TER +9.07 FN +10.65 BE +7.78 CIEN +13.66 -> gate run with --allow for each. TWO UNRESOLVED, '
+ 'left at Dec-15 closes with pxd 2026-12-15 (every page tried was a stale stored copy; 03:30 mop-up to re-check): GE, '
+ 'NET. CAVEATS for the next run: SPY 696.15 is SINGLE-SOURCED (marketchameleon.com after-hours page, close dated Dec '
+ '16, AH VWAP 696.38 consistent; schwab 3:28 PM intraday 697.89 brackets) - verify and correct against a second '
+ 'source; GLW prev-close vendor variant (thestreet/massive print prev 99.16 vs board 99.10); CIEN close 279.37 from '
  'kalshi.com/stocks (its prev 245.60 vs board 245.79, a vendor variant; Robinhood Dec-16 range 254.25-282.83 brackets '
  'the close and its open 258.44 confirms the gap up; the driver was not identified this run). ANT hi52 extends 129.22 '
  '-> 131.40; no other 52-week range moved (NVDA lo52 stays 119.22 from 15 Dec). || PREVIOUS ENTRY: Dec 16, 2026 14:14 '
@@ -1825,7 +1837,7 @@ STOCKS = [{'an': 37,
   'epsG': None,
   'ex': 'NYSE',
   'fcfB': 0.32,
-  'fpe': 231.97,
+  'fpe': 235.33,
   'fqd': '2026-09-30',
   'fvAvg': 357.16,
   'fvMax': 500,
@@ -1836,21 +1848,21 @@ STOCKS = [{'an': 37,
   'hi52': 384.01,
   'jan2': 182.78,
   'lo52': 158.83,
-  'mcapB': 121.96,
+  'mcapB': 123.72,
   'name': 'Cloudflare',
   'pe': None,
-  'peg': 4.66,
+  'peg': 4.73,
   'pm': -8.75,
-  'price': 343.54,
-  'ps': 44.67,
-  'pxd': '2026-12-15',
+  'price': 348.51,
+  'ps': 45.32,
+  'pxd': '2026-12-16',
   'r40': 37.8,
   'revB': 2.73,
   'revG': 26.06,
   'roe': -16.3,
   'roi': -2.51,
   't': 'NET',
-  'yr': {'2026': {'c': 343.54, 'cd': '2026-12-15', 'o': 182.78}},
+  'yr': {'2026': {'c': 348.51, 'cd': '2026-12-16', 'o': 182.78}},
   'ipo': {'k': 'ipo', 'd': '2019-09-13', 'p': 15.0, 'f': 1, 'v': 1}},
  {'an': 10,
   'ath': 241.82,
@@ -2328,7 +2340,7 @@ STOCKS = [{'an': 37,
   'epsG': 15.62,
   'ex': 'NYSE',
   'fcfB': 8.02,
-  'fpe': 37.04,
+  'fpe': 36.03,
   'fvAvg': 386.43,
   'fvMax': 431,
   'fvMin': 350,
@@ -2338,21 +2350,21 @@ STOCKS = [{'an': 37,
   'hi52': 388.84,
   'jan2': None,
   'lo52': 263.8,
-  'mcapB': 341.5,
+  'mcapB': 332.21,
   'name': 'GE Aerospace',
-  'pe': 37.96,
-  'peg': 2.36,
+  'pe': 36.93,
+  'peg': 2.3,
   'pm': 17.31,
-  'price': 329.15,
-  'ps': 6.49,
-  'pxd': '2026-12-15',
+  'price': 320.2,
+  'ps': 6.32,
+  'pxd': '2026-12-16',
   'r40': 34.9,
   'revB': 52.58,
   'revG': 19.63,
   'roe': 50.16,
   'roi': 31.83,
   't': 'GE',
-  'yr': {'2026': {'c': 329.15, 'cd': '2026-12-15', 'o': None}},
+  'yr': {'2026': {'c': 320.2, 'cd': '2026-12-16', 'o': None}},
   'ipo': {'k': 'old', 'd': '1892', 'p': None, 'f': None, 'v': 0, 'n': 'listed since 1892; no IPO price on record'}},
  {'an': 7,
   'ath': 1005.68,
@@ -6102,7 +6114,7 @@ M3 = {'AAPL': {'de': 0.78, 'ev': 29.84, 'pfcf': 33.59},
  'FN': {'de': 0.0, 'ev': 19.62, 'pfcf': None},
  'FSLR': {'de': 0.02, 'ev': 7.1, 'pfcf': 10.44},
  'FTNT': {'de': 0.36, 'ev': 49.52, 'pfcf': 39.73},
- 'GE': {'de': 1.16, 'ev': 26.34, 'pfcf': 41.56},
+ 'GE': {'de': 1.16, 'ev': 26.34, 'pfcf': 40.43},
  'GEV': {'de': 0.28, 'ev': 52.98, 'pfcf': 13.58},
  'GLW': {'de': 0.71, 'ev': 27.77, 'pfcf': 42.83},
  'GOOGL': {'de': 0.19, 'ev': 21.91, 'pfcf': 166.95},
@@ -6118,7 +6130,7 @@ M3 = {'AAPL': {'de': 0.78, 'ev': 29.84, 'pfcf': 33.59},
  'MRVL': {'de': 0.26, 'ev': 43.7, 'pfcf': 76.84},
  'MSFT': {'de': 0.29, 'ev': 20.32, 'pfcf': 51.21},
  'MU': {'de': 0.04, 'ev': 8.49, 'pfcf': 18.34},
- 'NET': {'de': 3.03, 'ev': None, 'pfcf': 332.01},
+ 'NET': {'de': 3.03, 'ev': None, 'pfcf': 336.81},
  'NFLX': {'de': 0.6, 'ev': 17.53, 'pfcf': 21.22},
  'NVDA': {'de': 0.12, 'ev': 25.19, 'pfcf': 20.08},
  'ORCL': {'de': 1.65, 'ev': 10.24, 'pfcf': None},
