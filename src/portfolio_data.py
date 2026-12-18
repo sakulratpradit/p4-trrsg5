@@ -3,33 +3,53 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 18, 2026 ~04:15 UTC (03:30 UTC price-refresh mop-up job) - THU 17 DEC CLOSES, 14 of 16 REMAINING BOOKED; 63 of '
- '65 now dated 2026-12-17. stockanalysis.com quote AND history pages again served stale stored copies for every name '
- 'tried (quotes Nov 6-Dec 11; history Oct 26-Dec 12); Google Finance caches Sep-Oct old; fool widgets pre-close. '
- "Closes from dated post-close sources, each chain-tied to the Dec-16 board: 7 gurufocus 16:4x-19:2x ET 'On December "
- "17, 2026 ... rose x% to $y' pieces (FSLR 148.21 +5.5, CGNX 49.19 +3.8, CEG 268.03 +6.4, FN 393.01 +8.8, TSEM 150.73 "
- "+9.9, STRL 318.27 +6.4, BWXT 133.09 +3.5); KTOS 32.59 +3.36% (gurufocus summary quote '04:00 PM EST', page updated "
- 'Dec 17 4:26 PM ET, chain-tie exact); tradingeconomics dated-Dec/17 post-close pages: V 423.64 +1.12% (retrieved '
- '02:36 UTC Dec 18; baseballnewssource midday piece prints prev close 418.96, ties board), PANW 465.99 +2.35% (ties '
- 'the quantisnow FAQ close 465.99 from the 00:30 caveat - resolved), NFLX 60.48 +1.48%, SNDK caveat below; SE 71.93 '
- "+1.04% (indmoney 'as on December 18, 2026 at 2:29 am IST' = 4:59 PM ET, prev 71.19 ties); ISRG 410.22 +0.75% "
- "(foxbusiness 'Last Updated Dec 17, 2026, 4:00 PM EDT' Closed-Market quote, prev 407.17 ties board; gurufocus 3:59 PM "
- '409.90 +0.67% brackets). ALL 5 moves over 6% second-sourced -> gate run with --allow: CEG +6.36 (gurufocus + '
- "tradingeconomics peers-table 268.03 +6.36% Dec/17 - the 00:30 run's missing independent source, resolved), FN +8.75 "
- '(gurufocus + foxbusiness 4:00PM Closed +31.69/+8.77% -> 393.04/05, booked gurufocus 393.01), TSEM +9.94 (gurufocus + '
- "stockscan.io 'latest close 150.73 as of December 17' exact), STRL +6.39 (gurufocus + tgmcharts 'Delayed quote: Dec "
- "17, 2026, 4:00 PM EST' 318.27 exact), AVAV +8.47 (stockscan 133.92 +8.47% Dec 17 + tradingeconomics 133.92 +8.47% "
- 'Dec/17 exact; also resolves the 00:30 FSLR-style gap - FSLR itself booked 148.21: gurufocus +5.5% chain-ties AND '
- "equals the 00:30 run's heygotrade 'Dec 17 close' print, inside the session high 148.25; the Robinhood 147.00 was "
- 'AH-tainted). TWO UNRESOLVED, left at Dec-16 closes with pxd 2026-12-16: SNDK (dated sources conflict - '
- 'tradingeconomics Dec/17 97.59 +6.06% vs statmuse/247wallst widget 96.55 +4.93% both UNDATED, intraday prints '
- '95.33-97.59 bounce; move over 6% with no clean second source - not booked) and LHX (no dated Dec-17 source found: '
- 'gurufocus summary errored, tradingeconomics copy Dec 15, foxbusiness copy Dec 16 256.38 (note: 4c below board '
- '256.42), financialcontent Oct 30). HISTORY row 2026-12-17 refreshed in place with mop-up prices (7 held names '
- 'updated: FSLR CGNX AVAV ISRG V PANW CEG). No 52-week range moved. SPY/QQQ/10Y already booked by the 00:30 run - '
- 'untouched; GATE WATCH 10Y 4.98 stands. Not a month-end run - BENCH month-ends untouched. || PREVIOUS ENTRY: Dec 18, '
- '2026 ~01:20 UTC (00:30 UTC price-refresh job) - THU 17 DEC CLOSES: 49 of 65 booked + SPY 719.14 +3.30% / QQQ 667.39 '
- '+4.45% (unusualwhales market-close article 4:23 PM EST prints both, its 5:32 PM EST gamma note repeats them; '
+ASOF = ('Dec 18, 2026 ~04:40 UTC (earnings-refresh job) - MU FISCAL Q1 2027 REFRESHED (reported 17 Dec AMC; quarter ended '
+ '2026-12-03, fqd set): TTM now rev 183.16B (+332.9% yoy-TTM), GAAP EPS 110.92 (+954.4%), gm 84.64, pm 69.31, FCF '
+ '90.98B (OCF 129.5B - gross capex 38.5B), net capex 34.59B, r40 382.6 (lower-of-two: FCF-margin 49.7), roe 104.48 '
+ '(avg equity), pe 7.75 / ps 5.30 at the board price 859.81 (price/mcapB untouched - the Dec-17 regular close; the -4% '
+ 'to -8% after-hours move on the print is for the price job); M3 de 0.03, EV/EBITDA 5.50 (EV 856.7B / EBITDA 155.9B '
+ 'incl D&A-TTM 9.9B), p/FCF 10.67. Sources: Q1 FY27 press release (stocktitan copy: rev 63,613, GAAP GM 86.7%, OI '
+ '52,763, NI 47,211, dil EPS 41.19, OCF 48,248, net capex 11,733, adj FCF 36,515, cash+inv 119.13B, debt 4,744, equity '
+ '184,197, D&A 2,595), Q1 FY26 release globenewswire (rev 13,643, GP 7,646, OI 6,136, NI 5,240, EPS 4.60, equity '
+ '58,806), FY26 8-K sec.gov (D&A 9,503, OCF 89,675, net capex 27,367), Q1 FY25 8-K sec.gov (rev 8,709, EPS 1.67), '
+ 'stockanalysis annual table (FY26/FY25 totals). ONE-OFF FLAGGED: GAAP EPS 41.19 ABOVE adj 39.93 because a $1,537m '
+ 'gain on equity investments sits in GAAP NI (~$1.34/sh); NI still below OI, underlying adj EPS 39.93 vs consensus '
+ '38.44 - a clean beat; guide F2Q27 rev $68.0B +/-1.5 vs prior $61.5B, adj EPS $43.50 +/-1.00; buyback authorization '
+ '+$36B. CARRY-OVER for the next run: (1) an/fvAvg/fvMin/fvMax/fvd LEFT at 2026-12-11 - no post-print consolidation '
+ 'published yet (stockanalysis forecast copy is Dec 10: 49an/1421/361/3000, pre-print; beinsure 17 Dec FactSet '
+ 'consolidation 55 cover / avg 1,468 is also pre-print targets by its own caveat) - re-read targets when pages '
+ 'refresh; (2) fpe 4.87 kept - implied fwd EPS 176.5 matches the pre-print F2027 consensus ~176 (beinsure), post-print '
+ 'consensus not yet published; (3) peg 0.06 and roi 93.42 kept - both are statistics-page-sourced and every copy '
+ 'served is pre-print (Dec 12). Staleness sweep: calendar for 17 Dec checked (BMO ACN/CTAS/FDS/KMX/IA, AMC '
+ 'MU/AVO/SCHL/OTLK) - no other board name reported since the 17 Dec run; 8 pre-fqd-era names remain (META TSM LRCX '
+ 'SPCX ISRG BE NFLX GE - fill when next touched). Not Saturday - no fair-value sweep. ANT untouched (facts-only). || '
+ 'PREVIOUS ENTRY: Dec 18, 2026 ~04:15 UTC (03:30 UTC price-refresh mop-up job) - THU 17 DEC CLOSES, 14 of 16 REMAINING '
+ 'BOOKED; 63 of 65 now dated 2026-12-17. stockanalysis.com quote AND history pages again served stale stored copies '
+ 'for every name tried (quotes Nov 6-Dec 11; history Oct 26-Dec 12); Google Finance caches Sep-Oct old; fool widgets '
+ "pre-close. Closes from dated post-close sources, each chain-tied to the Dec-16 board: 7 gurufocus 16:4x-19:2x ET 'On "
+ "December 17, 2026 ... rose x% to $y' pieces (FSLR 148.21 +5.5, CGNX 49.19 +3.8, CEG 268.03 +6.4, FN 393.01 +8.8, "
+ "TSEM 150.73 +9.9, STRL 318.27 +6.4, BWXT 133.09 +3.5); KTOS 32.59 +3.36% (gurufocus summary quote '04:00 PM EST', "
+ 'page updated Dec 17 4:26 PM ET, chain-tie exact); tradingeconomics dated-Dec/17 post-close pages: V 423.64 +1.12% '
+ '(retrieved 02:36 UTC Dec 18; baseballnewssource midday piece prints prev close 418.96, ties board), PANW 465.99 '
+ '+2.35% (ties the quantisnow FAQ close 465.99 from the 00:30 caveat - resolved), NFLX 60.48 +1.48%, SNDK caveat '
+ "below; SE 71.93 +1.04% (indmoney 'as on December 18, 2026 at 2:29 am IST' = 4:59 PM ET, prev 71.19 ties); ISRG "
+ "410.22 +0.75% (foxbusiness 'Last Updated Dec 17, 2026, 4:00 PM EDT' Closed-Market quote, prev 407.17 ties board; "
+ 'gurufocus 3:59 PM 409.90 +0.67% brackets). ALL 5 moves over 6% second-sourced -> gate run with --allow: CEG +6.36 '
+ "(gurufocus + tradingeconomics peers-table 268.03 +6.36% Dec/17 - the 00:30 run's missing independent source, "
+ 'resolved), FN +8.75 (gurufocus + foxbusiness 4:00PM Closed +31.69/+8.77% -> 393.04/05, booked gurufocus 393.01), '
+ "TSEM +9.94 (gurufocus + stockscan.io 'latest close 150.73 as of December 17' exact), STRL +6.39 (gurufocus + "
+ "tgmcharts 'Delayed quote: Dec 17, 2026, 4:00 PM EST' 318.27 exact), AVAV +8.47 (stockscan 133.92 +8.47% Dec 17 + "
+ 'tradingeconomics 133.92 +8.47% Dec/17 exact; also resolves the 00:30 FSLR-style gap - FSLR itself booked 148.21: '
+ "gurufocus +5.5% chain-ties AND equals the 00:30 run's heygotrade 'Dec 17 close' print, inside the session high "
+ '148.25; the Robinhood 147.00 was AH-tainted). TWO UNRESOLVED, left at Dec-16 closes with pxd 2026-12-16: SNDK (dated '
+ 'sources conflict - tradingeconomics Dec/17 97.59 +6.06% vs statmuse/247wallst widget 96.55 +4.93% both UNDATED, '
+ 'intraday prints 95.33-97.59 bounce; move over 6% with no clean second source - not booked) and LHX (no dated Dec-17 '
+ 'source found: gurufocus summary errored, tradingeconomics copy Dec 15, foxbusiness copy Dec 16 256.38 (note: 4c '
+ 'below board 256.42), financialcontent Oct 30). HISTORY row 2026-12-17 refreshed in place with mop-up prices (7 held '
+ 'names updated: FSLR CGNX AVAV ISRG V PANW CEG). No 52-week range moved. SPY/QQQ/10Y already booked by the 00:30 run '
+ '- untouched; GATE WATCH 10Y 4.98 stands. Not a month-end run - BENCH month-ends untouched. || PREVIOUS ENTRY: Dec '
+ '18, 2026 ~01:20 UTC (00:30 UTC price-refresh job) - THU 17 DEC CLOSES: 49 of 65 booked + SPY 719.14 +3.30% / QQQ '
+ '667.39 +4.45% (unusualwhales market-close article 4:23 PM EST prints both, its 5:32 PM EST gamma note repeats them; '
  'everhint 4:05 PM ET wrap prints 719.01 / 667.43, within 0.02% - auction prints kept per the 16-Dec precedent; '
  "chronicle +3.30% SPY ties) + 10Y 4.98 (two dated post-close sources within 0.03: Longbridge 'at the New York close "
  "on Thursday (December 17)' 4.9772 +7.42bp; babypips 22:18 UTC approx-close table 4.995 +9.2bp from 4.903). GATE "
@@ -909,33 +929,34 @@ STOCKS = [{'an': 37,
  {'an': 29,
   'ath': 1255.0,
   'budget': 51000,
-  'capexB': 27.37,
-  'eps': 74.33,
-  'epsG': 879.3,
+  'capexB': 34.59,
+  'eps': 110.92,
+  'epsG': 954.4,
   'ex': 'NASDAQ',
-  'fcfB': 58.96,
+  'fcfB': 90.98,
   'fpe': 4.87,
+  'fqd': '2026-12-03',
   'fvAvg': 1405.58,
   'fvMax': 3000,
   'fvMin': 300,
   'fvd': '2026-12-11',
   'g': 3,
-  'gm': 80.72,
+  'gm': 84.64,
   'hi52': 1255.0,
   'jan2': 295.13,
   'lo52': 103.38,
   'mcapB': 971.08,
   'name': 'Micron Technology',
-  'pe': 11.57,
+  'pe': 7.75,
   'peg': 0.06,
-  'pm': 63.8,
+  'pm': 69.31,
   'price': 859.81,
-  'ps': 7.29,
+  'ps': 5.3,
   'pxd': '2026-12-17',
-  'r40': 300.6,
-  'revB': 133.19,
-  'revG': 256.3,
-  'roe': 88.26,
+  'r40': 382.6,
+  'revB': 183.16,
+  'revG': 332.9,
+  'roe': 104.48,
   'roi': 93.42,
   't': 'MU',
   'yr': {'2026': {'c': 859.81, 'cd': '2026-12-17', 'o': 295.13}},
@@ -6200,7 +6221,7 @@ M3 = {'AAPL': {'de': 0.78, 'ev': 29.84, 'pfcf': 33.81},
  'MPWR': {'de': 0.0, 'ev': 54.62, 'pfcf': 115.89},
  'MRVL': {'de': 0.26, 'ev': 43.7, 'pfcf': 85.31},
  'MSFT': {'de': 0.29, 'ev': 20.32, 'pfcf': 53.26},
- 'MU': {'de': 0.04, 'ev': 8.49, 'pfcf': 19.67},
+ 'MU': {'de': 0.03, 'ev': 5.5, 'pfcf': 10.67},
  'NET': {'de': 3.03, 'ev': None, 'pfcf': 353.76},
  'NFLX': {'de': 0.6, 'ev': 17.53, 'pfcf': 21.53},
  'NVDA': {'de': 0.12, 'ev': 25.19, 'pfcf': 22.44},
