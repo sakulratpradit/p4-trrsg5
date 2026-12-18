@@ -1,23 +1,29 @@
-# P4 price refresh - status
+# P4 price refresh status
 
-**PUSHED (03:30 UTC mop-up job, run 2026-12-17 03:35 → ~03:55 UTC). Commit `7419734` on main; sanity gate PASS (no --allow needed); local render of the committed page: zero page script errors (one blocked external resource, s3.tradingview.com, is the sandbox proxy, not the page).**
+GATE WATCH: 10-year near or above 5.00% — booked close 4.98 (Longbridge NY-close 4.9772 +7.42bp; babypips approx close 4.995); intraday prints 4.97–4.98, babypips says "just under 5%".
 
-- **Trading date recorded:** 2026-12-16 (**Wednesday** — the 00:30 entry mislabeled it TUE). **Board now 65 of 65 dated 2026-12-16.** Header shows "Prices verified Dec 16: 65 of 65".
-- **Prices changed this run:** 2 — the two the 00:30 run left unresolved:
-  - **GE 320.20, -2.72%** (StockTitan charts page: "GE regular close for Dec 16, 2026 $320.20, change -2.72%"; the implied prev close 329.15 ties the board's Dec-15 print exactly; the page's own "Prev close" field misprints 320.20 — flagged, chain-tie trusted. Inside the 00:30 run's Robinhood bracket 320.02-331.45 and matches longbridge's printed -2.72%.)
-  - **NET 348.51, +1.45%** (StockTitan overview: "closed at $348.51 on December 16, 2026", printed prev 343.54 ties the board exactly. Inside the Robinhood bracket 339.45-357.47.)
-- **Largest move this run:** GE -2.72%. Both moves under the 6% gate; nothing blocked, nothing reverted, no --allow used.
-- **Unresolved:** none. 65 of 65 booked.
-- **Derived fields rewritten for GE and NET:** mcapB scaled (GE 341.5 → 332.21; NET 121.96 → 123.72), pe (GE 36.93; NET stays None, eps < 0), ps (GE 6.32; NET 45.32), fpe/peg/M3-pfcf scaled by the price ratio. 52-week ranges: neither close sits outside the stored range; nothing extended.
-- **HISTORY row 2026-12-16:** unchanged — GE and NET are watch-only (no shares), so mv does not move.
-- **SPY/QQQ caveat from the 00:30 run RESOLVED:** everhint.com Market Snapshot Daily Wrap Dec 16 (published 4:05 PM ET at the close) prints **SPY 696.02 +1.08%** and **QQQ 638.84 +1.96%** — an independent dated source placing both within 0.02% of the booked **696.15 / 638.94**. The 10-13 cent gaps read as 4:00 PM last-trade vs closing-auction variance; the booked auction prints (marketchameleon dated close; beinsure +1.98% exact prev-close tie) are **kept, now second-sourced at placement level**. No cent-exact second source for the auction print was found (stockanalysis SPY page still a Dec-11 stored copy; marketalleys Dec-16 closing tape failed client-side; ycharts quote section absent; Robinhood SPY stored copy was pre-market).
-- **Source situation:** stockanalysis.com quote AND history pages were still stale stored copies for GE (Nov 20 quote / Oct 27 history), NET (Dec 11 both) and SPY (Dec 11). StockTitan pages were fresh and dated, same as the 00:30 run.
-- **Risk series / 10Y / BENCH:** already booked by the 00:30 run (spy 696.15, ust10 4.90, spyLast/qqqLast + dates) — untouched this run. Not a month-end or year-end run; duties A-F not in play.
+- Run time: 2026-12-18 ~00:35–01:45 UTC (00:30 UTC scheduled job)
+- Trading date recorded: 2026-12-17 (Thursday)
+- PUSHED: yes — commit d415d1f (f5eeda8..d415d1f, fast-forward, no force)
+- Prices changed: 49 of 65 tickers, plus SPY 719.14 (+3.30%), QQQ 667.39 (+4.45%), 10Y 4.98; risk_series spy+ust10 2026-12-17 appended; HISTORY row 2026-12-17 appended (mv 758,297.07, unreal −4,814.22 / −0.63%, net +1,449.66)
+- Largest move: CRDO +15.66% (107.14); then ALAB +14.66, ARM +12.77, HOOD +12.12, NVDA +11.75, AMD +11.60. 26 moves ≥6%, every one second-sourced and passed with --allow; sanity gate RESULT: PASS.
+- hi52 extended: ANT 131.40 → 137.50 (facts only, not graded), ANET 216.74 → 219.67. MU regular close +7.24% booked; its after-hours drop on the Q1 print (−5% to −9%) is NOT booked — the 18-Dec runs pick it up.
 
-## Still open for the next run / main session (carried from 00:30)
+## Unresolved — left at Dec-16 closes, pxd 2026-12-16 (03:30 mop-up to re-check), 16 tickers
+NFLX SE STRL TSEM BWXT SNDK FN CGNX LHX KTOS AVAV ISRG V PANW — no dated Dec-17 close found (every quote cache tried was pre-close or weeks stale; per-ticker searches surfaced only intraday pieces).
+CEG — gurufocus post-close 268.03 +6.4% chain-ties exactly, but the only corroboration is gurufocus's own intraday piece; a >6% move needs an independent second source, so NOT booked per the gate rule.
+FSLR — two "close" claims conflict: heygotrade us-stock page "148.21, December 17, 2026 close" vs Robinhood live page 147.00 (session range 142.74–148.25; RH live price may be after-hours-tainted). No third source found; left unchanged — a stale price is recoverable, a wrong one is not.
 
-1. **CIEN 279.37** — kalshi vendor variant (prev 245.60 vs board 245.79); the +13.66% gap-up driver was not identified. Worth a look in the morning session.
-2. **GLW prev-close vendor variant** (thestreet/massive 99.16 vs board 99.10).
-3. **ISRG 407.17** — coindesk quote had no printed calendar date (chain-tie exact); a dated second source would be welcome.
+## Quote page vs history disagreements
+None usable this run: stockanalysis.com quote AND history pages served stale stored copies for every name tried (MSFT Dec 14, NVDA Dec 15, PANW/APP/V Dec 4–11, SNDK/NFLX history Dec 4). All booked closes came from dated independent sources chain-tied to the Dec-16 board (fool 5:47 PM ET wrap, thecompanychronicle 4:42 PM ET, 22 gurufocus 16:1x–17:3x ET post-close pieces, unusualwhales close article, quantisnow fresh copies with Dec-16 FAQ ties for CRWD/GEV, marketchameleon dated close for APP, vistapglobal 21:56 UTC wrap re-ties).
 
-- **Live page:** push landed on main (7fc1697 → 7419734, then the status-doc commit). GitHub Pages URL not fetchable from this sandbox (not in search index); the committed index.html was rendered locally with Playwright instead: no page script errors, header and staleness badges correct.
+## Caveats for the mop-up / next run
+- PANW: three variants seen — quantisnow headline 462.82 +1.68%, its FAQ "as of the Dec 17, 2026 close" 465.99, Robinhood live 468.00; session range 451.73–471.33. Resolve with a dated close source.
+- Intraday-only brackets collected: STRL 320.57 +7.16% (9:56 AM), SNDK 96.84 +5.25% (2:20 PM, prev 92.01 ties), GEV-intraday 810.39 (11:09 AM; booked close 802.55 from quantisnow), NFLX 59.33 −0.45% (10:36 AM), APP 437.74 −2.34% (10:06 AM, pre-rally; booked close 450.08 marketchameleon).
+- TSM 357.07 +7.10% booked from aroundprague.cz close update citing Yahoo (intraday 354.98 +6.47% at 2:50 PM, prev 333.40 printed ties the board) — a cleaner primary print would be welcome.
+- GOOGL booked 279.92 +5.23% (fool article text + vistapglobal header); fool's ticker-bar "GOOG 275.29" is share class C, not a conflict.
+- Sources stale/broken this run: stockanalysis (all stale), Google Finance (Oct-old caches + bot wall), Schwab cache (intraday 1:55 PM), marketalleys closing tape (client error), swingfolio (client error), gurufocus latest-news feed (stale cache), github.io blocked from the sandbox shell.
+- Live page https://sakulratpradit.github.io/p4-trrsg5/ NOT verified this run: the sandbox proxy now rejects sakulratpradit.github.io (HTTP 403) and WebFetch could not establish provenance for it. The push itself is confirmed on origin/main (d415d1f); Pages deploys from main automatically.
+
+## Blockers
+None hard. 16 tickers unresolved as listed above — report stands, mop-up to finish.
