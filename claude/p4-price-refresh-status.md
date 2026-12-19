@@ -1,5 +1,20 @@
 # P4 price refresh — status
 
+GATE WATCH: 10-year near or above 5.00% — 4.98 booked for 2026-12-18 by the earlier run (unchanged this run; no new close sourced).
+
+- **Run time (UTC):** 2026-12-19 ~03:35 (03:30 UTC job — second of the day's two runs)
+- **Trading date recorded:** none this run — board already current at 2026-12-18 (Friday)
+- **Result:** NOT PUSHED — intentional no-op. FIRST CHECK passed: all 65 of 65 tickers carry pxd = 2026-12-18, the most recent completed US trading day, so the 00:30 run succeeded and this run stopped per the job rules. BENCH (SPY 727.39 / QQQ 677.90, both dated 2026-12-18), risk_series (spy + ust10 through 2026-12-18) and the HISTORY row for 2026-12-18 were all verified present before stopping.
+- **Commit:** none this run; board stands at 3a95e27 (status doc fc21b36)
+- **Prices changed:** 0
+- **Unresolved tickers:** none
+- **Blocker:** none
+- Next trading day is Monday 2026-12-21; next runs Tue 2026-12-22 00:30/03:30 UTC. Next special duty: Thu 31 Dec — December month-end (duty C) + Q4 dividend factor (duty D) + YEAR CLOSE 2026 (duties A and E).
+
+---
+
+## Earlier run (00:30 UTC) — report preserved below
+
 GATE WATCH: 10-year near or above 5.00% — booked 4.98 for 2026-12-18 (vistapglobal 4.9790 + thecompanychronicle 4.98 Treasury par curve, within 0.03; alainguillot 4.97 agrees).
 
 - **Run time (UTC):** 2026-12-19 ~01:15 (00:30 UTC job)
