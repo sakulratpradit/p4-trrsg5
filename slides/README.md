@@ -67,6 +67,7 @@ Every infographic Salee has sent, filed by industry, with **the verdict** — no
 
 | Date | Slide | Claim | Verdict |
 |---|---|---|---|
+| 21 Dec | **Cybersecurity stocks surge: 1-day gainers (Cerv Knowledge)** | CRWD +6.22%, RBRK +6.18%, FTNT +5.34%, PANW +4.48% and five more on "19 Dec 2026" | 🔴 **Reject: a one-day move changes nothing.** ⚫ **Wrong date: 19 Dec 2026 was a Saturday**; the moves are Friday 18 Dec, and our closes differ slightly (PANW +4.6% to $487.45, FTNT +5.76% to $189.82, CRWD +5.37% to $255.14). PANW is held (2.4%), above fair value, rank #63 of 64, no budget room; FTNT, CRWD, NET are watch only; the other five are not on the board. No change. |
 | 18 Sep | **Nasdaq 23-hour trading from 6 December** | — | 🟢 **TRUE — the first anonymous "[BREAKING]" post that checked out.** SEC Release 34-105199, approved 10 April 2026. Night session 9pm–4am ET = **09:00–16:00 Bangkok.** ⚠️ But those are the *thinnest* hours — FINRA requires warnings on liquidity, volatility and spreads; **market orders are barred, limit only.** 🟡 **Also caught my own error: "Bangkok = NY + 11" is only true in the American summer.** From **1 November** it becomes +12 and the session moves to 21:30–04:00. |
 
 ---
