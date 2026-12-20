@@ -95,6 +95,8 @@ def main():
     PL = getattr(p, "PLINES", {}) or {}
     funded = {i["t"] for i in p.SCHEDULE["items"] if not i.get("d") and i.get("c") == "standing" and i.get("a") in ("LIMIT", "TRIGGER")}
     susp = {i["t"] for i in p.SCHEDULE["items"] if not i.get("d") and i.get("c") == "standing" and i.get("a") == "HOLD" and str(i.get("w", "")).startswith("SUSPENDED")}
+    # a standing HOLD row that says INFORMATION ONLY: no price level buys this name (Micron, 20 Dec 2026)
+    info = {i["t"] for i in p.SCHEDULE["items"] if not i.get("d") and i.get("c") == "standing" and i.get("a") == "HOLD" and "INFORMATION ONLY" in str(i.get("w", ""))}
     hits_room, hits_other = [], []
     for t, L in (PL.get("lines") or {}).items():
         px = (S.get(t) or {}).get("price")
@@ -102,6 +104,9 @@ def main():
             continue
         if t in susp:
             hits_other.append(f"{t} {px:,.2f}<=${L['line']:,} (SUSPENDED - no buying)")
+            continue
+        if t in info:
+            hits_other.append(f"{t} {px:,.2f}<=${L['line']:,} (no price level buys it - see its standing rule)")
             continue
         pos = p.POS.get(t) or {}
         room = (pos.get("budget") or 0) - (pos.get("cost") or 0)
