@@ -3,12 +3,14 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Dec 20, 2026 18:30 Bangkok - MICRON: the 17 Dec volume test is scored FAILED (DRAM bits up mid-single-digit, prices '
- 'up about 10%). The $3,418.42 moves to the June 2027 results; the $10,000 stays parked (HBM sold-out condition met, '
- 'volume condition not); the price line is information only. No price, holding, cash or budget changed. || PREVIOUS '
- 'ENTRY: Dec 19, 2026 ~01:00 UTC (00:30 UTC price-refresh job) - FRI 18 DEC CLOSES: 65 of 65 BOOKED + SPY 727.39 '
- "+1.15% (unusualwhales 5:06 PM EST expiration-day piece 'closed at $727.39', prev ties board; everhint 4:05 PM ET "
- "wrap 727.33 +1.47% within 0.01% - auction print kept per precedent) + QQQ 677.90 +1.57% (unusualwhales 'closed at "
+ASOF = ('Dec 20, 2026 18:45 Bangkok - MICRON BUDGET: $51,000 -> $41,000 and the parked $10,000 cancelled (Salee). Open money '
+ '$3,715.02, of which $3,418.42 waits for the June 2027 results test. No price, holding or cash changed. || PREVIOUS '
+ 'ENTRY: Dec 20, 2026 18:30 Bangkok - MICRON: the 17 Dec volume test is scored FAILED (DRAM bits up mid-single-digit, '
+ 'prices up about 10%). The $3,418.42 moves to the June 2027 results; the $10,000 stays parked (HBM sold-out condition '
+ 'met, volume condition not); the price line is information only. No price, holding, cash or budget changed. || '
+ 'PREVIOUS ENTRY: Dec 19, 2026 ~01:00 UTC (00:30 UTC price-refresh job) - FRI 18 DEC CLOSES: 65 of 65 BOOKED + SPY '
+ "727.39 +1.15% (unusualwhales 5:06 PM EST expiration-day piece 'closed at $727.39', prev ties board; everhint 4:05 PM "
+ "ET wrap 727.33 +1.47% within 0.01% - auction print kept per precedent) + QQQ 677.90 +1.57% (unusualwhales 'closed at "
  "$677.90' AND everhint 677.90, prev 667.39 ties board exactly; alainguillot QQQ 677.98 vendor variant noted) + 10Y "
  '4.98 (two dated post-close sources within 0.03: vistapglobal 22:58 UTC scorecard 4.9790 +0.16%; thecompanychronicle '
  '4:50 PM ET close piece 4.98 from the Treasury par yield curve; alainguillot 4.97 agrees). GATE WATCH: 10-year near '
@@ -972,7 +974,7 @@ STOCKS = [{'an': 37,
   'ipo': {'k': 'old', 'd': None, 'p': None, 'f': None, 'v': 0, 'n': 'listed for decades; no IPO price on record'}},
  {'an': 29,
   'ath': 1255.0,
-  'budget': 51000,
+  'budget': 41000,
   'capexB': 34.59,
   'eps': 110.92,
   'epsG': 954.4,
@@ -2650,7 +2652,7 @@ POS = {'AAPL': {'budget': 11437.61, 'cost': 11437.61, 'shares': 46},
  'MPWR': {'budget': None, 'cost': None, 'shares': None},
  'MRVL': {'budget': 21000, 'cost': 20585.11, 'shares': 95.5},
  'MSFT': {'budget': 58000, 'cost': 57617.71, 'shares': 126},
- 'MU': {'budget': 51000, 'cost': 37284.98, 'shares': 49.45},
+ 'MU': {'budget': 41000, 'cost': 37284.98, 'shares': 49.45},
  'NET': {'budget': None, 'cost': None, 'shares': None},
  'NFLX': {'budget': None, 'cost': None, 'shares': None},
  'NVDA': {'budget': 95000, 'cost': 86302.2, 'shares': 452},
@@ -9149,7 +9151,12 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
            {'a': 'HOLD',
             'amt': 0,
             'c': 'standing',
-            'cond': 'SCORED 20 DEC 2026: (1) double-digit DRAM bit growth for two consecutive quarters - NOT MET '
+            'cond': 'DECISION 20 DEC 2026 (Salee: "Yes do it on MU both budget cut and cancel the parking"): budget '
+                    '$51,000 -> $41,000; the $10,000 is cancelled, not moved to another stock or to the ranked pool. '
+                    'Open money is now $3,715.02: $3,418.42 waits for the June 2027 results test and $296.60 has no '
+                    'buy rule, so it is not spent. The 49.45 shares are held. Any new Micron money needs a new '
+                    'decision and its place in the priority ranking. || HISTORY (the cancelled parking rule): SCORED '
+                    '20 DEC 2026: (1) double-digit DRAM bit growth for two consecutive quarters - NOT MET '
                     '(mid-single-digit; prices up about 10%). (2) Micron states HBM is sold out for calendar 2027 - '
                     'MET (17 Dec call, pricing and volumes finalised). Both are needed. Earliest possible release: '
                     'June 2027 results. PRICE LINE: the Micron figure in the matrix comes from the general formula and '
@@ -9174,7 +9181,7 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'dl': 'Standing',
             'k': 'watch',
             't': 'MU',
-            'w': '$10,000 STAYS PARKED after the 17 Dec results - one of two conditions met. Price line is INFORMATION '
+            'w': 'BUDGET CUT to $41,000 (Salee, 20 Dec): the parked $10,000 is CANCELLED. Price line is INFORMATION '
                  'ONLY: no price level buys Micron'},
            {'a': 'TRIGGER',
             'amt': 3418.42,
@@ -12070,7 +12077,21 @@ APPROVALS = [{'after': 'Same night (9 Oct): Marvell 47 shares filled at $269.90 
             {'due': '',
              'k': 'AVGO ORDER',
              'text': 'Next US session, Day LIMIT at that close, raised once by at most 1%, after 22:00 Bangkok, never '
-                     'in the first 30 minutes, no chasing. Market NASD, currency USD.'}]}]
+                     'in the first 30 minutes, no chasing. Market NASD, currency USD.'}]},
+ {'by': 'Salee, 20 Dec 2026 - "Yes do it on MU both budget cut and cancel the parking"',
+  'd': '2026-12-20',
+  'title': 'Decision 20 Dec 2026 - Micron (MU): budget cut to $41,000, parked $10,000 cancelled',
+  'why': 'The 17 Dec results failed the volume test (DRAM bits up mid-single-digit, prices up about 10%), so the '
+         '$10,000 could not be released before June 2027. Approved but unspent budgets plus the ranked pool were about '
+         '$59,900 more than the money available through February; this cut brings the gap to about $49,900.',
+  'items': [{'due': '',
+             'k': 'MU BUDGET',
+             'text': '$51,000 -> $41,000. The $10,000 is cancelled, not given to another stock or to the ranked pool.'},
+            {'due': '2027-06-24',
+             'k': 'MU BUY',
+             'text': 'Only $3,418.42 can still be bought, and only if DRAM bit shipments grow double-digit in BOTH the '
+                     'March and the June 2027 results (date estimated). No price level buys Micron.'},
+            {'due': '', 'k': 'MU HOLD', 'text': 'Keep the 49.45 shares. This decision sells nothing.'}]}]
 
 RISK = {'asof': '2026-12-01',
  'from': '2026-08-03',
