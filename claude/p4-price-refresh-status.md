@@ -1,37 +1,20 @@
-# P4 price-refresh status
+# P4 price refresh — status
 
-GATE WATCH: 10-year near or above 5.00% — risk_series ust10 2026-12-21 = 5.02% (booked by the 00:30 run from two agreeing dated post-close sources; this run verified the row is present and left it untouched).
+**GATE WATCH: 10-year near or above 5.00%** (Dec 22 close booked 5.02; babypips Dec-22 recap "closed flat at 5.02%", tradingeconomics ~5.03 — two sources within 0.03, NOT provisional)
 
-- Run time (UTC): 2026-12-22 03:32 → ~05:25 (the 03:30 scheduled run)
-- Trading date recorded: 2026-12-21 (Monday)
-- Result: **PUSHED** — commit `58d41d8` (prices) on origin/main, confirmed via ls-remote; this status doc follows in its own commit
-- Prices changed: **53 of 65** — completes the day: all 65 tickers now carry pxd 2026-12-21 (the 00:30 run had booked 12)
-- Largest move: VST +6.46% (148.90 — Amazon 20-yr nuclear PPA; stocktitan "closed at $148.90 on December 21, 2026" + gurufocus 16:12 ET post-close piece "rose 6.5% to $148.90" agree to the cent; --allow VST). Second-largest: NET +6.18% (398.00, new 52-wk high, hi52 extended; fool "Last close USD 398.00 dated 2026-12-21" + gurufocus 16:05 ET "rose 6.2% to $398.00" agree to the cent; --allow NET). Sanity gate: PASS (exit 0).
-- SPY/QQQ: **BOOKED** 2026-12-21 — SPY 731.48 (Schwab ETF page "As of close 12/21/2026" + matches the 00:30 run's unusualwhales reading), QQQ 677.99 (Schwab performance page "As of close 12/21/2026" + fool live quote agree). risk_series spy 2026-12-21 = 731.48 appended. spyHigh unchanged (779.09 > 731.48). Not a month-end run: no month-end or dividend-factor writes.
-- HISTORY: the existing 2026-12-21 row was RE-MARKED IN PLACE per the 00:30 run's instruction (no duplicate date): n=36, mv 774,956.99, unreal 11,845.70 (+1.55%), net 18,109.58, cash 1,267.41.
-- hi52 extended: ANET 230.67, PANW 493.26, FTNT 195.13, NET 398.00. No lo52 changes.
-
-## Where the prices came from (stockanalysis down again all session)
-stockanalysis.com and Google Finance served only stale stored copies the whole session (stockanalysis newest capture Dec 19; Google Finance Sep/Oct). All 53 closes came from dated, live-fetched post-close sources, and EVERY one ties to the board's own 18-Dec close through the source's stated day change (dollar-change arithmetic reconciles to the cent):
-- stocktitan.net /company/ and /overview/ pages — explicit "closed at $X on December 21, 2026" + day change (24 names: MRVL CDNS SNPS MPWR LRCX KLAC MU ANET APH LITE COHR CRDO FSLR CGNX RKLB KTOS AVAV DDOG ORCL HOOD FTNT VRT PWR BE CEG VST SE CAT STRL ASML — ASML via /company/ASML).
-- fool.com quote pages — "Last close USD X, dated 2026-12-21" (TER GLW PLTR V CRWD PANW TSM LHX ISRG NET BWXT ETN GE CIEN).
-- marketscreener live pages with "Market Closed ... 21/12/2026" stamps and an 18-Dec row matching the board (AVGO 399.79, AMAT 317.75 via uk /quotes/ subpage, NFLX 63.07 via ae mirror with 18-Dec row 61.53).
-- Schwab research page "As of 4:00pm ET, 12/21/2026" — ARM 197.20 (single source, +1.0%, small move).
-- STX 611.68, FN 375.00, APP 496.16, TSEM 146.41: fool live quote pages whose dated "Last close" still showed the board's exact 18-Dec value while the current price carried a Today change reconciling to it exactly (e.g. STX 613.57 − 1.89 = 611.68, within the shown day range). Single-source but internally dated and consistent; flag for routine confirmation when stockanalysis returns.
-
-## Disagreements and oddities
-- AVGO percent conflict from the 00:30 run RESOLVED: AVGO traded ex-dividend Mon 21 Dec — adjusted prev close 390.33 (Schwab, marketscreener chart) vs raw 391.05 (board, quotes tables). Dollar close 399.79 agreed by marketscreener (Market Closed 21/12 stamp) and thecompanychronicle; booked 399.79 (+2.24% vs board base).
-- QQQ "flat vs NDX +0.26%" conflict RESOLVED the same way: QQQ went ex-dividend; fool live shows +0.19% off an adjusted 676.72 base, value 677.99 agreed by two sources.
-- Note for duty D (December month-end run, Dec 31): SPY/QQQ December ex-dividend has now OCCURRED (on/around Mon 21 Dec); read the actual dividends from the stockanalysis dividend pages (or a dated fallback) and update spyAdj/qqqAdj BEFORE writing the 2026-12 month-ends.
-- fool quote pages print "Previous Close" equal to the current price after hours — ignore that field; the dated "Last close" line and the Today change are the reliable parts.
-
-## Unresolved tickers
-None. All 65 at pxd 2026-12-21.
-
-## Live-page verification
-Could NOT be loaded from this sandbox: the proxy blocks sakulratpradit.github.io (HTTP 403) and WebFetch provenance could not be granted unattended. Done instead: origin/main confirmed at `58d41d8` via ls-remote, and the identical pushed build was opened locally in headless Chromium — title renders, ZERO PAGE ERRORS, and spot-checked values (AVGO 399.79, MU 800.00, NET 398.00, VST 148.90, SPY 731.48) are all present in the rendered page.
-
-## Notes for the next run (Tue 22 Dec closes, runs Wed 00:30/03:30 UTC)
-- Base is `58d41d8` + this doc's commit. Pull first.
-- If stockanalysis is still serving stale stored copies, tonight's working path was: stocktitan /company/ or /overview/ pages (dated close line), fool /quote/ pages (dated "Last close"), marketscreener regional mirrors and /quotes/ subpages (per-URL cache lottery — uncached URL variants fetch live), Schwab wallst research/ETF pages ("As of close MM/DD/YYYY"). Google Finance, cboe, fidelity, saxo were dead ends (stale or JS-only).
-- ANT facts-only respected: price/mcapB/pxd/ratio scaling only, no grades, no views.
+- **Run time (UTC):** 2026-12-23 00:33 → ~01:40 (00:30 UTC job)
+- **Trading date recorded:** 2026-12-22 (Tuesday)
+- **Status:** PUSHED — commit `f1cf8e1` (92df80d..f1cf8e1, fast-forward, no force, no rejection)
+- **Prices changed:** 65 of 65 (every ticker resolved; none left stale, none unresolved)
+- **Benchmarks:** SPY 728.70 (-0.38%) — financialcontent/chroniclejournal "Official Closing Price 4:10 PM EST, 12/22/2026", prev 731.48 ties board; 4 intraday affiliate prints consistent. QQQ 669.19 (-1.30%) — Schwab ETF page "As of close 12/22/2026", prev 677.99 ties; **QQQ single-source**. spyHigh unchanged (779.09). Not a month-end run — BENCH month-ends/dividend factors untouched.
+- **Risk series:** spy[2026-12-22]=728.70, ust10[2026-12-22]=5.02 appended.
+- **HISTORY row appended:** 2026-12-22, n=36, mv 757,812.02, unreal -5,299.27 (-0.69%), net +964.61. Portfolio gave back ~17.1k on the day (semi/EDA selloff: chip-export-curb news + an NVDA downgrade ended a four-day rally).
+- **Largest moves:** CDNS -13.86% (277.71), COHR -12.62%, SNPS -10.68%, TSEM -8.57%, TER -8.35%, LITE -8.12%, RKLB -7.98%. Best: V +1.39% (438.72).
+- **Sanity gate:** PASS with --allow for 15 verified movers (CDNS COHR SNPS TSEM TER LITE RKLB MRVL MPWR CRDO CIEN ALAB ANT VRT FN) — every one confirmed by a second independent source agreeing exactly on the dollar close (stocktitan/fool/Schwab/fox/financialcontent combinations; details in ASOF). SNDK -6.00% sat exactly at the threshold and did not trip. Threshold never raised.
+- **ANT (facts-only):** 137.85 -7.17%, from financialcontent's official OHLC row (O 143.51 / H 146.50 / L 135.12 / C 137.85, vol 168.7M; prev 148.50 ties board); move corroborated by massive.com (-8.22% intraday) and upstox (-7.23%, print 137.60 — their feed, not used). Price/mcap/pxd only; no grade, no view.
+- **Quote vs history disagreements:** stockanalysis.com quote AND history pages were stale all session (Dec 18 copies) — the primary was unusable, so nothing to arbitrate there; all closes came from dated live post-close sources with the prev-close tie as the day-anchor test (same method as the two prior runs). One source conflict: GE — fool 347.91 (prev 349.22 ties board) vs fox 347.82 (prev 349.30 did not tie) → took fool. SE — fool 76.13 (prev 75.74 ties) over fox 76.17 (prev 75.77 off by 3¢) → took fool. Fox pre-market caches' "Close" column reconciled exactly to the board's Dec-21 closes on TER/STX/KTOS/RKLB/PANW/FTNT/NFLX (prev+chg), corroborating the prior run's bookings.
+- **Single-source bookings (each with exact prev-close tie, all <2% moves):** MSFT 458.91, ARM 187.13, V 438.72, NFLX 63.20, APP 497.60, NET 388.59, ETN 329.44, BE 207.01, SE 76.13, SPCX 150.35, STRL 295.22, and QQQ 669.19.
+- **hi52 extended:** FTNT 195.13 → 196.73. No lo52 changes.
+- **Stale/broken sources this session:** stockanalysis.com (quote+history, Dec 18 copies; the www. variant served ONE live page — PANW), Google-indexed finance pages unused, benzinga (live only for TSM/SPY-intraday), marketscreener (all caches days old), ycharts (client_error), marketchameleon (client_error), tradingeconomics (live for the 10Y page and a dated FTNT article), fox pre-market caches unusable for the new day.
+- **Live page:** could not fetch https://sakulratpradit.github.io/p4-trrsg5/ from this sandbox (URL provenance gate; no approver in a scheduled run). Verified instead by rendering the pushed index.html in headless Chromium: page loads, "Prices verified Dec 22: 65 of 65" banner, NVDA 134.93 and SPY 728.70 visible, zero page errors (one blocked external tradingview resource is the sandbox proxy, not the page).
+- **Blockers:** none.
