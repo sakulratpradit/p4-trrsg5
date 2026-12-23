@@ -1,9 +1,21 @@
 # P4 price refresh — status
 
-**GATE WATCH: 10-year near or above 5.00%** (Dec 22 close booked 5.02; babypips Dec-22 recap "closed flat at 5.02%", tradingeconomics ~5.03 — two sources within 0.03, NOT provisional)
+**GATE WATCH: 10-year near or above 5.00%** (Dec 22 close booked 5.02 by the 00:30 run; babypips Dec-22 recap "closed flat at 5.02%", tradingeconomics ~5.03 — two sources within 0.03, NOT provisional)
 
-- **Run time (UTC):** 2026-12-23 00:33 → ~01:40 (00:30 UTC job)
-- **Trading date recorded:** 2026-12-22 (Tuesday)
+## Latest run: 03:30 UTC backup check — NO ACTION NEEDED
+
+- **Run time (UTC):** 2026-12-23 03:32 → 03:35 (03:30 UTC backup job)
+- **Trading date recorded:** 2026-12-22 (Tuesday) — already fully booked by the 00:30 run
+- **First check result:** all 65 of 65 tickers carry pxd = 2026-12-22, the most recent completed US trading day; BENCH spyLastD/qqqLastD = 2026-12-22; HISTORY row for 2026-12-22 present; risk series appended. Earlier run succeeded → stopped per job rule, nothing touched.
+- **Status:** NOT PUSHED (no data changes this run; status doc only)
+- **Commit hash (data):** `f1cf8e1` (pushed by the 00:30 run)
+- **Prices changed this run:** 0 (65/65 already current)
+- **Unresolved tickers:** none
+- **Blockers:** none
+
+## 00:30 UTC run (the one that did the work) — COMPLETE
+
+- **Run time (UTC):** 2026-12-23 00:33 → ~01:40
 - **Status:** PUSHED — commit `f1cf8e1` (92df80d..f1cf8e1, fast-forward, no force, no rejection)
 - **Prices changed:** 65 of 65 (every ticker resolved; none left stale, none unresolved)
 - **Benchmarks:** SPY 728.70 (-0.38%) — financialcontent/chroniclejournal "Official Closing Price 4:10 PM EST, 12/22/2026", prev 731.48 ties board; 4 intraday affiliate prints consistent. QQQ 669.19 (-1.30%) — Schwab ETF page "As of close 12/22/2026", prev 677.99 ties; **QQQ single-source**. spyHigh unchanged (779.09). Not a month-end run — BENCH month-ends/dividend factors untouched.
