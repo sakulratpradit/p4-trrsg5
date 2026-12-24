@@ -1,32 +1,18 @@
-# P4 price refresh — status
+# P4 price-refresh status
 
-**GATE WATCH: 10-year near or above 5.00%** (Dec 22 close booked 5.02 by the 00:30 run; babypips Dec-22 recap "closed flat at 5.02%", tradingeconomics ~5.03 — two sources within 0.03, NOT provisional)
+GATE WATCH: 10-year near or above 5.00% (booked 5.02 PROVISIONAL for 2026-12-23; TE Dec-23 wrap "around 5.03", MND intraday 5.024, TE stats Dec-24 5.021 — no explicit official close found; correct next run)
 
-## Latest run: 03:30 UTC backup check — NO ACTION NEEDED
-
-- **Run time (UTC):** 2026-12-23 03:32 → 03:35 (03:30 UTC backup job)
-- **Trading date recorded:** 2026-12-22 (Tuesday) — already fully booked by the 00:30 run
-- **First check result:** all 65 of 65 tickers carry pxd = 2026-12-22, the most recent completed US trading day; BENCH spyLastD/qqqLastD = 2026-12-22; HISTORY row for 2026-12-22 present; risk series appended. Earlier run succeeded → stopped per job rule, nothing touched.
-- **Status:** NOT PUSHED (no data changes this run; status doc only)
-- **Commit hash (data):** `f1cf8e1` (pushed by the 00:30 run)
-- **Prices changed this run:** 0 (65/65 already current)
-- **Unresolved tickers:** none
-- **Blockers:** none
-
-## 00:30 UTC run (the one that did the work) — COMPLETE
-
-- **Run time (UTC):** 2026-12-23 00:33 → ~01:40
-- **Status:** PUSHED — commit `f1cf8e1` (92df80d..f1cf8e1, fast-forward, no force, no rejection)
-- **Prices changed:** 65 of 65 (every ticker resolved; none left stale, none unresolved)
-- **Benchmarks:** SPY 728.70 (-0.38%) — financialcontent/chroniclejournal "Official Closing Price 4:10 PM EST, 12/22/2026", prev 731.48 ties board; 4 intraday affiliate prints consistent. QQQ 669.19 (-1.30%) — Schwab ETF page "As of close 12/22/2026", prev 677.99 ties; **QQQ single-source**. spyHigh unchanged (779.09). Not a month-end run — BENCH month-ends/dividend factors untouched.
-- **Risk series:** spy[2026-12-22]=728.70, ust10[2026-12-22]=5.02 appended.
-- **HISTORY row appended:** 2026-12-22, n=36, mv 757,812.02, unreal -5,299.27 (-0.69%), net +964.61. Portfolio gave back ~17.1k on the day (semi/EDA selloff: chip-export-curb news + an NVDA downgrade ended a four-day rally).
-- **Largest moves:** CDNS -13.86% (277.71), COHR -12.62%, SNPS -10.68%, TSEM -8.57%, TER -8.35%, LITE -8.12%, RKLB -7.98%. Best: V +1.39% (438.72).
-- **Sanity gate:** PASS with --allow for 15 verified movers (CDNS COHR SNPS TSEM TER LITE RKLB MRVL MPWR CRDO CIEN ALAB ANT VRT FN) — every one confirmed by a second independent source agreeing exactly on the dollar close (stocktitan/fool/Schwab/fox/financialcontent combinations; details in ASOF). SNDK -6.00% sat exactly at the threshold and did not trip. Threshold never raised.
-- **ANT (facts-only):** 137.85 -7.17%, from financialcontent's official OHLC row (O 143.51 / H 146.50 / L 135.12 / C 137.85, vol 168.7M; prev 148.50 ties board); move corroborated by massive.com (-8.22% intraday) and upstox (-7.23%, print 137.60 — their feed, not used). Price/mcap/pxd only; no grade, no view.
-- **Quote vs history disagreements:** stockanalysis.com quote AND history pages were stale all session (Dec 18 copies) — the primary was unusable, so nothing to arbitrate there; all closes came from dated live post-close sources with the prev-close tie as the day-anchor test (same method as the two prior runs). One source conflict: GE — fool 347.91 (prev 349.22 ties board) vs fox 347.82 (prev 349.30 did not tie) → took fool. SE — fool 76.13 (prev 75.74 ties) over fox 76.17 (prev 75.77 off by 3¢) → took fool. Fox pre-market caches' "Close" column reconciled exactly to the board's Dec-21 closes on TER/STX/KTOS/RKLB/PANW/FTNT/NFLX (prev+chg), corroborating the prior run's bookings.
-- **Single-source bookings (each with exact prev-close tie, all <2% moves):** MSFT 458.91, ARM 187.13, V 438.72, NFLX 63.20, APP 497.60, NET 388.59, ETN 329.44, BE 207.01, SE 76.13, SPCX 150.35, STRL 295.22, and QQQ 669.19.
-- **hi52 extended:** FTNT 195.13 → 196.73. No lo52 changes.
-- **Stale/broken sources this session:** stockanalysis.com (quote+history, Dec 18 copies; the www. variant served ONE live page — PANW), Google-indexed finance pages unused, benzinga (live only for TSM/SPY-intraday), marketscreener (all caches days old), ycharts (client_error), marketchameleon (client_error), tradingeconomics (live for the 10Y page and a dated FTNT article), fox pre-market caches unusable for the new day.
-- **Live page:** could not fetch https://sakulratpradit.github.io/p4-trrsg5/ from this sandbox (URL provenance gate; no approver in a scheduled run). Verified instead by rendering the pushed index.html in headless Chromium: page loads, "Prices verified Dec 22: 65 of 65" banner, NVDA 134.93 and SPY 728.70 visible, zero page errors (one blocked external tradingview resource is the sandbox proxy, not the page).
-- **Blockers:** none.
+- Run time (UTC): 2026-12-24 00:33 – 02:25 (00:30 UTC job)
+- Trading date recorded: 2026-12-23 (Wednesday)
+- Status: **PUSHED** — commit `7f5da88` (f3dd9e0..7f5da88, no force; remote HEAD verified via ls-remote)
+- Prices changed: **65 of 65** (all tickers booked, pxd 2026-12-23)
+- Unresolved tickers: **none** (stocks). **QQQ could NOT be read** for 12-23 — every source served stale stored copies (Schwab ETF page, foxbusiness, financialcontent ×3, google, stockanalysis quote+history); BENCH qqqLast left at 669.19 / 2026-12-22 per job rule. SPY booked 734.44 (Schwab ETF "As of close 12/23/2026", prev 728.70 ties); spyHigh unchanged 779.09.
+- Movers >6%: ANT +10.92% to 152.91 — second-sourced and allowed (`--allow ANT`): mlq.ai dated wrap (pub Dec 23 22:42 ET, "closes up 10.9% at $152.91", prev 137.85 ties board) + fool.com "Stock Market Today, Dec. 23" ("closed at $152.91, up 10.92%"); tokenpost printed 152.89 (minor variance, outvoted). ANT facts-only: price/mcapB/pxd updated, no view/grade written.
+- Sanity gate: **PASS** (exit 0). Largest moves after ANT: COHR +5.27, BE +5.07, NVDA +4.36, CRDO +3.94. hi52 extended: ANET 231.83, V 440.76, PANW 496.60, FTNT 199.41.
+- Source situation (same failure mode as 12-22, worse): stockanalysis.com quote pages served stored intraday copies and history pages served Dec 18–22 copies for nearly all names (exception: NVDA history, post-close capture — booked 140.81 from it with prev-close tie). ANT's stockanalysis history 12-23 row was a PARTIAL-SESSION capture (13:41 ET, "close" 151.73) and was NOT used. Schwab research pages were fresh for ~13 names (GOOGL META AMZN AMD MSFT LRCX KLAC ANET PLTR DDOG TSLA CDNS TSEM), stocktitan dated-close lines for ~25, **thestreet pro "At close Dec 23 4:00 PM ET" for 21** (the workhorse this run), foxbusiness Closed-Market for TER/CRWD/LITE, financialcontent Official Closing Price for SE (76.22; fox's 3:59 PM 76.24 rejected — prev did not tie). FN: thestreet 354.17 (prev 350.93 ties exactly) chosen over fox 354.10 (fox prev 350.78 did not tie). SNDK: thestreet-implied prev 86.35 vs board 86.34 = 1-cent display rounding, booked 87.32.
+- HISTORY: 12-23 row appended (n 36, mv 766,463.93, unreal +3,352.64, net +9,616.52); 12-22 row sha marked f1cf8e1.
+- risk_series: spy 2026-12-23 = 734.44; ust10 2026-12-23 = 5.02 **PROVISIONAL** (see GATE WATCH line).
+- Live page: **could not verify render this session** — sakulratpradit.github.io is not on this sandbox's network allowlist (HTTP 403 via proxy) and WebFetch provenance could not be satisfied by search. Substitute check: pushed index.html rendered locally in Chromium with **ZERO PAGE ERRORS**, new ASOF visible, NVDA 140.81, HISTORY 12-23 row present. (The only blocked request was an external TradingView widget host.)
+- Not a month-end / year-end run: BENCH month-ends, dividend factors, yr o/c untouched (gen_dashboard rolls yr c/cd itself).
+- Index context (fool.com Dec-23 wrap): S&P 500 7,378 +0.82%; Nasdaq Composite 25,029 +1.14%.
+- Blockers verbatim: "sakulratpradit.github.io:443 — connect_rejected, HTTP 403 (this session's network settings don't allow this host)".
