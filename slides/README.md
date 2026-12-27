@@ -92,6 +92,7 @@ Every infographic Salee has sent, filed by industry, with **the verdict** — no
 
 | Date | Slide | Claim | Verdict |
 |---|---|---|---|
+| 27 Dec | **Where the rich keep their money (Millionaire Mindset Club)** | Fed Distributional Financial Accounts, Q2 2026: top 0.1% hold 74% in stocks and businesses; middle class 37% real estate; bottom 50% 68% in home, cars and belongings | 🔴 **Noted, no action.** Figures not checked; the pattern is well known. For Salee: a September project note put total wealth at about 75% property, 10% Thai stocks, 5% Subway, rest US stocks - closer to the middle-class column. The top 0.1% mostly own their own companies, not stock lists, so this is a lens for a whole-wealth review across the four pillars, not a target for this US account. No change. |
 | 19 Sep | **What $10,000 of the S&P 500 actually buys** | $741 NVDA, $676 AAPL, $629 MSFT; 49 largest names | 🟡 **The most useful mirror held up to the board all week — and it is accurate.** Index top-7 = **34.5%**. Our top-7 = **59.5%** ($364,557 of $612,783). We own **19 of the 49**; **25 are absent entirely** — every bank, every drug company, every staple, both oil majors, Berkshire, Tesla, Mastercard: **the whole defensive half of the American economy**. 🎯 **TSM ($54,856) and ASML ($16,394) are not in the S&P 500 at all** — Taiwanese and Dutch — so $71,250 is differentiation an index cannot give. 💡 Matching our NVIDIA exposure through the index alone would need **over $1,000,000**. **Third independent arrival this week at "everything we own is one bet."** |
 
 ---
