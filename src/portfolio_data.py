@@ -3,34 +3,40 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ("Dec 27, 2026 19:10 Bangkok - POEMS RECONCILIATION (Salee's screens 19:03 SGT): all 36 holdings + SGOV tie to the "
- 'cent (cost 817,916.59, MV 821,408.83); cash updated 1,267.41 -> 1,991.38 (+723.97, likely December dividends, to '
- 'itemise); SGOV mark 100.37. No holding, cost or price changed. || PREVIOUS ENTRY: Dec 25, 2026 (00:30 UTC '
- 'price-refresh job) - THU 24 DEC CLOSES COMPLETE (Christmas Eve half-day, 1:00 PM ET close): all 65 of 65 booked. '
- 'stockanalysis.com and google finance again served stale stored copies, so closes came from dated post-close sources, '
- "each tied to the board's own 23-Dec close via the source's stated previous close or day change: Schwab research 'As "
- "of (close) 1:00pm ET 12/24/2026' (GOOGL 292.91, MSFT, META, AVGO, ARM, SNPS, MPWR, AAPL 345.67, NFLX, HOOD, PLTR, "
- "LHX, SE, SPCX 155.15, ISRG, AMAT, CIEN 267.35, ANT 157.05 - 18 names), stocktitan.net 'Regular close December 24, "
- "2026' (TSM, LRCX, MU, ANET, APH, COHR, ALAB, CRDO, FSLR, CGNX, RKLB, KTOS, AVAV, DDOG, TSLA, ORCL, CRWD, FTNT, NET, "
- "GEV, VRT, PWR, BE, CEG, VST, CAT, TSEM - 27 names), benzinga 'At close Dec 24 4:00 PM EST' (NVDA 141.83, AMZN, AMD, "
- 'MRVL, CDNS, ASML, TER 220.35, FN, PANW, GE, KLAC/GLW/ETN/STRL/APP/V via kr.benzinga, BWXT 141.05 - 17 names), '
- "foxbusiness 'Closed Market Dec 24 1:00 PM' (STX 601.03, LITE 632.33, SNDK 87.46). NO mover >=6% (largest: TSEM "
- '-3.71%). SNDK booked 87.46 (fox dated Dec-24 print, prev 87.32 ties; stocktitan close 87.46 corroborates; fox change '
- '+0.15 implies 87.47 - 1-cent display rounding noted). CIEN: Schwab close 267.35 (prev 274.38 ties exactly) taken '
- 'over fox 12:59 PM print 267.39 (fox prev 274.13 did not tie). ANT facts-only: price/mcap/pxd updated (+2.71%, Schwab '
- "'As of close'), no view, no grade. hi52 extended: ANT 155.07->157.05, ANET 231.83->234.54, V 440.76->447.41, PANW "
- "496.6->500.95, FTNT 199.41->202.14. SPY 740.23 BOOKED 2026-12-24 (Schwab ETF 'As of close 12/24/2026', prev 734.44 "
- "ties). QQQ 680.84 BOOKED 2026-12-24 (Schwab ETF 'As of close 12/24/2026'; its stated 12-23 prev 677.26 chains from "
- "board's 12-22 669.19 x Nasdaq's +1.2% Dec-23 move - fills the 12-23 gap sanity-wise; qqq month-ends untouched). "
- 'spyHigh unchanged 779.09. risk series: spy 2026-12-24 = 740.23; ust10 2026-12-24 = 5.03 (mortgagenewsdaily rate bar '
- "5.029 stamped 12/24 crawled 2:07 PM ET + kalkine post-close wrap '5.02-5.03, within 1bp of Wednesday's 5.03 close' - "
- 'two dated sources within 0.03). 12-23 ust10 left at 5.02 PROVISIONAL-confirmed: MND implied prior 5.015 supports '
- '5.02; kalkine says 5.03 - sources split by 1bp, not changed. GATE WATCH: 10-year at/above 5.00. HISTORY 12-24 row '
- 'appended; 12-23 row sha marked 7f5da88. Not a month-end run: BENCH month-ends and dividend factors untouched. Index '
- 'context: S&P 500 7,431-7,433 +0.7% record close, Dow +0.9% record, Nasdaq +0.6% (thestreet pro / fool.com Dec 24 '
- 'wraps). Next run 31 Dec = YEAR CLOSE duties A+C+D+E. || PREVIOUS ENTRY: Dec 24, 2026 18:40 Bangkok - ASML: extra '
- 'hold condition on the 27 Jan rung if the chip export bill becomes law; three watch dates added (bill signature ~2 '
- 'Jan est., truce 10 Jan, Fed 27 Jan). No price, holding, cash or budget changed.')
+ASOF = ('Dec 28, 2026 06:35 Bangkok - WEEKLY PRICE LINES + FX: one method for all 65 stocks; 10-year 5.03% (2026-12-24) -> '
+ 'bond-beating P/E 18.08x; USD/THB 34.236 -> 34.075 (2026-12-25). Standing rows reset: APP $325 -> $320, AVGO $340 -> '
+ '$340, NVDA $160 -> $160, PLTR $34 -> $34. Closes at or below their line: NVDA, TSM, LRCX, AMAT, MU, SNDK, STX, CRDO, '
+ "FSLR, ORCL, STRL. 10Y 5.03% Thu 24 Dec close (Fri 25 Dec US holiday): journalarta.com 24-Dec close wrap 'ten-year "
+ "ending at 5.030%' + TheStreet Pro Stock Market Today 24 Dec 2026 '5.03%' (2:02 PM update, bond early close 2 PM); "
+ "USD/THB 34.075 tradingeconomics.com 'rose to 34.0750 on December 25, 2026' || PREVIOUS ENTRY: Dec 27, 2026 19:10 "
+ "Bangkok - POEMS RECONCILIATION (Salee's screens 19:03 SGT): all 36 holdings + SGOV tie to the cent (cost 817,916.59, "
+ 'MV 821,408.83); cash updated 1,267.41 -> 1,991.38 (+723.97, likely December dividends, to itemise); SGOV mark '
+ '100.37. No holding, cost or price changed. || PREVIOUS ENTRY: Dec 25, 2026 (00:30 UTC price-refresh job) - THU 24 '
+ 'DEC CLOSES COMPLETE (Christmas Eve half-day, 1:00 PM ET close): all 65 of 65 booked. stockanalysis.com and google '
+ "finance again served stale stored copies, so closes came from dated post-close sources, each tied to the board's own "
+ "23-Dec close via the source's stated previous close or day change: Schwab research 'As of (close) 1:00pm ET "
+ "12/24/2026' (GOOGL 292.91, MSFT, META, AVGO, ARM, SNPS, MPWR, AAPL 345.67, NFLX, HOOD, PLTR, LHX, SE, SPCX 155.15, "
+ "ISRG, AMAT, CIEN 267.35, ANT 157.05 - 18 names), stocktitan.net 'Regular close December 24, 2026' (TSM, LRCX, MU, "
+ 'ANET, APH, COHR, ALAB, CRDO, FSLR, CGNX, RKLB, KTOS, AVAV, DDOG, TSLA, ORCL, CRWD, FTNT, NET, GEV, VRT, PWR, BE, '
+ "CEG, VST, CAT, TSEM - 27 names), benzinga 'At close Dec 24 4:00 PM EST' (NVDA 141.83, AMZN, AMD, MRVL, CDNS, ASML, "
+ "TER 220.35, FN, PANW, GE, KLAC/GLW/ETN/STRL/APP/V via kr.benzinga, BWXT 141.05 - 17 names), foxbusiness 'Closed "
+ "Market Dec 24 1:00 PM' (STX 601.03, LITE 632.33, SNDK 87.46). NO mover >=6% (largest: TSEM -3.71%). SNDK booked "
+ '87.46 (fox dated Dec-24 print, prev 87.32 ties; stocktitan close 87.46 corroborates; fox change +0.15 implies 87.47 '
+ '- 1-cent display rounding noted). CIEN: Schwab close 267.35 (prev 274.38 ties exactly) taken over fox 12:59 PM print '
+ "267.39 (fox prev 274.13 did not tie). ANT facts-only: price/mcap/pxd updated (+2.71%, Schwab 'As of close'), no "
+ 'view, no grade. hi52 extended: ANT 155.07->157.05, ANET 231.83->234.54, V 440.76->447.41, PANW 496.6->500.95, FTNT '
+ "199.41->202.14. SPY 740.23 BOOKED 2026-12-24 (Schwab ETF 'As of close 12/24/2026', prev 734.44 ties). QQQ 680.84 "
+ "BOOKED 2026-12-24 (Schwab ETF 'As of close 12/24/2026'; its stated 12-23 prev 677.26 chains from board's 12-22 "
+ "669.19 x Nasdaq's +1.2% Dec-23 move - fills the 12-23 gap sanity-wise; qqq month-ends untouched). spyHigh unchanged "
+ '779.09. risk series: spy 2026-12-24 = 740.23; ust10 2026-12-24 = 5.03 (mortgagenewsdaily rate bar 5.029 stamped '
+ "12/24 crawled 2:07 PM ET + kalkine post-close wrap '5.02-5.03, within 1bp of Wednesday's 5.03 close' - two dated "
+ 'sources within 0.03). 12-23 ust10 left at 5.02 PROVISIONAL-confirmed: MND implied prior 5.015 supports 5.02; kalkine '
+ 'says 5.03 - sources split by 1bp, not changed. GATE WATCH: 10-year at/above 5.00. HISTORY 12-24 row appended; 12-23 '
+ 'row sha marked 7f5da88. Not a month-end run: BENCH month-ends and dividend factors untouched. Index context: S&P 500 '
+ '7,431-7,433 +0.7% record close, Dow +0.9% record, Nasdaq +0.6% (thestreet pro / fool.com Dec 24 wraps). Next run 31 '
+ 'Dec = YEAR CLOSE duties A+C+D+E. || PREVIOUS ENTRY: Dec 24, 2026 18:40 Bangkok - ASML: extra hold condition on the '
+ '27 Jan rung if the chip export bill becomes law; three watch dates added (bill signature ~2 Jan est., truce 10 Jan, '
+ 'Fed 27 Jan). No price, holding, cash or budget changed.')
 
 GROUPS = ['Hyperscalers & Model Owners',
  'AI Chips & Chip Design',
@@ -5039,7 +5045,7 @@ TOTALS = {'dividendsNote': '27 Dec 2026: +723.97 unidentified credits in cash si
                   'itemised. | Cash dividends after US withholding tax, Mar-Sep 2026 (50 payments, POEMS statements). '
                   'Not included in realized P/L. Earlier months not yet itemised.',
  'dividendsUSD': 1451.36,
- 'fx': 34.236,
+ 'fx': 34.075,
  'inceptionDate': 'Jul 15, 2025',
  'investedEverTHB': 27816622,
  'investedEverUSD': 868120.35,
@@ -6054,23 +6060,24 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
  'items': [{'a': 'TRIGGER',
             'amt': 9000,
             'c': 'standing',
-            'cond': 'LINE RESET 2026-12-21: $330 -> $325 (10-year 4.98% on 2026-12-18; P/E 18.25x). || LINE RESET '
-                    '2026-12-14: $315 -> $330 (10-year 4.88% on 2026-12-11; P/E 18.59x). || LINE RESET 2026-11-30: '
-                    '$330 -> $315 (10-year 4.94% on 2026-11-27; P/E 18.38x). || LINE RESET 2026-11-23: $320 -> $330 '
-                    '(10-year 4.92% on 2026-11-20; P/E 18.45x). || PASSED ALL FOUR 4 Nov: PASS = ALL FOUR. (1) Q3 '
-                    "revenue at or above $2.08bn - the consensus, which is the top of the company's own $2.055-2.085bn "
-                    'range (46-48% growth). Q2 MISSED by $20m; meeting the range is not enough, it must clear it. (2) '
-                    'Adjusted EBITDA margin at or above 80% (guided about 83%) - compute costs must not be eating the '
-                    'margin. (3) NO SECOND GUIDE-DOWN: the Q4 revenue guidance midpoint must be at or above consensus. '
-                    'A second soft guide means the ad-model edge is eroding, not pausing. (4) No new government '
-                    'inquiry or legal action (the SEC closed its inquiry with no action; the Jan 2026 short-seller '
-                    'allegations are disputed). FAIL ANY = no order, stays WATCH, revisit 10 Dec. ⚠️ WHY NOT THE "50% '
-                    'GROWTH" BAR PROPOSED IN CHAT 23 OCT: AppLovin itself guides 46-48%, so a 50% bar would fail by '
-                    'design - corrected before writing. ⚠️ BEFORE 4 NOV: refresh the fair value (board $656.20 equals '
-                    'one August analyst target and is stale) and the flagged fields (revenue growth on the board 66.4% '
-                    'vs reported Q2 52.8%). Context: down about 60% in 2026; beta about 2.5 - expect 15-20% moves on '
-                    'the print either way. || PREVIOUS RULE (replaced): THE NUMBER IS E-COMMERCE PIXEL ADDITIONS - '
-                    'they slowed to ~750 in June from ~950 in May. Growth ran 68>66>59>53>guided 47%. SEC closed its '
+            'cond': 'LINE RESET 2026-12-28: $325 -> $320 (10-year 5.03% on 2026-12-24; P/E 18.08x). || LINE RESET '
+                    '2026-12-21: $330 -> $325 (10-year 4.98% on 2026-12-18; P/E 18.25x). || LINE RESET 2026-12-14: '
+                    '$315 -> $330 (10-year 4.88% on 2026-12-11; P/E 18.59x). || LINE RESET 2026-11-30: $330 -> $315 '
+                    '(10-year 4.94% on 2026-11-27; P/E 18.38x). || LINE RESET 2026-11-23: $320 -> $330 (10-year 4.92% '
+                    'on 2026-11-20; P/E 18.45x). || PASSED ALL FOUR 4 Nov: PASS = ALL FOUR. (1) Q3 revenue at or above '
+                    "$2.08bn - the consensus, which is the top of the company's own $2.055-2.085bn range (46-48% "
+                    'growth). Q2 MISSED by $20m; meeting the range is not enough, it must clear it. (2) Adjusted '
+                    'EBITDA margin at or above 80% (guided about 83%) - compute costs must not be eating the margin. '
+                    '(3) NO SECOND GUIDE-DOWN: the Q4 revenue guidance midpoint must be at or above consensus. A '
+                    'second soft guide means the ad-model edge is eroding, not pausing. (4) No new government inquiry '
+                    'or legal action (the SEC closed its inquiry with no action; the Jan 2026 short-seller allegations '
+                    'are disputed). FAIL ANY = no order, stays WATCH, revisit 10 Dec. ⚠️ WHY NOT THE "50% GROWTH" BAR '
+                    'PROPOSED IN CHAT 23 OCT: AppLovin itself guides 46-48%, so a 50% bar would fail by design - '
+                    'corrected before writing. ⚠️ BEFORE 4 NOV: refresh the fair value (board $656.20 equals one '
+                    'August analyst target and is stale) and the flagged fields (revenue growth on the board 66.4% vs '
+                    'reported Q2 52.8%). Context: down about 60% in 2026; beta about 2.5 - expect 15-20% moves on the '
+                    'print either way. || PREVIOUS RULE (replaced): THE NUMBER IS E-COMMERCE PIXEL ADDITIONS - they '
+                    'slowed to ~750 in June from ~950 in May. Growth ran 68>66>59>53>guided 47%. SEC closed its '
                     'inquiry with no action; CapitalWatch retracted. A SECOND guidance miss means the edge is eroding, '
                     'not pausing. || FUNDING (8 Nov): no new money until Feb 2027 ($100,000). Until then a buy is paid '
                     'only from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 after the 9-11 Nov buys, '
@@ -6080,7 +6087,7 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'dl': 'Standing',
             'k': 'earnings',
             't': 'APP',
-            'w': 'Any close at or below $325 (one method, set 2026-12-21)'},
+            'w': 'Any close at or below $320 (one method, set 2026-12-28)'},
            {'a': 'DECIDE',
             'amt': 6489.31,
             'c': 'planned',
@@ -6967,7 +6974,7 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'd': '',
             'k': 'trigger',
             't': 'AVGO',
-            'w': 'Any close at or below $340 (one method, set 2026-12-21)',
+            'w': 'Any close at or below $340 (one method, set 2026-12-28)',
             'dl': 'Standing - Broadcom, both tests'},
            {'a': 'WATCH',
             'amt': 0,
@@ -9053,7 +9060,7 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'd': '',
             'k': 'trigger',
             't': 'PLTR',
-            'w': 'Any close at or below $34 (one method, set 2026-12-21)'},
+            'w': 'Any close at or below $34 (one method, set 2026-12-28)'},
            {'a': 'TRIGGER',
             'amt': 0,
             'c': 'done',
@@ -12027,22 +12034,22 @@ BUYPLAN = {'hours': 'POEMS follows the US session 21:30 to 04:00 Bangkok. Place 
            'Commission 0.214%, minimum $8.56 - share counts already allow for it.',
            'Send the POEMS confirmation the same day; Claude books the fill.']}
 
-PLINES = {'set': '2026-12-21',
- 'ust10': 4.98,
- 'ust10d': '2026-12-18',
- 'bpe': 18.25,
- 'fx': 34.236,
- 'fxd': '2026-12-18',
- 'src': '10Y: Advisor Perspectives Treasury Yields Snapshot Dec 18 2026 (close 4.98%) + TheStreet Pro Stock Market '
-        "Today Dec 18 2026 (4.98%); USD/THB: tradingeconomics.com/thailand/currency ('rose to 34.2360 on December 18, "
-        "2026')",
+PLINES = {'set': '2026-12-28',
+ 'ust10': 5.03,
+ 'ust10d': '2026-12-24',
+ 'bpe': 18.08,
+ 'fx': 34.075,
+ 'fxd': '2026-12-25',
+ 'src': "10Y 5.03% Thu 24 Dec close (Fri 25 Dec US holiday): journalarta.com 24-Dec close wrap 'ten-year ending at "
+        "5.030%' + TheStreet Pro Stock Market Today 24 Dec 2026 '5.03%' (2:02 PM update, bond early close 2 PM); "
+        "USD/THB 34.075 tradingeconomics.com 'rose to 34.0750 on December 25, 2026'",
  'method': 'Line = lower of (a) fair value x 0.70 and (b) forward EPS x 100/(10-year + 0.5); rounded down ($1 under '
            '$100, $5 to $999, $10 above). Adopted by Salee 22 Nov 2026; reset every Monday with the latest 10-year '
            'close and USD/THB. A hit buys only where a standing line row has money; otherwise it is information.',
- 'lines': {'GOOGL': {'line': 240, 'a': 277.34, 'b': 243.82, 'eps': 13.36, 'fv': 396.2, 'by': 'b', 'pxset': 282.49},
-           'MSFT': {'line': 360, 'a': 443.02, 'b': 361.35, 'eps': 19.8, 'fv': 632.89, 'by': 'b', 'pxset': 452.15},
-           'AMZN': {'line': 170, 'a': 229.04, 'b': 171.55, 'eps': 9.4, 'fv': 327.2, 'by': 'b', 'pxset': 264.38},
-           'META': {'line': 595, 'a': 595.33, 'b': 601.15, 'eps': 32.94, 'fv': 850.47, 'by': 'a', 'pxset': 712.46},
+ 'lines': {'GOOGL': {'line': 240, 'a': 277.34, 'b': 241.55, 'eps': 13.36, 'fv': 396.2, 'by': 'b', 'pxset': 292.91},
+           'MSFT': {'line': 355, 'a': 443.02, 'b': 357.98, 'eps': 19.8, 'fv': 632.89, 'by': 'b', 'pxset': 466.63},
+           'AMZN': {'line': 165, 'a': 229.04, 'b': 169.95, 'eps': 9.4, 'fv': 327.2, 'by': 'b', 'pxset': 274.21},
+           'META': {'line': 585, 'a': 588.62, 'b': 595.92, 'eps': 32.96, 'fv': 840.88, 'by': 'a', 'pxset': 736.89},
            'ANT': {'line': None,
                    'a': None,
                    'b': None,
@@ -12050,72 +12057,72 @@ PLINES = {'set': '2026-12-21',
                    'fv': None,
                    'by': None,
                    'why': 'not graded - Anthropic conflict (facts only)'},
-           'NVDA': {'line': 160, 'a': 162.45, 'b': 219.91, 'eps': 12.05, 'fv': 232.07, 'by': 'a', 'pxset': 141.22},
-           'AVGO': {'line': 340, 'a': 341.99, 'b': 351.68, 'eps': 19.27, 'fv': 488.56, 'by': 'a', 'pxset': 391.05},
-           'AMD': {'line': 200, 'a': 466.63, 'b': 202.76, 'eps': 11.11, 'fv': 666.61, 'by': 'b', 'pxset': 512.84},
-           'ARM': {'line': 43, 'a': 200.65, 'b': 43.62, 'eps': 2.39, 'fv': 286.65, 'by': 'b', 'pxset': 195.25},
-           'MRVL': {'line': 100, 'a': 186.18, 'b': 102.93, 'eps': 5.64, 'fv': 265.97, 'by': 'b', 'pxset': 175.2},
-           'CDNS': {'line': 155, 'a': 300.09, 'b': 156.95, 'eps': 8.6, 'fv': 428.7, 'by': 'b', 'pxset': 324.33},
-           'SNPS': {'line': 345, 'a': 417.99, 'b': 348.21, 'eps': 19.08, 'fv': 597.13, 'by': 'b', 'pxset': 480.88},
-           'MPWR': {'line': 585, 'a': 1246.88, 'b': 589.66, 'eps': 32.31, 'fv': 1781.25, 'by': 'b', 'pxset': 1537.67},
-           'TSM': {'line': 385, 'a': 385.0, 'b': 389.09, 'eps': 21.32, 'fv': 550.0, 'by': 'a', 'pxset': 355.06},
-           'ASML': {'line': 1150, 'a': 1741.14, 'b': 1159.42, 'eps': 63.53, 'fv': 2487.35, 'by': 'b', 'pxset': 1434.43},
-           'LRCX': {'line': 185, 'a': 251.64, 'b': 187.61, 'eps': 10.28, 'fv': 359.48, 'by': 'b', 'pxset': 197.18},
-           'AMAT': {'line': 345, 'a': 385.58, 'b': 349.85, 'eps': 19.17, 'fv': 550.83, 'by': 'b', 'pxset': 328.26},
-           'KLAC': {'line': 99, 'a': 147.7, 'b': 99.64, 'eps': 5.46, 'fv': 211.0, 'by': 'b', 'pxset': 152.82},
-           'TER': {'line': 170, 'a': 296.57, 'b': 170.09, 'eps': 9.32, 'fv': 423.67, 'by': 'b', 'pxset': 245.48},
-           'MU': {'line': 980, 'a': 983.91, 'b': 3220.21, 'eps': 176.45, 'fv': 1405.58, 'by': 'a', 'pxset': 806.37},
-           'SNDK': {'line': 170, 'a': 174.45, 'b': 491.29, 'eps': 26.92, 'fv': 249.22, 'by': 'a', 'pxset': 92.32},
-           'STX': {'line': 635, 'a': 679.35, 'b': 637.29, 'eps': 34.92, 'fv': 970.5, 'by': 'b', 'pxset': 613.57},
-           'ANET': {'line': 84, 'a': 176.68, 'b': 84.86, 'eps': 4.65, 'fv': 252.4, 'by': 'b', 'pxset': 226.2},
-           'APH': {'line': 54, 'a': 74.76, 'b': 54.38, 'eps': 2.98, 'fv': 106.8, 'by': 'b', 'pxset': 78.62},
-           'GLW': {'line': 68, 'a': 118.88, 'b': 68.62, 'eps': 3.76, 'fv': 169.83, 'by': 'b', 'pxset': 111.62},
-           'LITE': {'line': 395, 'a': 692.95, 'b': 397.49, 'eps': 21.78, 'fv': 989.93, 'by': 'b', 'pxset': 691.19},
-           'COHR': {'line': 170, 'a': 241.85, 'b': 171.55, 'eps': 9.4, 'fv': 345.5, 'by': 'b', 'pxset': 293.34},
-           'ALAB': {'line': 100, 'a': 246.84, 'b': 102.56, 'eps': 5.62, 'fv': 352.63, 'by': 'b', 'pxset': 240.62},
-           'CRDO': {'line': 130, 'a': 140.78, 'b': 133.22, 'eps': 7.3, 'fv': 201.11, 'by': 'b', 'pxset': 102.41},
-           'FN': {'line': 330, 'a': 385.1, 'b': 333.43, 'eps': 18.27, 'fv': 550.14, 'by': 'b', 'pxset': 387.4},
-           'FSLR': {'line': 170, 'a': 170.55, 'b': 384.34, 'eps': 21.06, 'fv': 243.64, 'by': 'a', 'pxset': 149.51},
-           'CGNX': {'line': 32, 'a': 49.27, 'b': 32.67, 'eps': 1.79, 'fv': 70.38, 'by': 'b', 'pxset': 49.33},
-           'SPCX': {'line': 51, 'a': 183.74, 'b': 51.46, 'eps': 2.82, 'fv': 262.48, 'by': 'b', 'pxset': 154.0},
+           'NVDA': {'line': 160, 'a': 162.45, 'b': 217.86, 'eps': 12.05, 'fv': 232.07, 'by': 'a', 'pxset': 141.83},
+           'AVGO': {'line': 340, 'a': 341.99, 'b': 348.4, 'eps': 19.27, 'fv': 488.56, 'by': 'a', 'pxset': 398.38},
+           'AMD': {'line': 200, 'a': 466.63, 'b': 201.05, 'eps': 11.12, 'fv': 666.61, 'by': 'b', 'pxset': 481.1},
+           'ARM': {'line': 43, 'a': 200.65, 'b': 43.21, 'eps': 2.39, 'fv': 286.65, 'by': 'b', 'pxset': 184.79},
+           'MRVL': {'line': 100, 'a': 186.18, 'b': 101.97, 'eps': 5.64, 'fv': 265.97, 'by': 'b', 'pxset': 160.61},
+           'CDNS': {'line': 155, 'a': 300.09, 'b': 155.49, 'eps': 8.6, 'fv': 428.7, 'by': 'b', 'pxset': 279.62},
+           'SNPS': {'line': 340, 'a': 416.55, 'b': 344.97, 'eps': 19.08, 'fv': 595.07, 'by': 'b', 'pxset': 425.73},
+           'MPWR': {'line': 580, 'a': 1246.88, 'b': 584.16, 'eps': 32.31, 'fv': 1781.25, 'by': 'b', 'pxset': 1435.27},
+           'TSM': {'line': 385, 'a': 385.0, 'b': 385.47, 'eps': 21.32, 'fv': 550.0, 'by': 'a', 'pxset': 348.11},
+           'ASML': {'line': 1140, 'a': 1741.14, 'b': 1148.26, 'eps': 63.51, 'fv': 2487.35, 'by': 'b', 'pxset': 1344.54},
+           'LRCX': {'line': 185, 'a': 251.64, 'b': 185.86, 'eps': 10.28, 'fv': 359.48, 'by': 'b', 'pxset': 179.05},
+           'AMAT': {'line': 345, 'a': 377.78, 'b': 346.77, 'eps': 19.18, 'fv': 539.69, 'by': 'b', 'pxset': 297.52},
+           'KLAC': {'line': 98, 'a': 147.7, 'b': 98.72, 'eps': 5.46, 'fv': 211.0, 'by': 'b', 'pxset': 138.6},
+           'TER': {'line': 165, 'a': 296.57, 'b': 168.51, 'eps': 9.32, 'fv': 423.67, 'by': 'b', 'pxset': 220.35},
+           'MU': {'line': 905, 'a': 909.3, 'b': 3479.5, 'eps': 192.45, 'fv': 1299, 'by': 'a', 'pxset': 760.19},
+           'SNDK': {'line': 170, 'a': 174.45, 'b': 485.09, 'eps': 26.83, 'fv': 249.22, 'by': 'a', 'pxset': 87.46},
+           'STX': {'line': 630, 'a': 679.35, 'b': 631.35, 'eps': 34.92, 'fv': 970.5, 'by': 'b', 'pxset': 601.03},
+           'ANET': {'line': 84, 'a': 176.68, 'b': 84.07, 'eps': 4.65, 'fv': 252.4, 'by': 'b', 'pxset': 234.54},
+           'APH': {'line': 53, 'a': 74.76, 'b': 53.88, 'eps': 2.98, 'fv': 106.8, 'by': 'b', 'pxset': 78.47},
+           'GLW': {'line': 67, 'a': 118.88, 'b': 67.98, 'eps': 3.76, 'fv': 169.83, 'by': 'b', 'pxset': 107.11},
+           'LITE': {'line': 390, 'a': 692.95, 'b': 393.78, 'eps': 21.78, 'fv': 989.93, 'by': 'b', 'pxset': 632.33},
+           'COHR': {'line': 165, 'a': 241.85, 'b': 169.95, 'eps': 9.4, 'fv': 345.5, 'by': 'b', 'pxset': 257.4},
+           'ALAB': {'line': 100, 'a': 246.84, 'b': 101.61, 'eps': 5.62, 'fv': 352.63, 'by': 'b', 'pxset': 207.05},
+           'CRDO': {'line': 130, 'a': 140.78, 'b': 131.98, 'eps': 7.3, 'fv': 201.11, 'by': 'b', 'pxset': 94.15},
+           'FN': {'line': 330, 'a': 385.1, 'b': 330.32, 'eps': 18.27, 'fv': 550.14, 'by': 'b', 'pxset': 348.47},
+           'FSLR': {'line': 170, 'a': 170.55, 'b': 380.95, 'eps': 21.07, 'fv': 243.64, 'by': 'a', 'pxset': 149.78},
+           'CGNX': {'line': 32, 'a': 49.27, 'b': 32.36, 'eps': 1.79, 'fv': 70.38, 'by': 'b', 'pxset': 48.78},
+           'SPCX': {'line': 50, 'a': 183.74, 'b': 50.99, 'eps': 2.82, 'fv': 262.48, 'by': 'b', 'pxset': 155.15},
            'RKLB': {'line': None,
-                    'a': 63.93,
+                    'a': 63.22,
                     'b': None,
                     'eps': None,
-                    'fv': 91.33,
+                    'fv': 90.32,
                     'by': None,
                     'why': 'no forward earnings - no line'},
-           'PLTR': {'line': 34, 'a': 160.97, 'b': 34.67, 'eps': 1.9, 'fv': 229.96, 'by': 'b', 'pxset': 204.26},
-           'LHX': {'line': 230, 'a': 232.98, 'b': 230.13, 'eps': 12.61, 'fv': 332.83, 'by': 'b', 'pxset': 264.01},
-           'KTOS': {'line': 17, 'a': 49.31, 'b': 17.34, 'eps': 0.95, 'fv': 70.45, 'by': 'b', 'pxset': 33.49},
-           'AVAV': {'line': 66, 'a': 141.79, 'b': 66.8, 'eps': 3.66, 'fv': 202.56, 'by': 'b', 'pxset': 137.33},
-           'DDOG': {'line': 48, 'a': 194.54, 'b': 48.36, 'eps': 2.65, 'fv': 277.92, 'by': 'b', 'pxset': 203.12},
-           'ISRG': {'line': 215, 'a': 341.94, 'b': 219.91, 'eps': 12.05, 'fv': 488.48, 'by': 'b', 'pxset': 417.49},
-           'TSLA': {'line': 38, 'a': 285.76, 'b': 38.87, 'eps': 2.13, 'fv': 408.23, 'by': 'b', 'pxset': 393.33},
-           'ORCL': {'line': 140, 'a': 143.05, 'b': 148.74, 'eps': 8.15, 'fv': 204.36, 'by': 'a', 'pxset': 120.46},
-           'V': {'line': 265, 'a': 319.7, 'b': 266.08, 'eps': 14.58, 'fv': 456.71, 'by': 'b', 'pxset': 428.21},
-           'HOOD': {'line': 45, 'a': 84.0, 'b': 45.44, 'eps': 2.49, 'fv': 120.0, 'by': 'b', 'pxset': 73.14},
-           'PANW': {'line': 76, 'a': 308.92, 'b': 76.28, 'eps': 4.18, 'fv': 441.31, 'by': 'b', 'pxset': 487.45},
-           'CRWD': {'line': 23, 'a': 188.28, 'b': 23.0, 'eps': 1.26, 'fv': 268.97, 'by': 'b', 'pxset': 255.14},
-           'FTNT': {'line': 64, 'a': 110.76, 'b': 64.06, 'eps': 3.51, 'fv': 158.23, 'by': 'b', 'pxset': 189.82},
-           'NET': {'line': 27, 'a': 250.01, 'b': 27.01, 'eps': 1.48, 'fv': 357.16, 'by': 'b', 'pxset': 374.83},
-           'BWXT': {'line': 90, 'a': 129.94, 'b': 90.89, 'eps': 4.98, 'fv': 185.63, 'by': 'b', 'pxset': 136.01},
-           'GEV': {'line': 380, 'a': 780.54, 'b': 383.43, 'eps': 21.01, 'fv': 1115.06, 'by': 'b', 'pxset': 817.66},
-           'ETN': {'line': 275, 'a': 333.63, 'b': 276.67, 'eps': 15.16, 'fv': 476.62, 'by': 'b', 'pxset': 335.34},
-           'VRT': {'line': 140, 'a': 213.23, 'b': 144.72, 'eps': 7.93, 'fv': 304.61, 'by': 'b', 'pxset': 191.81},
-           'PWR': {'line': 335, 'a': 554.98, 'b': 339.27, 'eps': 18.59, 'fv': 792.83, 'by': 'b', 'pxset': 658.01},
-           'BE': {'line': 88, 'a': 201.77, 'b': 88.51, 'eps': 4.85, 'fv': 288.24, 'by': 'b', 'pxset': 212.87},
-           'CEG': {'line': 230, 'a': 233.39, 'b': 230.68, 'eps': 12.64, 'fv': 333.41, 'by': 'b', 'pxset': 273.67},
-           'VST': {'line': 130, 'a': 134.84, 'b': 172.46, 'eps': 9.45, 'fv': 192.63, 'by': 'a', 'pxset': 139.86},
-           'AAPL': {'line': 165, 'a': 240.06, 'b': 167.35, 'eps': 9.17, 'fv': 342.95, 'by': 'b', 'pxset': 337.76},
-           'NFLX': {'line': 58, 'a': 58.38, 'b': 65.52, 'eps': 3.59, 'fv': 83.4, 'by': 'a', 'pxset': 61.53},
-           'APP': {'line': 325, 'a': 334.8, 'b': 327.59, 'eps': 17.95, 'fv': 478.28, 'by': 'b', 'pxset': 491.71},
-           'SE': {'line': 71, 'a': 89.94, 'b': 71.54, 'eps': 3.92, 'fv': 128.48, 'by': 'b', 'pxset': 74.94},
-           'CAT': {'line': 525, 'a': 556.08, 'b': 528.88, 'eps': 28.98, 'fv': 794.4, 'by': 'b', 'pxset': 571.11},
-           'GE': {'line': 160, 'a': 270.5, 'b': 162.24, 'eps': 8.89, 'fv': 386.43, 'by': 'b', 'pxset': 339.44},
-           'STRL': {'line': 405, 'a': 438.2, 'b': 409.9, 'eps': 22.46, 'fv': 626.0, 'by': 'b', 'pxset': 316.86},
-           'TSEM': {'line': 94, 'a': 189.88, 'b': 94.17, 'eps': 5.16, 'fv': 271.25, 'by': 'b', 'pxset': 146.83},
-           'CIEN': {'line': 215, 'a': 327.66, 'b': 216.44, 'eps': 11.86, 'fv': 468.08, 'by': 'b', 'pxset': 293.31}},
+           'PLTR': {'line': 34, 'a': 156.84, 'b': 34.35, 'eps': 1.9, 'fv': 224.06, 'by': 'b', 'pxset': 208.16},
+           'LHX': {'line': 225, 'a': 227.14, 'b': 227.81, 'eps': 12.6, 'fv': 324.48, 'by': 'a', 'pxset': 274.75},
+           'KTOS': {'line': 17, 'a': 49.31, 'b': 17.18, 'eps': 0.95, 'fv': 70.45, 'by': 'b', 'pxset': 33.61},
+           'AVAV': {'line': 66, 'a': 141.79, 'b': 66.17, 'eps': 3.66, 'fv': 202.56, 'by': 'b', 'pxset': 135.39},
+           'DDOG': {'line': 47, 'a': 194.54, 'b': 47.91, 'eps': 2.65, 'fv': 277.92, 'by': 'b', 'pxset': 196.83},
+           'ISRG': {'line': 215, 'a': 341.94, 'b': 217.68, 'eps': 12.04, 'fv': 488.48, 'by': 'b', 'pxset': 438.28},
+           'TSLA': {'line': 38, 'a': 284.84, 'b': 38.51, 'eps': 2.13, 'fv': 406.91, 'by': 'b', 'pxset': 393.52},
+           'ORCL': {'line': 140, 'a': 143.05, 'b': 147.35, 'eps': 8.15, 'fv': 204.36, 'by': 'a', 'pxset': 120.04},
+           'V': {'line': 260, 'a': 319.7, 'b': 263.61, 'eps': 14.58, 'fv': 456.71, 'by': 'b', 'pxset': 447.41},
+           'HOOD': {'line': 45, 'a': 84.0, 'b': 45.02, 'eps': 2.49, 'fv': 120.0, 'by': 'b', 'pxset': 76.64},
+           'PANW': {'line': 75, 'a': 308.92, 'b': 75.57, 'eps': 4.18, 'fv': 441.31, 'by': 'b', 'pxset': 500.95},
+           'CRWD': {'line': 22, 'a': 188.28, 'b': 22.78, 'eps': 1.26, 'fv': 268.97, 'by': 'b', 'pxset': 259.64},
+           'FTNT': {'line': 63, 'a': 110.76, 'b': 63.46, 'eps': 3.51, 'fv': 158.23, 'by': 'b', 'pxset': 202.14},
+           'NET': {'line': 26, 'a': 250.01, 'b': 26.76, 'eps': 1.48, 'fv': 357.16, 'by': 'b', 'pxset': 396.92},
+           'BWXT': {'line': 90, 'a': 129.94, 'b': 90.04, 'eps': 4.98, 'fv': 185.63, 'by': 'b', 'pxset': 141.05},
+           'GEV': {'line': 380, 'a': 780.54, 'b': 380.04, 'eps': 21.02, 'fv': 1115.06, 'by': 'b', 'pxset': 813.74},
+           'ETN': {'line': 270, 'a': 305.52, 'b': 274.09, 'eps': 15.16, 'fv': 436.46, 'by': 'b', 'pxset': 335.28},
+           'VRT': {'line': 140, 'a': 213.23, 'b': 143.56, 'eps': 7.94, 'fv': 304.61, 'by': 'b', 'pxset': 185.55},
+           'PWR': {'line': 335, 'a': 554.98, 'b': 336.11, 'eps': 18.59, 'fv': 792.83, 'by': 'b', 'pxset': 667.85},
+           'BE': {'line': 87, 'a': 201.77, 'b': 87.69, 'eps': 4.85, 'fv': 288.24, 'by': 'b', 'pxset': 212.42},
+           'CEG': {'line': 225, 'a': 233.39, 'b': 228.53, 'eps': 12.64, 'fv': 333.41, 'by': 'b', 'pxset': 280.66},
+           'VST': {'line': 130, 'a': 134.84, 'b': 170.68, 'eps': 9.44, 'fv': 192.63, 'by': 'a', 'pxset': 148.74},
+           'AAPL': {'line': 165, 'a': 245.23, 'b': 165.79, 'eps': 9.17, 'fv': 350.33, 'by': 'b', 'pxset': 345.67},
+           'NFLX': {'line': 58, 'a': 58.38, 'b': 64.91, 'eps': 3.59, 'fv': 83.4, 'by': 'a', 'pxset': 65.59},
+           'APP': {'line': 320, 'a': 334.8, 'b': 324.54, 'eps': 17.95, 'fv': 478.28, 'by': 'b', 'pxset': 505.65},
+           'SE': {'line': 70, 'a': 89.94, 'b': 70.87, 'eps': 3.92, 'fv': 128.48, 'by': 'b', 'pxset': 76.81},
+           'CAT': {'line': 520, 'a': 556.08, 'b': 523.96, 'eps': 28.98, 'fv': 794.4, 'by': 'b', 'pxset': 588.78},
+           'GE': {'line': 160, 'a': 270.5, 'b': 160.73, 'eps': 8.89, 'fv': 386.43, 'by': 'b', 'pxset': 360.12},
+           'STRL': {'line': 405, 'a': 438.2, 'b': 405.9, 'eps': 22.45, 'fv': 626.0, 'by': 'b', 'pxset': 292.81},
+           'TSEM': {'line': 93, 'a': 189.88, 'b': 93.29, 'eps': 5.16, 'fv': 271.25, 'by': 'b', 'pxset': 133.07},
+           'CIEN': {'line': 210, 'a': 327.66, 'b': 214.43, 'eps': 11.86, 'fv': 468.08, 'by': 'b', 'pxset': 267.35}},
  'history': [{'set': '2026-11-23',
               'ust10': 4.92,
               'ust10d': '2026-11-20',
@@ -12151,7 +12158,13 @@ PLINES = {'set': '2026-12-21',
               'ust10d': '2026-12-11',
               'bpe': 18.59,
               'fx': 33.951,
-              'fxd': '2026-12-11'}]}
+              'fxd': '2026-12-11'},
+             {'set': '2026-12-21',
+              'ust10': 4.98,
+              'ust10d': '2026-12-18',
+              'bpe': 18.25,
+              'fx': 34.236,
+              'fxd': '2026-12-18'}]}
 
 METRICS3 = M3  # alias: per-ticker pfcf / ev (EV/EBITDA) / de (Debt/Equity)
 
