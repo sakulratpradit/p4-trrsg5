@@ -4,7 +4,7 @@ GATE WATCH: 10-year near or above 5.00% (booked 5.07 for 2026-12-29)
 
 - Run time (UTC): 2026-12-30 ~01:00 (00:30 scheduled run)
 - Trading date recorded: 2026-12-29 (Tuesday, full session)
-- Result: PUSHED (commit hash below)
+- Result: PUSHED, commit 14de250
 - Prices changed: 65 of 65 (all booked, none unresolved), plus SPY 736.27, QQQ 674.72, 10Y 5.07
 - Largest move: ALAB -5.31% (then MU -4.54%, CRDO -4.08%, ARM -3.92%, TER -3.40%); no mover >= 6%, no --allow needed
 - Sanity gate: PASS first run, nothing blocked
