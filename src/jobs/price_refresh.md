@@ -288,6 +288,10 @@ E. LAST TRADING DAY OF THE YEAR (2026: Thu 31 Dec; 2027: Fri 31 Dec; 2028: Fri 2
      3. Every held ticker's yr[<year>]['cd'] is that date (duty A); list any that is not.
      4. Report in the status doc, under a line "YEAR CLOSE <year>": the HISTORY mv, the two index values,
         the two factors, and anything missing.
+     5. SGOV year-end price for the "incl. dividends & SGOV" line (added 31 Dec 2026): set
+        TOTALS['yearExtra']['<year>']['sgov']['endPx'] = SGOV's official close on the year's last session, and
+        CASH['parked']['mark'] / ['markDate'] to the same. Without endPx the closed year's line keeps moving with
+        the live SGOV price. If no dated close is found, leave endPx out and say so; do not guess.
    If the run cannot do one of these, say which in the FIRST line of the status doc. Do not guess a value.
 
 F. FIRST TRADING DAY OF THE YEAR (2027: Mon 4 Jan; 2028: Mon 3 Jan) - in addition to duty B.
