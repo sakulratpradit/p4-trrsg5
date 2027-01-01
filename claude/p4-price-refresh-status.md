@@ -1,29 +1,33 @@
-YEAR CLOSE 2026 INCOMPLETE IN TWO PLACES: (1) SNDK unresolved — its yr 2026 close is frozen at 12-30 until a later run books the 12-31 close and hand-fixes yr per duty A; (2) SGOV year-end price (duty E.5) NOT booked — no dated 12-31 close found anywhere; TOTALS.yearExtra.2026.sgov.endPx left unset, fill on a later run.
-GATE WATCH: 10-year near or above 5.00% — 5.21 booked for 2026-12-31 (year-end spike; first year-end close above 5% since 2001).
+GATE WATCH: 10-year near or above 5.00% — 5.21 booked 2026-12-31 (by the 00:30 run; first year-end close above 5% since 2001).
 
-# P4 price refresh status
+# P4 price refresh — status
 
-- Run time (UTC): 2027-01-01 ~00:30 job (YEAR-CLOSE run, duties A+C+D+E)
-- Trading date recorded: 2026-12-31 (Thursday, 2026's last session; full regular session, 4:00 PM ET close)
-- Result: PUSHED
-- Commit: 9c0b651 on main, fast-forward da1a207..9c0b651; status doc follows in its own commit
-- First check: all 65 tickers were at pxd 2026-12-30 — no earlier run had booked 12-31, so the full refresh ran.
-- Prices changed: 64 of 65, plus SPY 723.41 (-0.85%) and QQQ 662.52 (-1.06%), both booked 2026-12-31 with exact prev-close ties.
-- Largest moves: ANT -5.65% (144.70; under the 6% gate, and double-sourced: stocktitan 4:16 PM close update + fool wrap bar agree), SE +3.01%, GE -2.98%, RKLB -2.82%, VST -2.67%, MU -2.61%. No mover >= 6%; no --allow needed. Sanity gate: PASS (exit 0).
-- UNRESOLVED: SNDK. Every reachable source was an intraday capture (schwab 3:36pm 83.84, stockanalysis quote 3:52pm 83.28, coinglass 3:20pm 84.14, indmoney 3:59pm 83.85 — one minute before the bell, the exact print type rejected on 12-30, 247wallst 10am widget 83.77, marketbeat intraday headline -2.1%). Price left at 85.55 / pxd 2026-12-30 per the leave-unchanged rule. NEXT RUN: book the 12-31 close, then set yr['2026']['c']/['cd'] by hand from a validated source (duty A) — SNDK is watch-only (no shares), so HISTORY and the year's mv are unaffected.
-- Quote page vs history disagreements / decode notes: stockanalysis quote pages were stale stored copies nearly everywhere (cache lottery), so closes came from dated alternatives per the standing fallback: stocktitan overview+/company/ "Regular close December 31, 2026" pages (39 names), schwab research "As of 4:00pm ET 12/31/2026" (TER, CDNS, PANW, GE, ETN, MPWR; GLW stamped 4:02pm — post-close print, prev ties exactly), fool quote pages fetched live after the close (dated Last-close-2026-12-31 rows: GOOGL, HOOD, V, NFLX; official Previous-Close-field decode per the 29-Dec precedent: MU 680.03 vs 680.04 arithmetic, AMAT 286.24 vs 286.17, APP 493.24 vs 493.52 — 28c, widest, FAQ corroborates field; FN, LHX, NET, BWXT, PLTR, SPCX, ISRG twice-fetched agreeing, STRL corroborated exactly by stockopedia "Updated 1 Jan 2027"). MSFT 457.31 from three agreeing post-close sources (marketalleys closing tape stamped 21:00-21:01 UTC, fool wrap quote bar 4:53pm, marketbeat dated -1.1% headline). GOOGL: marketalleys 21:00 UTC snapshot 280.87 vs fool dated last-close row 281.25 — dated closing-auction row taken. MPWR: schwab prev 1403.98 vs board 1405.98 = exactly the $2.00 Q4 dividend ex 12-31 (finviz/heygotrade/kalkine headlines confirm); close 1383.47 booked, raw move -1.60%.
-- Derived rewrites: pe/ps recomputed and fpe/peg/M3-pfcf scaled for all 64 changed tickers; mcapB scaled by the price ratio. hi52/lo52: no extensions (all closes inside stored ranges). ANT facts-only: price/mcap/pxd only, no view, no grade.
-- HISTORY: 2026-12-31 row appended — n 36, mv 740,257.82, cost 763,111.29, unreal -22,853.47 (-2.99%), real 6,263.88, net -16,589.59, cash 1,991.38. Previous (12-30) row sha marked f1166ab.
+- **Run time (UTC):** 2027-01-01 ~04:10 (03:30 retry slot)
+- **Trading date recorded:** 2026-12-31 (last trading day of 2026 — YEAR-CLOSE retry run)
+- **PUSHED:** yes — commit `fb47bcc` (on top of `bf4f9c4`, no conflicts, no force)
+- **Prices changed this run:** 1 — SNDK 85.55 → 83.77 (-2.08%), pxd 2026-12-31. Board now 65/65 at 2026-12-31.
+- **Unresolved tickers:** none.
 
-YEAR CLOSE 2026 (duty E):
-- End value (HISTORY 12-31 mv): 740,257.82; this is also 2027's start value. TOTALS.yearEnd[2026] auto-froze on this build (36 positions, mv 740,257.81).
-- Index values: BENCH spy 2026-12 = 725.75, qqq 2026-12 = 663.70 (dividends included, written AFTER the December factors per duty D).
-- Factors (duty D): spyAdj 1.0 -> 1.00323 (SPY dividend 2.33653 ex 2026-12-18; stockanalysis dividend page, actual figure — marketchameleon still showed a projection), qqqAdj 1.0 -> 1.001783 (QQQ dividend 1.1812 ex 2026-12-21; marketchameleon + coincodex agree). BENCH note appended.
-- yr 2026 cd check (duty A/E.3): 64 of 65 at 2026-12-31; SNDK frozen at 2026-12-30 (see UNRESOLVED above).
-- SGOV year-end (duty E.5): NOT BOOKED. iShares official page still "as of Dec 30, 2026" (NAV 100.4052, close 100.40); schwab ETF page an October copy; stockanalysis/financialcontent copies stale or undated. endPx left unset — the closed year's "incl. dividends & SGOV" line keeps moving with the live SGOV mark (100.40, 12-30) until a later run books the dated 12-31 close and sets endPx + CASH.parked.mark/markDate.
-- Risk series: spy 2026-12-31 = 723.41; ust10 2026-12-31 = 5.21 — two dated post-close sources agree (stocktitan 4:20 PM update "5.21%, Treasury Department daily measure, up from 5.06% Wednesday"; financialmarkets.com 19:45 UTC "rose to about 5.21% as trading wrapped up"); globaleye24 22:03 UTC wrap says "closed 2026 at 5.20%" (within 0.03, noted). The fool wrap's "5.06%" was the 12-30 FRED observation, not the 12-31 close — yields spiked on the +7% oil / +10% copper-tariff session.
-- Duty F reminder for the Mon 4 Jan 2027 run: write yr['2027']['o'] for all tickers from the /history/ table's 1/4 open (duty B), and check "Performance by year" shows 2026 closed (no "so far") and 2027 "so far" with Start = 740,257.82.
+## What this run did
+The 00:30 run (commit `9c0b651`) had already booked 64/65 closes plus SPY/QQQ, December month-end + dividend factors (duties C+D), the 10-year (5.21), and the 12-31 HISTORY row. This run booked only the two flagged leftovers:
 
-- Sources stale/broken this run: stockanalysis quote pages (stored copies Dec 4-30 on most names; went live late in the run — QQQ close and SNDK intraday came from fresh copies), stocktitan overview pages (~half served Dec 18-30 stored copies; the /company/ URL variant broke the lottery on 8 names), fool quote pages (mixed; live copies carried dated 12-31 rows), google finance (stored copies from Sep-Oct + a bot-check page; unusable), marketscreener all regional mirrors (Nov-Dec stored copies), financialcontent (Oct/Dec copies), tradingeconomics (Dec-30 copy), seattletimes (client error), fool NASDAQ/NFLX company-page variant (Oct 2025 junk). WebSearch allowed_domains quirk and WebFetch provenance rule held as documented.
-- Live page NOT verified this run: sandbox proxy blocks sakulratpradit.github.io (HTTP 403), WebFetch provenance permission for the pages URL was withdrawn (unattended run), and the Pages API path is blocked by the proxy. Remote verified instead: origin/main is 9c0b651 and its index.html carries the 12-31 prices and the year-close ASOF. Pages deploys from main; the 03:30 run should eyeball the live page if it can.
-- NEXT RUN (03:30 retry): (1) SNDK 12-31 close + yr 2026 hand-fix; (2) SGOV 12-31 close -> yearExtra endPx + parked mark; (3) verify live page renders. Everything else is booked — do not touch SPY/QQQ/BENCH/factors/HISTORY/ust10 again.
+1. **SNDK 83.77 (2026-12-31).** Primary: stocktitan overview "Regular close December 31, 2026" 83.77, -1.78 (-2.08%), stated previous close 85.55 ties the board's 12-30 close exactly; close inside day range 82.88–86.57; volume 69.1M normal. Corroboration: startupfortune year-end article (published 1 Jan 2027, "closed Thursday, December 31, at $83.77") and marketbeat's dated 12-31 "-2.1%" headline. Derived: mcapB 101.32→99.21 (same ratio), pe 5.45→5.34, ps 3.5→3.42, fpe 3.19→3.12; peg None; M3 empty; hi52/lo52 unchanged. Watch-only (no shares) — HISTORY unaffected. yr2026 c/cd froze at 83.77 / 2026-12-31 on this build, so **duty A needed no hand-fix**.
+2. **SGOV year-end price booked (duty E.5): endPx = 100.46.** TheStreet Pro quote "At close Dec 31, 4:01 PM ET" 100.46 +0.06 (+0.06%); implied previous close 100.40 ties the POEMS 12-30 mark exactly; iShares official NAV 100.4552 as of 12-31 corroborates within a cent (iShares' own market-close field was still "as of Dec 30"). Also set CASH.parked mark/markDate = 100.46 / 2026-12-31. The closed year's "incl. dividends & SGOV" line is now frozen.
+
+Sanity gate: **PASS** (1 move, -2.08%, under the 6% threshold; nothing blocked, no --allow used).
+
+## YEAR CLOSE 2026 (duty E — all five items now complete)
+- HISTORY 2026-12-31 row: n=36, **mv 740,257.82**, cost 763,111.29, cash 1,991.38 (year's end value = 2027's start value)
+- Index month-ends: BENCH spy 2026-12 = **725.75**, qqq 2026-12 = **663.70** (dividends included)
+- Factors after December duty D: spyAdj **1.00323**, qqqAdj **1.001783**
+- yr2026 cd = 2026-12-31 for **all 65 tickers** (SNDK was the last, fixed this run)
+- SGOV endPx **100.46** booked (was the one item missing after 00:30)
+
+## Stale / broken sources this run
+stockanalysis (SNDK quote intraday 3:52 PM, SNDK history ends Dec 24, SGOV quote Dec 18, SGOV history Dec 4), google finance (Oct-21 / Jun-10 caches; beta form blocked by a verification interstitial), benzinga SGOV (Feb-2025 cache), schwab SGOV (Oct-9 cache), foxbusiness SGOV (Dec-30 intraday, internally inconsistent), fourpercentrule (Dec 22), digrin (monthly only), stockmarketwatch (no data).
+
+## Could not be done
+- **Live-page render check not completed.** The push to main succeeded, but the GitHub Pages build-status API is not permitted through the sandbox proxy, and WebFetch could not establish provenance for the live URL in an unattended run. The pushed index.html passed the sanity gate and is byte-identical to the verified build; still, nobody has eyeballed the rendered page this run.
+
+## Next run duties
+Mon 4 Jan 2027 = FIRST TRADING DAY: duty B (write yr 2027 'o' for all 65 tickers from the history-table open) + duty F (check "Performance by year" shows 2026 closed without "so far" and 2027 "so far" with Start = 2026 End = 740,257.82 + cash).
