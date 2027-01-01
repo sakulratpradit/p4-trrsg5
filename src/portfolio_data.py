@@ -3,67 +3,69 @@ Edit values here, then run gen_dashboard.py to regenerate the dashboard.
 Do NOT change ticker/name/ex/g or POS (positions) during fundamentals refreshes.
 """
 
-ASOF = ('Jan 1, 2027 19:05 Bangkok - BOARD DECISION: February 2027 money cut from $100,000 to $50,000; further money '
- 'reconsidered in April after Q1. Funding total 910,730.04 -> 860,730.04. No price, holding, cash or stock budget '
- 'changed. || PREVIOUS ENTRY: Jan 1, 2027 (03:30 UTC price-refresh job, SNDK + SGOV retry) - THU 31 DEC 2026 '
- 'YEAR-CLOSE NOW COMPLETE: 65 of 65 booked. This run booked only SNDK and the SGOV year-end price; everything else (64 '
- 'closes, SPY/QQQ, December month-end + dividend factors, 10-year 5.21, HISTORY 12-31 row) was booked by the 00:30 run '
- "(commit 9c0b651) and was not touched. SNDK 83.77 BOOKED 2026-12-31: stocktitan overview 'Regular close December 31, "
- "2026' 83.77, change -1.78 (-2.08%), stated previous close 85.55 ties the board's own 30-Dec close exactly; close "
- 'inside the day range 82.88-86.57; volume 69.1M in line with recent sessions. Corroboration: startupfortune year-end '
- "article published 1 Jan 2027 ('closed Thursday, December 31, at $83.77') and marketbeat alert headline dated "
- "2026-12-31 'Falls 2.1%' (-2.08% computed). stockanalysis quote page was again an intraday stored copy (3:52 PM EST, "
- '83.28) and its history table still ends Dec 24; google finance served an Oct-21 cache - all unusable, noted per the '
- 'fallback rule. Derived: mcapB 101.32->99.21 (same ratio), pe 5.45->5.34, ps 3.5->3.42, fpe 3.19->3.12; peg None; M3 '
- 'empty. hi52/lo52 unchanged (83.77 inside range). SNDK is watch-only (no shares), so the 12-31 HISTORY row is '
- 'unaffected; yr2026 c/cd now freeze at 83.77 / 2026-12-31 on this build (duty A complete - no hand-fix needed since '
- 'the close is booked with a 2026 pxd). SGOV YEAR-END PRICE BOOKED (duty E.5): official 31 Dec close 100.46 - '
- "TheStreet Pro quote 'At close Dec 31, 4:01 PM ET' 100.46 +0.06 (+0.06%), implied prev 100.40 ties the POEMS 30-Dec "
- 'mark exactly; iShares official NAV 100.4552 as of 31 Dec corroborates within a cent (iShares market-close field '
- "itself still showed 'as of Dec 30'). TOTALS yearExtra 2026 sgov endPx = 100.46; CASH parked mark/markDate "
- "100.40/12-30 -> 100.46/2026-12-31. The closed year's incl-dividends & SGOV line is now frozen. Stale/broken this "
- 'run: stockanalysis (SNDK quote intraday, SNDK history Dec 24, SGOV quote Dec 18, SGOV history Dec 4), benzinga SGOV '
- '(Feb 2025 cache), google finance (Oct 21 / Jun 10 caches, beta form blocked by verification page), schwab SGOV (Oct '
- '9 cache), foxbusiness SGOV (Dec 30 intraday, internally inconsistent), fourpercentrule (Dec 22). ANT untouched this '
- 'run. GATE WATCH: 10-year at/above 5.00 - 5.21 booked 12-31 by the 00:30 run. YEAR CLOSE 2026 checklist: HISTORY '
- '12-31 row OK; BENCH spy 2026-12 725.75 / qqq 2026-12 663.70 OK (factors 1.00323 / 1.001783); all 65 yr2026 cd = '
- '2026-12-31 after this build; SGOV endPx 100.46 OK. NEXT RUN DUTIES: Mon 4 Jan 2027 run = FIRST TRADING DAY duties '
- 'B+F (write yr 2027 o for all tickers from the history-table open; check Performance-by-year rolls 2026 closed / 2027 '
- "'so far'). || PREVIOUS ENTRY: Jan 1, 2027 (00:30 UTC price-refresh job) - YEAR-CLOSE RUN, THU 31 DEC 2026 CLOSES: 64 "
- 'of 65 booked, plus SPY/QQQ, December month-end + dividend factors (duties C+D), and the 10-year. SNDK UNRESOLVED - '
- 'every reachable source was an intraday capture (schwab 3:36pm 83.84, stockanalysis 3:52pm 83.28, 247wallst 10am '
- 'widget 83.77, coinglass 3:20pm 84.14, indmoney 3:59pm 83.85, marketbeat intraday headline -2.1%); price left at the '
- 'booked 12-30 85.55, pxd 2026-12-30 - the 03:30 run should retry it and then set yr2026 c/cd by hand per duty A (SNDK '
- 'is the one name whose yr cd is not 12-31; watch-only, no shares, HISTORY unaffected). SOURCES, each tied to the '
- "board's own 12-30 close via stated previous close or dated last-close row: stocktitan overview/company pages "
- "'Regular close December 31, 2026' (AVGO 386.85, AMD 466.37, MRVL 155.54, AMZN 270.02, META 703.13, NVDA 134.85, TSM "
- '339.09, LRCX 172.29, ANET 228.02, APH 76.04, COHR 239.46, CRDO 87.68, FSLR 147.05, CGNX 47.77, RKLB 51.95, AVAV '
- '127.37, DDOG 200.73, TSLA 389.99, CRWD 269.57, FTNT 213.67, GEV 796.68, VRT 176.13, PWR 659.30, BE 205.54, VST '
- '138.68, AAPL 337.33, SE 74.67, CAT 567.74, CIEN 254.40, SNPS 405.27, ASML 1354.29, KLAC 134.24, STX 599.93, CEG '
- '267.20, ORCL 111.04, LITE 605.44, KTOS 31.80, TSEM 125.28, ALAB 193.04 - 39 names, prev ties exact), schwab research '
- "'As of (close) 4:00pm ET 12/31/2026' (TER 215.25, CDNS 268.19, GLW 102.44 at 4:02pm stamp, PANW 514.17, GE 340.96, "
- "ETN 324.49, MPWR 1383.47 - see div note), fool.com quote pages fetched live after the close (dated 'Last close "
- "2026-12-31' row: GOOGL 281.25, HOOD 69.96, V 434.24, NFLX 62.34; official Previous-Close-field decode per the 29-Dec "
- 'precedent with 12-30 dated row tying the board: MU 680.03, AMAT 286.24, FN 330.72, LHX 273.50, ISRG 430.44 '
- 'twice-fetched agreeing, NET 410.41, BWXT 137.60, APP 493.24, PLTR 210.54, SPCX 152.34, STRL 282.54 corroborated by '
- "stockopedia 'Updated 1 Jan 2027' 282.54 -1.08% exact), fool/stocktitan Dec-31 4:16-4:29pm closing wraps (ANT 144.70 "
- '-5.65% both agree; MSFT 457.31 - marketalleys closing tape stamped 21:00-21:01 UTC + fool quote bar 4:53pm + '
- 'marketbeat dated headline -1.1% all agree). MPWR DIVIDEND NOTE: schwab prev close 1403.98 vs board 1405.98 is '
- "exactly the $2.00 Q4 dividend that went ex 12-31 (finviz/heygotrade/kalkine headlines 'MPWR $2.00 Q4 dividend'); "
- 'close 1383.47 booked, raw move vs board -1.60%. GOOGL NOTE: marketalleys 21:00 UTC snapshot 280.87 vs fool dated '
- 'last-close row 281.25 - dated closing-auction row taken. AMAT NOTE: official-field 286.24 vs last-trade 286.17 (7c); '
- 'APP 493.24 vs 493.52 (28c, widest of the fool set, FAQ corroborates 493.24). NO mover >=6% (largest: SE +3.01%, GE '
- '-2.98%, RKLB -2.82%, STX? no - VST -2.67%, CIEN -2.57%); ANT -5.65% under the gate, double-sourced anyway. ANT '
- 'facts-only: price/mcap/pxd updated, no view, no grade. hi52/lo52: no extensions (all closes inside stored ranges). '
- "SPY 723.41 BOOKED 2026-12-31 (schwab ETF 'As of close 12/31/2026', prev 729.61 ties exact; -0.85%). QQQ 662.52 "
- "BOOKED 2026-12-31 (stockanalysis quote 'At close: Dec 31, 2026, 4:00 PM EST', prev 669.63 ties exact; -1.06% matches "
- 'stocktitan wrap). DUTY D: spyAdj 1.0 -> 1.00323 (SPY 2.33653 ex 12-18), qqqAdj 1.0 -> 1.001783 (QQQ 1.1812 ex 12-21, '
- 'two sources). DUTY C: BENCH spy 2026-12 = 725.75, qqq 2026-12 = 663.70 (dividends included). YEAR CLOSE 2026 (duty '
- "E): HISTORY 12-31 row appended (the year's end value and 2027's start value); spyHigh unchanged 779.09; SGOV "
- "YEAR-END PRICE NOT BOOKED - no dated 12-31 close found (iShares official page still 'as of Dec 30' 100.40, "
- 'schwab/stockanalysis/financialcontent copies stale/intraday); TOTALS yearExtra 2026 sgov endPx left unset per duty '
- "E.5 - fill on a later run; the closed year's incl-dividends line keeps moving with the live SGOV mark (100.40, "
- '12-30) until then. risk series: spy 2026-12-31 = 723.41; ust10 2026-12-31 = 5.21 BOOKED - 10-YEAR SPIKED AT '
+ASOF = ('Jan 2, 2027 01:45 Bangkok - 2027 PLAN APPROVED AND FILED (Salee): $50,000 due at POEMS by 1 Feb; dated buys ASML 28 '
+ 'Jan, LRCX 2 Feb, AMAT 16 Feb, FSLR 25 Feb, all conditional; other unspent budgets wait for the 5 Apr Board review. '
+ 'No price, holding, cash or budget changed. || PREVIOUS ENTRY: Jan 1, 2027 19:05 Bangkok - BOARD DECISION: February '
+ '2027 money cut from $100,000 to $50,000; further money reconsidered in April after Q1. Funding total 910,730.04 -> '
+ '860,730.04. No price, holding, cash or stock budget changed. || PREVIOUS ENTRY: Jan 1, 2027 (03:30 UTC price-refresh '
+ 'job, SNDK + SGOV retry) - THU 31 DEC 2026 YEAR-CLOSE NOW COMPLETE: 65 of 65 booked. This run booked only SNDK and '
+ 'the SGOV year-end price; everything else (64 closes, SPY/QQQ, December month-end + dividend factors, 10-year 5.21, '
+ 'HISTORY 12-31 row) was booked by the 00:30 run (commit 9c0b651) and was not touched. SNDK 83.77 BOOKED 2026-12-31: '
+ "stocktitan overview 'Regular close December 31, 2026' 83.77, change -1.78 (-2.08%), stated previous close 85.55 ties "
+ "the board's own 30-Dec close exactly; close inside the day range 82.88-86.57; volume 69.1M in line with recent "
+ "sessions. Corroboration: startupfortune year-end article published 1 Jan 2027 ('closed Thursday, December 31, at "
+ "$83.77') and marketbeat alert headline dated 2026-12-31 'Falls 2.1%' (-2.08% computed). stockanalysis quote page was "
+ 'again an intraday stored copy (3:52 PM EST, 83.28) and its history table still ends Dec 24; google finance served an '
+ 'Oct-21 cache - all unusable, noted per the fallback rule. Derived: mcapB 101.32->99.21 (same ratio), pe 5.45->5.34, '
+ 'ps 3.5->3.42, fpe 3.19->3.12; peg None; M3 empty. hi52/lo52 unchanged (83.77 inside range). SNDK is watch-only (no '
+ 'shares), so the 12-31 HISTORY row is unaffected; yr2026 c/cd now freeze at 83.77 / 2026-12-31 on this build (duty A '
+ 'complete - no hand-fix needed since the close is booked with a 2026 pxd). SGOV YEAR-END PRICE BOOKED (duty E.5): '
+ "official 31 Dec close 100.46 - TheStreet Pro quote 'At close Dec 31, 4:01 PM ET' 100.46 +0.06 (+0.06%), implied prev "
+ '100.40 ties the POEMS 30-Dec mark exactly; iShares official NAV 100.4552 as of 31 Dec corroborates within a cent '
+ "(iShares market-close field itself still showed 'as of Dec 30'). TOTALS yearExtra 2026 sgov endPx = 100.46; CASH "
+ "parked mark/markDate 100.40/12-30 -> 100.46/2026-12-31. The closed year's incl-dividends & SGOV line is now frozen. "
+ 'Stale/broken this run: stockanalysis (SNDK quote intraday, SNDK history Dec 24, SGOV quote Dec 18, SGOV history Dec '
+ '4), benzinga SGOV (Feb 2025 cache), google finance (Oct 21 / Jun 10 caches, beta form blocked by verification page), '
+ 'schwab SGOV (Oct 9 cache), foxbusiness SGOV (Dec 30 intraday, internally inconsistent), fourpercentrule (Dec 22). '
+ 'ANT untouched this run. GATE WATCH: 10-year at/above 5.00 - 5.21 booked 12-31 by the 00:30 run. YEAR CLOSE 2026 '
+ 'checklist: HISTORY 12-31 row OK; BENCH spy 2026-12 725.75 / qqq 2026-12 663.70 OK (factors 1.00323 / 1.001783); all '
+ '65 yr2026 cd = 2026-12-31 after this build; SGOV endPx 100.46 OK. NEXT RUN DUTIES: Mon 4 Jan 2027 run = FIRST '
+ 'TRADING DAY duties B+F (write yr 2027 o for all tickers from the history-table open; check Performance-by-year rolls '
+ "2026 closed / 2027 'so far'). || PREVIOUS ENTRY: Jan 1, 2027 (00:30 UTC price-refresh job) - YEAR-CLOSE RUN, THU 31 "
+ 'DEC 2026 CLOSES: 64 of 65 booked, plus SPY/QQQ, December month-end + dividend factors (duties C+D), and the 10-year. '
+ 'SNDK UNRESOLVED - every reachable source was an intraday capture (schwab 3:36pm 83.84, stockanalysis 3:52pm 83.28, '
+ '247wallst 10am widget 83.77, coinglass 3:20pm 84.14, indmoney 3:59pm 83.85, marketbeat intraday headline -2.1%); '
+ 'price left at the booked 12-30 85.55, pxd 2026-12-30 - the 03:30 run should retry it and then set yr2026 c/cd by '
+ 'hand per duty A (SNDK is the one name whose yr cd is not 12-31; watch-only, no shares, HISTORY unaffected). SOURCES, '
+ "each tied to the board's own 12-30 close via stated previous close or dated last-close row: stocktitan "
+ "overview/company pages 'Regular close December 31, 2026' (AVGO 386.85, AMD 466.37, MRVL 155.54, AMZN 270.02, META "
+ '703.13, NVDA 134.85, TSM 339.09, LRCX 172.29, ANET 228.02, APH 76.04, COHR 239.46, CRDO 87.68, FSLR 147.05, CGNX '
+ '47.77, RKLB 51.95, AVAV 127.37, DDOG 200.73, TSLA 389.99, CRWD 269.57, FTNT 213.67, GEV 796.68, VRT 176.13, PWR '
+ '659.30, BE 205.54, VST 138.68, AAPL 337.33, SE 74.67, CAT 567.74, CIEN 254.40, SNPS 405.27, ASML 1354.29, KLAC '
+ '134.24, STX 599.93, CEG 267.20, ORCL 111.04, LITE 605.44, KTOS 31.80, TSEM 125.28, ALAB 193.04 - 39 names, prev ties '
+ "exact), schwab research 'As of (close) 4:00pm ET 12/31/2026' (TER 215.25, CDNS 268.19, GLW 102.44 at 4:02pm stamp, "
+ 'PANW 514.17, GE 340.96, ETN 324.49, MPWR 1383.47 - see div note), fool.com quote pages fetched live after the close '
+ "(dated 'Last close 2026-12-31' row: GOOGL 281.25, HOOD 69.96, V 434.24, NFLX 62.34; official Previous-Close-field "
+ 'decode per the 29-Dec precedent with 12-30 dated row tying the board: MU 680.03, AMAT 286.24, FN 330.72, LHX 273.50, '
+ 'ISRG 430.44 twice-fetched agreeing, NET 410.41, BWXT 137.60, APP 493.24, PLTR 210.54, SPCX 152.34, STRL 282.54 '
+ "corroborated by stockopedia 'Updated 1 Jan 2027' 282.54 -1.08% exact), fool/stocktitan Dec-31 4:16-4:29pm closing "
+ 'wraps (ANT 144.70 -5.65% both agree; MSFT 457.31 - marketalleys closing tape stamped 21:00-21:01 UTC + fool quote '
+ 'bar 4:53pm + marketbeat dated headline -1.1% all agree). MPWR DIVIDEND NOTE: schwab prev close 1403.98 vs board '
+ "1405.98 is exactly the $2.00 Q4 dividend that went ex 12-31 (finviz/heygotrade/kalkine headlines 'MPWR $2.00 Q4 "
+ "dividend'); close 1383.47 booked, raw move vs board -1.60%. GOOGL NOTE: marketalleys 21:00 UTC snapshot 280.87 vs "
+ 'fool dated last-close row 281.25 - dated closing-auction row taken. AMAT NOTE: official-field 286.24 vs last-trade '
+ '286.17 (7c); APP 493.24 vs 493.52 (28c, widest of the fool set, FAQ corroborates 493.24). NO mover >=6% (largest: SE '
+ '+3.01%, GE -2.98%, RKLB -2.82%, STX? no - VST -2.67%, CIEN -2.57%); ANT -5.65% under the gate, double-sourced '
+ 'anyway. ANT facts-only: price/mcap/pxd updated, no view, no grade. hi52/lo52: no extensions (all closes inside '
+ "stored ranges). SPY 723.41 BOOKED 2026-12-31 (schwab ETF 'As of close 12/31/2026', prev 729.61 ties exact; -0.85%). "
+ "QQQ 662.52 BOOKED 2026-12-31 (stockanalysis quote 'At close: Dec 31, 2026, 4:00 PM EST', prev 669.63 ties exact; "
+ '-1.06% matches stocktitan wrap). DUTY D: spyAdj 1.0 -> 1.00323 (SPY 2.33653 ex 12-18), qqqAdj 1.0 -> 1.001783 (QQQ '
+ '1.1812 ex 12-21, two sources). DUTY C: BENCH spy 2026-12 = 725.75, qqq 2026-12 = 663.70 (dividends included). YEAR '
+ "CLOSE 2026 (duty E): HISTORY 12-31 row appended (the year's end value and 2027's start value); spyHigh unchanged "
+ "779.09; SGOV YEAR-END PRICE NOT BOOKED - no dated 12-31 close found (iShares official page still 'as of Dec 30' "
+ '100.40, schwab/stockanalysis/financialcontent copies stale/intraday); TOTALS yearExtra 2026 sgov endPx left unset '
+ "per duty E.5 - fill on a later run; the closed year's incl-dividends line keeps moving with the live SGOV mark "
+ '(100.40, 12-30) until then. risk series: spy 2026-12-31 = 723.41; ust10 2026-12-31 = 5.21 BOOKED - 10-YEAR SPIKED AT '
  "YEAR-END: stocktitan 4:20pm update '5.21% (Treasury Department daily measure), up from 5.06% Wednesday' + "
  "financialmarkets.com 19:45 UTC 'rose to about 5.21% as trading wrapped up' agree; globaleye24 22:03 UTC wrap says "
  "'closed 2026 at 5.20%' (within 0.03, noted); fool wrap's '5.06% edged lower' was the Dec-30 FRED observation "
@@ -6453,33 +6455,40 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'w': 'Any close at or below $320 (one method, set 2026-12-28)'},
            {'a': 'DECIDE',
             'amt': 6489.31,
-            'c': 'planned',
+            'c': 'estimated',
             'cond': 'BOARD DECISION 8 Nov 2026 (Salee): deferred - could not be funded without taking SGOV below the '
                     '$50,000 crash reserve. At 10 Dec: keep, cut or move into the February $50,000 (was $100,000) '
                     'plan. FUNDING (8 Nov): no new money until Feb 2027 ($50,000; Board 1 Jan 2027, was $100,000). '
                     'Until then a buy is paid only from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 '
                     'after the 9-11 Nov buys, ~$1,700 after NVDA 18 Nov). If this fires before February and does not '
                     'fit, it WAITS for the February money - no SGOV sale below the floor.',
-            'd': '2026-12-10',
+            'd': '2027-04-05',
             'k': 'tranche',
             't': 'KLAC',
-            'w': 'BOARD DECISION 8 Nov 2026 (Salee): tranche 3 DEFERRED from 19 Nov to the 10 Dec review. Tranche 3 - '
-                 'semicap'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): waits for the April Board review - no money behind it before '
+                 'then. || PREVIOUS: BOARD DECISION 8 Nov 2026 (Salee): tranche 3 DEFERRED from 19 Nov to the 10 Dec '
+                 'review. Tranche 3 - semicap',
+            'dl': 'Waiting for the April Board review'},
            {'a': 'DECIDE',
             'amt': 4399.88,
             'c': 'planned',
-            'cond': 'BOARD DECISION 8 Nov 2026 (Salee): deferred - could not be funded without taking SGOV below the '
-                    '$50,000 crash reserve. At 10 Dec: keep, cut or move into the February $50,000 (was $100,000) '
-                    'plan. FUNDING (8 Nov): no new money until Feb 2027 ($50,000; Board 1 Jan 2027, was $100,000). '
-                    'Until then a buy is paid only from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 '
-                    'after the 9-11 Nov buys, ~$1,700 after NVDA 18 Nov). If this fires before February and does not '
-                    'fit, it WAITS for the February money - no SGOV sale below the floor.',
-            'd': '2026-12-10',
+            'cond': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): results expected after the US close on 27 Jan (not '
+                    'confirmed). No buy if guidance is cut, the close is above the line, or the 10-year closes above '
+                    '5.25%. || PREVIOUS: BOARD DECISION 8 Nov 2026 (Salee): deferred - could not be funded without '
+                    'taking SGOV below the $50,000 crash reserve. At 10 Dec: keep, cut or move into the February '
+                    '$50,000 (was $100,000) plan. FUNDING (8 Nov): no new money until Feb 2027 ($50,000; Board 1 Jan '
+                    '2027, was $100,000). Until then a buy is paid only from cash plus SGOV above the $50,000 '
+                    'crash-reserve floor (~$4,700 after the 9-11 Nov buys, ~$1,700 after NVDA 18 Nov). If this fires '
+                    'before February and does not fit, it WAITS for the February money - no SGOV sale below the floor.',
+            'd': '2027-02-02',
             'k': 'tranche',
             't': 'LRCX',
-            'w': 'BOARD DECISION 8 Nov 2026 (Salee): tranche 3 DEFERRED from 19 Nov to the 10 Dec review. Tranche 3 - '
-                 'semicap. CUT 12 Oct from $10,899.88 to $4,399.88 (Phase 1; 15% upside, priority score 13). $6,500 '
-                 'returns to the ranked pool.'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): buy $4,399.88 if the January results hold and the 1 Feb '
+                 'close is at or below the price line (now $185). || PREVIOUS: BOARD DECISION 8 Nov 2026 (Salee): '
+                 'tranche 3 DEFERRED from 19 Nov to the 10 Dec review. Tranche 3 - semicap. CUT 12 Oct from $10,899.88 '
+                 'to $4,399.88 (Phase 1; 15% upside, priority score 13). $6,500 returns to the ranked pool.',
+            'bkk': 'Tue 2 Feb after 22:00',
+            'dl': 'Lam Research: first use of the February money'},
            {'a': 'WATCH',
             'amt': 0,
             'bkk': 'Mon 30 Nov (approx.)',
@@ -7294,14 +7303,15 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
            {'a': 'TRIGGER',
             'amt': 5000,
             'c': 'standing',
-            'cond': 'RULE SET 17 Dec 2026 (Salee): BOTH tests must pass before this $5,000 is spent - (1) the results '
-                    'test, MET on 9 Dec (AI chip revenue $22.3bn against the guided $21.7bn), AND (2) a daily CLOSE at '
-                    'or below the price line, NOT met (close $360.68 on 16 Dec, line $340). A dip during the day does '
-                    'not count. The line resets every Monday. Amount: up to $5,000, about 14 shares at $340. Money: '
-                    'cash first, then SGOV, never taking SGOV below the $50,000 crash reserve; if it does not fit, it '
-                    'waits for the February money. Order: the next US session, Day LIMIT at that close, may be raised '
-                    'ONCE by at most 1%, after 22:00 Bangkok, never in the first 30 minutes, no chasing; check Market '
-                    "= NASD and currency USD. The other $10,244.85 of Broadcom's budget is NOT part of this row: it "
+            'cond': "2 Jan 2027: the rest of Broadcom's budget ($10,244.85) waits for the April Board review. || RULE "
+                    'SET 17 Dec 2026 (Salee): BOTH tests must pass before this $5,000 is spent - (1) the results test, '
+                    'MET on 9 Dec (AI chip revenue $22.3bn against the guided $21.7bn), AND (2) a daily CLOSE at or '
+                    'below the price line, NOT met (close $360.68 on 16 Dec, line $340). A dip during the day does not '
+                    'count. The line resets every Monday. Amount: up to $5,000, about 14 shares at $340. Money: cash '
+                    'first, then SGOV, never taking SGOV below the $50,000 crash reserve; if it does not fit, it waits '
+                    'for the February money. Order: the next US session, Day LIMIT at that close, may be raised ONCE '
+                    'by at most 1%, after 22:00 Bangkok, never in the first 30 minutes, no chasing; check Market = '
+                    "NASD and currency USD. The other $10,244.85 of Broadcom's budget is NOT part of this row: it "
                     'waits for the February $50,000 (was $100,000) and goes by the priority ranking. Salee places '
                     'every order himself. || WAS: DECIDE row dated 10 Dec, Q4 FY2026 results. || EARNINGS CALL FACTS '
                     'added 12 Dec (transcript on stockanalysis.com and Investing.com; The Next Web; AIStockWire): (1) '
@@ -7935,22 +7945,28 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
            {'a': 'DECIDE',
             'amt': 10000,
             'c': 'planned',
-            'cond': 'APPROVED 9 Nov 2026 (Salee, "agree as recommendations"): FSLR added as a 10 Dec candidate at up '
-                    'to $10,000; no budget is set until it ranks in (keeps the funding gap at ~$56,600). Case: forward '
-                    'P/E 9.6, net margin 37%, return on capital 20.6%, analyst average $273.67 (+36% vs $201.14). '
-                    'Against: revenue -4%, negative free cash flow from factory building, profit leans on US '
-                    'manufacturing tax credits. BUY CONDITION if it ranks in: Q4 results (Feb) show bookings holding '
-                    'and no cut to the tax credits; Day LIMIT at the prior close, cap +1%. || Promote to funded when '
-                    'US solar policy clarifies and bookings hold. Already the cheapest legacy name at 11.6x forward '
-                    'with a 32.47% net margin and Rule of 40 51.7. Held at +6.4%.',
-            'd': '2026-12-10',
-            'dl': 'Quarterly review - back-up name',
+            'cond': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): results expected 23 Feb (one source says 2 Mar) - move '
+                    'this row if the date changes. The budget is set to cost + $10,000 only when the conditions pass. '
+                    'Waits if the 10-year closes above 5.25%. || PREVIOUS: APPROVED 9 Nov 2026 (Salee, "agree as '
+                    'recommendations"): FSLR added as a 10 Dec candidate at up to $10,000; no budget is set until it '
+                    'ranks in (keeps the funding gap at ~$56,600). Case: forward P/E 9.6, net margin 37%, return on '
+                    'capital 20.6%, analyst average $273.67 (+36% vs $201.14). Against: revenue -4%, negative free '
+                    'cash flow from factory building, profit leans on US manufacturing tax credits. BUY CONDITION if '
+                    'it ranks in: Q4 results (Feb) show bookings holding and no cut to the tax credits; Day LIMIT at '
+                    'the prior close, cap +1%. || Promote to funded when US solar policy clarifies and bookings hold. '
+                    'Already the cheapest legacy name at 11.6x forward with a 32.47% net margin and Rule of 40 51.7. '
+                    'Held at +6.4%.',
+            'd': '2027-02-25',
+            'dl': 'First Solar: decide after Q4 results',
             'k': 'trigger',
             't': 'FSLR',
-            'w': 'CANDIDATE for the February 2027 $50,000 (was $100,000): up to $10,000 (~1.1% of the book). Ranked at '
-                 'the 10 Dec review against GOOGL, KLAC/LRCX, ASML and APP on upside x quality. Not funded before '
-                 'February. BACK-UP: held with zero budget (sale cancelled 4 Oct by Salee). Do not sell by habit; do '
-                 'not buy without the trigger.'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): buy up to $10,000 if Q4 results show bookings holding, US '
+                 'tax credits are not cut, and the close is at or below the line (now $170). || PREVIOUS: CANDIDATE '
+                 'for the February 2027 $50,000 (was $100,000): up to $10,000 (~1.1% of the book). Ranked at the 10 '
+                 'Dec review against GOOGL, KLAC/LRCX, ASML and APP on upside x quality. Not funded before February. '
+                 'BACK-UP: held with zero budget (sale cancelled 4 Oct by Salee). Do not sell by habit; do not buy '
+                 'without the trigger.',
+            'bkk': 'Thu 25 Feb after 22:00'},
            {'a': 'DECIDE',
             'amt': 0,
             'cond': 'Pure-play cybersecurity is 11,000 of 1,000,000 today - 1.1% - all of it PANW. CRWD is a back-up '
@@ -8104,7 +8120,7 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
                  "PANW'. IT CARRIES NO BUDGET AND ZERO SCHEDULE ROWS. ⚠️ AND IT SITS AT ITS ALL-TIME HIGH."},
            {'a': 'DECIDE',
             'amt': 18524.08,
-            'c': 'planned',
+            'c': 'estimated',
             'cond': 'CLARIFIED 29 Oct (no change of substance): the June $84.75bn raise INCLUDED an at-the-market '
                     '(ATM) programme of up to $40bn (8-K, 1-4 Jun 2026). Alphabet sold $12.4bn under it in Q3 (12M '
                     'Class A $4.3bn + 24M Class C $8.1bn); $27.6bn remains. Draws within that $40bn are the June raise '
@@ -8149,12 +8165,15 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
                     'paid only from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 after the 9-11 Nov '
                     'buys, ~$1,700 after NVDA 18 Nov). If this fires before February and does not fit, it WAITS for '
                     'the February money - no SGOV sale below the floor.',
-            'd': '2026-12-10',
+            'd': '2027-04-05',
             'k': 'tranche',
             't': 'GOOGL',
-            'w': 'GOOGL tranche 3 ($18,524.08) - CONVERTED 29 Oct from an automatic 19 Nov BUY to a 10 Dec DECIDE '
-                 '(Salee: "Approve GOOGL test"). Reason: Q3 2026 free cash flow -$9.1bn (second negative quarter) and '
-                 'the June 2026 $84.75bn share sale - the same two conditions that triggered the META rule on 27 Oct.'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): waits for the April Board review - no money behind it before '
+                 'then. || PREVIOUS: GOOGL tranche 3 ($18,524.08) - CONVERTED 29 Oct from an automatic 19 Nov BUY to a '
+                 '10 Dec DECIDE (Salee: "Approve GOOGL test"). Reason: Q3 2026 free cash flow -$9.1bn (second negative '
+                 'quarter) and the June 2026 $84.75bn share sale - the same two conditions that triggered the META '
+                 'rule on 27 Oct.',
+            'dl': 'Waiting for the April Board review'},
            {'a': 'WATCH',
             'amt': 0,
             'c': 'open',
@@ -9069,51 +9088,60 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
            {'a': 'ADMIN',
             'amt': 50000,
             'c': 'planned',
-            'cond': 'BOARD DECISION 1 Jan 2027 (Salee): injection cut to $50,000 (was $100,000). The $50,000 crash '
-                    'reserve in SGOV is separate and unchanged. No further 2027 money is assumed in any plan until the '
-                    'Board decides in April. How the $50,000 is split is a separate approval. || BOARD DECISION 8 Nov '
-                    '2026 (Salee): (1) Injection cut to $100,000 (was $150,000 in January) and deferred to February '
-                    '2027. (2) The $50,000 crash reserve is ALREADY HELD in SGOV from existing cash, so it does not '
-                    'come out of this money. (3) The $100,000 is deployed by the 10 Dec priority ranking in 2-3 rounds '
-                    'after the Jan-Feb results; nothing goes in by fixed weights on arrival. || WAS (9 Oct): APPROVED '
-                    '9 Oct 2026 (Salee: "Yes proceed actions"): the 10-year Treasury is at 5.36%, the highest since '
-                    '2002. (1) None of the $150,000 is deployed by fixed weights on arrival; the 10 Dec review decides '
-                    'the split. (2) $50,000 is held as a CRASH RESERVE: it is spent only if the S&P 500 closes 15% or '
-                    'more below its all-time high, and then only on names already on the board trading at or below our '
-                    'fair value, in two halves at least one week apart. (3) The other $100,000 follows the 10 Dec '
-                    'verdicts. || WAS: Account then about $960,730. First use: Tier B names that have passed their '
-                    'conditions; the rest by fixed weights across the ~12 core names, first US trading Tuesday after '
-                    'arrival.',
-            'd': '2027-02-02',
+            'cond': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): one transfer. Uses: Lam $4,399.88 (2 Feb), Applied '
+                    '$2,297.84 (16 Feb), First Solar $10,000 (25 Feb), Broadcom $5,000 if its line hits; about $28,338 '
+                    'kept for the April review and the APP, PLTR and MU rules. 10-year close above 5.25%: all of it '
+                    'waits in SGOV. || PREVIOUS: BOARD DECISION 1 Jan 2027 (Salee): injection cut to $50,000 (was '
+                    '$100,000). The $50,000 crash reserve in SGOV is separate and unchanged. No further 2027 money is '
+                    'assumed in any plan until the Board decides in April. How the $50,000 is split is a separate '
+                    'approval. || BOARD DECISION 8 Nov 2026 (Salee): (1) Injection cut to $100,000 (was $150,000 in '
+                    'January) and deferred to February 2027. (2) The $50,000 crash reserve is ALREADY HELD in SGOV '
+                    'from existing cash, so it does not come out of this money. (3) The $100,000 is deployed by the 10 '
+                    'Dec priority ranking in 2-3 rounds after the Jan-Feb results; nothing goes in by fixed weights on '
+                    'arrival. || WAS (9 Oct): APPROVED 9 Oct 2026 (Salee: "Yes proceed actions"): the 10-year Treasury '
+                    'is at 5.36%, the highest since 2002. (1) None of the $150,000 is deployed by fixed weights on '
+                    'arrival; the 10 Dec review decides the split. (2) $50,000 is held as a CRASH RESERVE: it is spent '
+                    'only if the S&P 500 closes 15% or more below its all-time high, and then only on names already on '
+                    'the board trading at or below our fair value, in two halves at least one week apart. (3) The '
+                    'other $100,000 follows the 10 Dec verdicts. || WAS: Account then about $960,730. First use: Tier '
+                    'B names that have passed their conditions; the rest by fixed weights across the ~12 core names, '
+                    'first US trading Tuesday after arrival.',
+            'd': '2027-02-01',
             'k': 'admin',
             't': '',
-            'w': 'NEW MONEY: +$50,000 arrives at POEMS in FEBRUARY 2027 (date to confirm; first US trading Tuesday '
-                 'shown) - Board decision 1 Jan 2027: cut from $100,000 after the poor 2026 result. Any further money '
-                 'is reconsidered in April 2027, after Q1 ends.'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): $50,000 must be credited at POEMS by Mon 1 Feb 2027. Send it '
+                 'Thu 28 Jan, after the 02:00 Fed decision. First use: Lam on Tue 2 Feb. || PREVIOUS: NEW MONEY: '
+                 '+$50,000 arrives at POEMS in FEBRUARY 2027 (date to confirm; first US trading Tuesday shown) - Board '
+                 'decision 1 Jan 2027: cut from $100,000 after the poor 2026 result. Any further money is reconsidered '
+                 'in April 2027, after Q1 ends.',
+            'dl': '$50,000 must show in POEMS by today'},
            {'a': 'DECIDE',
             'amt': 6605.94,
-            'c': 'estimated',
-            'cond': '⚠️ EXTRA CONDITION ADDED 24 DEC 2026 (Salee: "Yes add ASML condition and all necessary '
-                    'watching"): if the Export Controls Modernization Act (which includes the MATCH Act: no DUV '
-                    'immersion sales to China and licences needed to service machines there) BECOMES LAW before these '
-                    'results, HOLD this $6,605.94 even if the results test passes, until ASML gives guidance that '
-                    'includes the new rules. If the bill is vetoed or dies unsigned, this condition falls away. '
-                    'Context: China is about 20% of ASML sales; Bank of America estimates a full DUV-plus-servicing '
-                    'ban at -14-15% revenue and -16-17% operating profit. ALSO: the Fed decides on 27 Jan (US time) - '
-                    "read both before placing the order. || ⚠️ DATE ESTIMATED FROM PATTERN, NOT ANNOUNCED. ASML's last "
-                    'three Q4 releases were Jan 28 2026, Jan 29 2025 and Jan 24 2024 - all the last Wednesday of '
-                    'January. MarketScreener lists Jan 26 2027, a TUESDAY, which suggests an algorithmic guess. '
-                    'Confirm when ASML publishes its 2027 calendar. || THE FULL-YEAR BOOKINGS NUMBER IS THE ONE THAT '
-                    'MATTERS: Q4 2025 booked 13.2bn euro of which 7.4bn was EUV. Deploy if FY2026 lands inside the '
-                    'guided 43-45bn euro with 2027 guidance intact. || FUNDING (8 Nov): no new money until Feb 2027 '
-                    '($50,000; Board 1 Jan 2027, was $100,000). Until then a buy is paid only from cash plus SGOV '
-                    'above the $50,000 crash-reserve floor (~$4,700 after the 9-11 Nov buys, ~$1,700 after NVDA 18 '
-                    'Nov). If this fires before February and does not fit, it WAITS for the February money - no SGOV '
-                    'sale below the floor.',
+            'c': 'confirmed',
+            'cond': "DATE CONFIRMED 2 Jan 2027: ASML's investor site lists 27 Jan 2027. PAID FROM money already at "
+                    'POEMS (cash $1,991 + SGOV above the reserve $4,650), not the February money: sell only the SGOV '
+                    'needed on 27 Jan, 46 shares at most, to keep the $50,000 reserve. || ⚠️ EXTRA CONDITION ADDED 24 '
+                    'DEC 2026 (Salee: "Yes add ASML condition and all necessary watching"): if the Export Controls '
+                    'Modernization Act (which includes the MATCH Act: no DUV immersion sales to China and licences '
+                    'needed to service machines there) BECOMES LAW before these results, HOLD this $6,605.94 even if '
+                    'the results test passes, until ASML gives guidance that includes the new rules. If the bill is '
+                    'vetoed or dies unsigned, this condition falls away. Context: China is about 20% of ASML sales; '
+                    'Bank of America estimates a full DUV-plus-servicing ban at -14-15% revenue and -16-17% operating '
+                    'profit. ALSO: the Fed decides on 27 Jan (US time) - read both before placing the order. || ⚠️ '
+                    "DATE ESTIMATED FROM PATTERN, NOT ANNOUNCED. ASML's last three Q4 releases were Jan 28 2026, Jan "
+                    '29 2025 and Jan 24 2024 - all the last Wednesday of January. MarketScreener lists Jan 26 2027, a '
+                    'TUESDAY, which suggests an algorithmic guess. Confirm when ASML publishes its 2027 calendar. || '
+                    'THE FULL-YEAR BOOKINGS NUMBER IS THE ONE THAT MATTERS: Q4 2025 booked 13.2bn euro of which 7.4bn '
+                    'was EUV. Deploy if FY2026 lands inside the guided 43-45bn euro with 2027 guidance intact. || '
+                    'FUNDING (8 Nov): no new money until Feb 2027 ($50,000; Board 1 Jan 2027, was $100,000). Until '
+                    'then a buy is paid only from cash plus SGOV above the $50,000 crash-reserve floor (~$4,700 after '
+                    'the 9-11 Nov buys, ~$1,700 after NVDA 18 Nov). If this fires before February and does not fit, it '
+                    'WAITS for the February money - no SGOV sale below the floor.',
             'd': '2027-01-27',
             'k': 'earnings',
             't': 'ASML',
-            'w': 'Q4 and full-year 2026 results - rung 2 of 2. EXTRA CONDITION (Salee, 24 Dec): US chip-tool bill'},
+            'w': 'Q4 and full-year 2026 results - rung 2 of 2. EXTRA CONDITION (Salee, 24 Dec): US chip-tool bill',
+            'bkk': 'Results Wed 27 Jan; order Thu 28 Jan after 22:00'},
            {'a': 'ADMIN',
             'amt': 39269.96,
             'c': 'cancelled',
@@ -9213,8 +9241,9 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'dl': 'Standing - ranked pool',
             'k': 'pool',
             't': '',
-            'w': 'RANKED POOL $25,997.80 freed 12 Oct (SNPS $13,000 + APH rung 2 $6,497.80 + LRCX cut $6,500). Funds '
-                 'open budgets in priority order (upside to fair value x quality / 10).'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): waits for the April Board review - no money behind it before '
+                 'then. || PREVIOUS: RANKED POOL $25,997.80 freed 12 Oct (SNPS $13,000 + APH rung 2 $6,497.80 + LRCX '
+                 'cut $6,500). Funds open budgets in priority order (upside to fair value x quality / 10).'},
            {'a': 'HOLD',
             'amt': 0,
             'c': 'standing',
@@ -9505,10 +9534,11 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
             'dl': 'Standing - valuation gate',
             'k': 'watch',
             't': 'ISRG',
-            'w': "APPROVED 11 Nov 2026 (Salee): ISRG's remaining budget room ($15,618.32 of $32,000) is ON HOLD under "
-                 'the valuation gate while the 10-year is at or above 5.00% - forward P/E 37.4 at the 10 Nov close '
-                 '450.04. Hold the 38 shares. Released when the 10-year is below 5.00% AND a buy condition is written, '
-                 'or when ISRG gets a price line at the 10 Dec review.'},
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): waits for the April Board review - no money behind it before '
+                 "then. || PREVIOUS: APPROVED 11 Nov 2026 (Salee): ISRG's remaining budget room ($15,618.32 of "
+                 '$32,000) is ON HOLD under the valuation gate while the 10-year is at or above 5.00% - forward P/E '
+                 '37.4 at the 10 Nov close 450.04. Hold the 38 shares. Released when the 10-year is below 5.00% AND a '
+                 'buy condition is written, or when ISRG gets a price line at the 10 Dec review.'},
            {'a': 'HOLD',
             'amt': 0,
             'c': 'done',
@@ -10294,15 +10324,30 @@ SCHEDULE = {'horizon': 'after the next 30 days, and standing rules',
            {'a': 'DECIDE',
             'amt': 0,
             'c': 'estimated',
-            'cond': 'BOARD DECISION 1 Jan 2027 (Salee): the addition beyond the $50,000 is reconsidered after Q1 ends. '
-                    'Date to confirm (first Monday after quarter end shown). Bring: Q1 result against the S&P 500 with '
-                    'the same money, the 10-year yield, and how the $50,000 was used. Until then plan on no further '
-                    'money.',
+            'cond': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): reconsider more money only if ALL THREE pass: (1) our '
+                    'stocks beat the S&P 500 in Q1 with the same money; (2) the 10-year closes below 5.25%; (3) every '
+                    'Q1 buy followed the rules. Then decide the waiting budgets, Alphabet first. || BOARD DECISION 1 '
+                    'Jan 2027 (Salee): the addition beyond the $50,000 is reconsidered after Q1 ends. Date to confirm '
+                    '(first Monday after quarter end shown). Bring: Q1 result against the S&P 500 with the same money, '
+                    'the 10-year yield, and how the $50,000 was used. Until then plan on no further money.',
             'd': '2027-04-05',
             'dl': 'Board review - further 2027 money',
             'k': 'review',
             't': 'CASH',
-            'w': 'BOARD: decide whether to add money beyond the $50,000, after the Q1 2027 result.'}],
+            'w': 'BOARD: decide whether to add money beyond the $50,000, after the Q1 2027 result.'},
+           {'a': 'DECIDE',
+            'amt': 2297.84,
+            'c': 'estimated',
+            'cond': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): results expected Thu 11 Feb after the US close (one '
+                    'source says 18 Feb); US closed Mon 15 Feb. No buy if guidance is cut, the close is above the '
+                    'line, or the 10-year closes above 5.25%.',
+            'd': '2027-02-16',
+            'bkk': 'Tue 16 Feb after 22:00',
+            'dl': 'Applied Materials: last of its budget',
+            'k': 'tranche',
+            't': 'AMAT',
+            'w': 'APPROVED 2 Jan 2027 (Salee, 2027 plan): buy $2,297.84 if the February results hold and the 12 Feb '
+                 'close is at or below the price line (now $345).'}],
  'note': "ONE LIST, TWO VIEWS (Salee approved 14 Nov 2026): the 'Next 30 Days' tab shows every dated item from today "
          'to today + 30 days and moves forward by itself each day; this tab shows everything later, plus the standing '
          'rules (price lines, gates, holds) that never expire. Past and done rows drop off by themselves; Claude '
@@ -12410,7 +12455,21 @@ APPROVALS = [{'after': 'Same night (9 Oct): Marvell 47 shares filled at $269.90 
                      'then.'}],
   'title': 'Board decision 1 Jan 2027 - February money cut to $50,000',
   'why': 'Poor 2026 performance: stocks lost about $36,400 for the year, against a gain for the S&P 500 with the same '
-         'money.'}]
+         'money.'},
+ {'by': 'Salee - "Approve all plans"',
+  'd': '2027-01-02',
+  'items': [{'due': '2027-02-01', 'k': 'TRANSFER', 'text': '$50,000 at POEMS by Mon 1 Feb; send Thu 28 Jan.'},
+            {'due': '2027-02-25',
+             'k': 'BUYS',
+             'text': 'ASML $6,605.94 (28 Jan), Lam $4,399.88 (2 Feb), Applied $2,297.84 (16 Feb), First Solar $10,000 '
+                     '(25 Feb) - each only if its conditions pass. About $28,338 kept to April.'},
+            {'due': '2027-04-05',
+             'k': 'APRIL TESTS',
+             'text': 'More money only if all three pass: Q1 beat the S&P 500 with the same money; 10-year below 5.25%; '
+                     'every Q1 buy followed the rules. Alphabet, KLA, rest of Broadcom, Intuitive Surgical and the '
+                     'ranked pool wait until then.'}],
+  'title': 'Approval 2 Jan 2027 - 2027 plan on $50,000',
+  'why': 'Money through February is about $56,640 against about $155,900 of unspent budgets.'}]
 
 RISK = {'asof': '2027-01-01',
  'from': '2026-08-03',

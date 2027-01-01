@@ -93,6 +93,11 @@ def hyspread_html():
     path=os.path.join(HERE,'hyspread_note.html')
     return open(path,encoding='utf-8').read() if os.path.exists(path) else '<div class="card">High-yield spread note not found.</div>'
 
+def plan2027_html():
+    """Hand-written HTML fragment (plan2027_note.html) -> Notes tab chip (filed 2 Jan 2027)."""
+    path=os.path.join(HERE,'plan2027_note.html')
+    return open(path,encoding='utf-8').read() if os.path.exists(path) else ''
+
 def expat_html():
     """Hand-written HTML fragment (expat_note.html) -> Notes tab chip (filed 28 Nov 2026)."""
     path=os.path.join(HERE,'expat_note.html')
@@ -210,7 +215,7 @@ def build(out_path):
         })
     fups = [{'t': f[0], 'type': f[1], 'text': f[2], 'raised': f[3]} for f in FOLLOW_UPS]
     today = datetime.date.today().strftime('%b %d, %Y')
-    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'decisions': decisions_html(), 'risk': risk_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html(), 'nvda': nvda_html(), 'ant': ant_html(), 'hy': hyspread_html()},
+    data = json.dumps({'stocks': stocks, 'fups': fups, 'gen': today, 'method': method_note.build(P), 'agenda': agenda_html(), 'decisions': decisions_html(), 'risk': risk_html(), 'layers': layers_html(), 'macro': macro_html(), 'gates': gates_html(), 'perf': perf_html(), 'rules': rules_html(), 'pline': pline_html(), 'fcf': fcf_html(), 'roic': roic_html(), 'dc': dc_note.build(P), 'expat': expat_html(), 'nvda': nvda_html(), 'ant': ant_html(), 'hy': hyspread_html(), 'plan27': plan2027_html()},
                       ensure_ascii=False).replace('</', '<\\/')
 
     page = """<!doctype html>
@@ -304,6 +309,7 @@ footer{color:var(--mut);font-size:12px;text-align:center;padding:20px}
     <div class="chip" data-f="nvda">NVDA calendar</div>
     <div class="chip" data-f="ant">ANT (Anthropic) facts</div>
     <div class="chip" data-f="hy">High-yield spread (8% line)</div>
+    <div class="chip" data-f="plan27">2027 plan ($50,000)</div>
     <div class="chip" data-f="roic">ROIC method</div>
     <div class="chip" data-f="dc">Data-centre exposure</div>
     <div class="chip" data-f="expat">Expats leaving Bangkok (P2)</div>
@@ -384,6 +390,7 @@ function render(){
   if(filter==='nvda'){ out.innerHTML = DATA.nvda; return; }
   if(filter==='ant'){ out.innerHTML = DATA.ant; return; }
   if(filter==='hy'){ out.innerHTML = DATA.hy; return; }
+  if(filter==='plan27'){ out.innerHTML = DATA.plan27; return; }
   if(filter==='perf'){ out.innerHTML = DATA.perf; return; }
   if(filter==='fup'){
     out.innerHTML = DATA.fups.map(f => '<div class="fup"><b>'+esc(f.t)+'</b> · '+esc(f.type)+' · raised '+esc(f.raised)+'<br>'+esc(f.text)+'</div>').join('');
